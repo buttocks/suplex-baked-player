@@ -83,10 +83,35 @@ def guide_programs(slots, now):
     return brief(live) if live else None, [brief(s) for s in future[:2]]
 
 
-# Explicit destination choices: these stable IDs should never fall into Needs Review.
+# Explicit destination choices: stable IDs override broad name matching.
 TUBE_BY_STABLE_ID = {
     "nwa-crockett": "Territories / Classic US Tube",
     "revpro": "Indies / Hardcore Tube",
+    # WWF / WWE era channels and the Thanksgiving special currently airing Survivor Series.
+    "raw-93": "WWF / WWE Tube",
+    "raw-94": "WWF / WWE Tube",
+    "raw-95": "WWF / WWE Tube",
+    "raw-96": "WWF / WWE Tube",
+    "raw-97": "WWF / WWE Tube",
+    "raw-98": "WWF / WWE Tube",
+    "raw-99": "WWF / WWE Tube",
+    "raw-2000": "WWF / WWE Tube",
+    "raw-2001": "WWF / WWE Tube",
+    "cc-tv": "WWF / WWE Tube",
+    "piper": "WWF / WWE Tube",
+    # Japanese promotions.
+    "ajwc-tv": "Joshi Tube",
+    "jwp": "Joshi Tube",
+    "hustle": "Other Japanese Wrestling Tube",
+    "ij-tv": "Other Japanese Wrestling Tube",
+    "w1-tv": "Other Japanese Wrestling Tube",
+    # Classic US promotions / territories and independent wrestling.
+    "hauwf": "Territories / Classic US Tube",
+    "p-tv": "Territories / Classic US Tube",
+    "st-tv": "Territories / Classic US Tube",
+    "ut-tv": "Territories / Classic US Tube",
+    "ve-tv": "Territories / Classic US Tube",
+    "xwf": "Indies / Hardcore Tube",
 }
 
 
