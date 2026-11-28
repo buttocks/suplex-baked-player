@@ -35,8 +35,10 @@ RULES = [
     ("DDT Tube", r"\bddt\b|dramatic dream team"),
     ("WWF / WWE Tube", r"\bwwf\b|\bwwe\b|world wrestling federation|wrestlemania|attitude ppv|john cena|hulk hogan|roman reigns|hart family|andre the giant"),
     ("Shoot / MMA Tube", r"\bmma\b|\bshoot\b|bloodsport|pancrase|uwfi"),
+    ("Puro Tube", r"puro|puroresu|iwa japan|hustle|wrestle[- ]?1"),
     ("Other Japanese Wrestling Tube", r"big japan|bjw|michinoku|kaientai|osaka pro|dragon gate|dragongate|frontier martial|battlarts|great muta|fmw\b"),
     ("Indies / Hardcore Tube", r"\bgcw\b|\bczw\b|combat zone|game changer|juggalo|pwg|guerrilla|chikara|euromat|wcpw|wrestling society x|\bmlw\b|maple leaf pro|deathmatch"),
+    ("Retro Wrestling Tube", r"portland wrestling|smoky mountain wrestling|\bsmw\b|\buswa\b|von erich"),
     ("Territories / Classic US Tube", r"territories|memphis|\bawa\b|american wrestling association|mid.south"),
     ("Years / Mixed Wrestling Tube", r"^year-\d{4}|wrestling in \d{4}|monday night wars|random wrestling|tag team"),
 ]
@@ -102,15 +104,15 @@ TUBE_BY_STABLE_ID = {
     # Japanese promotions.
     "ajwc-tv": "Joshi Tube",
     "jwp": "Joshi Tube",
-    "hustle": "Other Japanese Wrestling Tube",
-    "ij-tv": "Other Japanese Wrestling Tube",
-    "w1-tv": "Other Japanese Wrestling Tube",
+    "hustle": "Puro Tube",
+    "ij-tv": "Puro Tube",
+    "w1-tv": "Puro Tube",
     # Classic US promotions / territories and independent wrestling.
     "hauwf": "Territories / Classic US Tube",
-    "p-tv": "Territories / Classic US Tube",
-    "st-tv": "Territories / Classic US Tube",
-    "ut-tv": "Territories / Classic US Tube",
-    "ve-tv": "Territories / Classic US Tube",
+    "p-tv": "Retro Wrestling Tube",
+    "st-tv": "Retro Wrestling Tube",
+    "ut-tv": "Retro Wrestling Tube",
+    "ve-tv": "Retro Wrestling Tube",
     "xwf": "Indies / Hardcore Tube",
 }
 
@@ -190,12 +192,13 @@ def rebuild(prev, upstream, guide, now):
                 c.update({"now": now_show, "next": upcoming[0] if upcoming else None,
                           "next2": upcoming[1] if len(upcoming) > 1 else None,
                           "guide_slots": len(guide_by_id[c["id"]])})
-        # Apply stable category overrides to unavailable entries too.
-        if c.get("tube") == "Needs Review":
+        # Reapply curated destinations to existing, renamed, and unavailable feeds.
+        proposed = TUBE_BY_STABLE_ID.get(c["id"])
+        if proposed is None and c.get("tube") == "Needs Review":
             proposed = classify(c)
-            if proposed != "Needs Review":
-                c["tube"] = proposed
-                changes["recategorized"].append(c["id"])
+        if proposed and proposed != c.get("tube"):
+            c["tube"] = proposed
+            changes["recategorized"].append(c["id"])
         entries.append(c)
     for id, new in incoming.items():
         tube = classify(new)
