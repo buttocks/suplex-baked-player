@@ -1,6 +1,6 @@
 {
-  "snapshot_utc": "2026-11-28T14:42:03.365417+00:00",
-  "last_updated_utc": "2026-11-28T14:42:03.365417+00:00",
+  "snapshot_utc": "2026-11-28T14:44:34.275280+00:00",
+  "last_updated_utc": "2026-11-28T14:44:34.275280+00:00",
   "total": 159,
   "tracked_total": 183,
   "destination_tubes": {
@@ -16,12 +16,14 @@
     "TNA / Impact Tube": 1,
     "NOAH Tube": 4,
     "DDT Tube": 1,
-    "Other Japanese Wrestling Tube": 11,
+    "Other Japanese Wrestling Tube": 8,
     "Indies / Hardcore Tube": 12,
     "Shoot / MMA Tube": 4,
-    "Territories / Classic US Tube": 8,
+    "Territories / Classic US Tube": 5,
     "Years / Mixed Wrestling Tube": 28,
-    "Needs Review": 0
+    "Needs Review": 0,
+    "Puro Tube": 3,
+    "Retro Wrestling Tube": 3
   },
   "channels": [
     {
@@ -151,24 +153,24 @@
       "id": "njpw-fighting",
       "tube": "NJPW Tube",
       "now": {
-        "title": "02.17 Jushin Thunder Liger & Power Warrior vs. Rick Steiner & Scott Steiner Fighting…",
-        "episode": "NJPW Fighting Spirit 1994",
-        "start": "2026-11-28T14:22:45.358000Z",
-        "end": "2026-11-28T14:42:08.218000Z",
-        "stream_url": ""
-      },
-      "next": {
         "title": "02.03 Dean Malenko vs. Norio Honaga Fighting Spirit",
         "episode": "NJPW Fighting Spirit 1995",
         "start": "2026-11-28T14:42:08.218000Z",
         "end": "2026-11-28T14:59:36.648000Z",
         "stream_url": ""
       },
-      "next2": {
+      "next": {
         "title": "02.03 Keiji Muto vs. Scott Norton Fighting Spirit",
         "episode": "NJPW Fighting Spirit 1995",
         "start": "2026-11-28T14:59:36.648000Z",
         "end": "2026-11-28T15:21:15.388000Z",
+        "stream_url": ""
+      },
+      "next2": {
+        "title": "02.04 Hiroyoshi Tenzan vs. Shinya Hashimoto Fighting Spirit",
+        "episode": "NJPW Fighting Spirit 1995",
+        "start": "2026-11-28T15:21:15.388000Z",
+        "end": "2026-11-28T15:40:29.138000Z",
         "stream_url": ""
       },
       "guide_slots": 10,
@@ -2207,23 +2209,23 @@
       "archived": false,
       "now": {
         "title": "WWF Wrestling Challenge",
-        "episode": "Jun 3, 1990",
-        "start": "2026-11-28T14:06:55.469000Z",
-        "end": "2026-11-28T14:44:20.699000Z",
-        "stream_url": ""
-      },
-      "next": {
-        "title": "WWF Wrestling Challenge",
         "episode": "Dec 17, 1989",
         "start": "2026-11-28T14:44:20.699000Z",
         "end": "2026-11-28T15:37:07.949000Z",
         "stream_url": ""
       },
-      "next2": {
+      "next": {
         "title": "WWF Wrestling Challenge",
         "episode": "Dec 10, 1989",
         "start": "2026-11-28T15:37:07.949000Z",
         "end": "2026-11-28T16:26:04.019000Z",
+        "stream_url": ""
+      },
+      "next2": {
+        "title": "WWF Wrestling Challenge",
+        "episode": "Jun 2, 1991",
+        "start": "2026-11-28T16:26:04.019000Z",
+        "end": "2026-11-28T17:19:50.759000Z",
         "stream_url": ""
       },
       "guide_slots": 6,
@@ -4414,78 +4416,6 @@
       "missing_scans": 0
     },
     {
-      "number": 79,
-      "name": "HUSTLE -",
-      "callsign": "HUSTLE",
-      "category": "wrestlers",
-      "tagline": "24/7 HUSTLE -",
-      "archived": false,
-      "id": "hustle",
-      "tube": "Other Japanese Wrestling Tube",
-      "now": {
-        "title": "Hustle – Hustle 6",
-        "episode": "Oct 23, 2004",
-        "start": "2026-11-28T13:05:25.506000Z",
-        "end": "2026-11-28T16:22:17.996000Z",
-        "stream_url": ""
-      },
-      "next": {
-        "title": "HUSTLE – HUSTLE House Christmas Special 1",
-        "episode": "Dec 23, 2004",
-        "start": "2026-11-28T16:22:17.996000Z",
-        "end": "2026-11-28T18:41:48.766000Z",
-        "stream_url": ""
-      },
-      "next2": null,
-      "guide_slots": 2,
-      "existing_embed": false,
-      "legacy_channel_number": null,
-      "player_type": "shared",
-      "embed_url": "https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hustle",
-      "embed_html": "<iframe src=\"https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hustle\" width=\"1280\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>",
-      "availability": "available",
-      "missing_scans": 0
-    },
-    {
-      "number": 80,
-      "name": "IWA Japan",
-      "callsign": "IJ-TV",
-      "category": "wrestlers",
-      "tagline": "24/7 IWA Japan",
-      "archived": false,
-      "id": "ij-tv",
-      "tube": "Other Japanese Wrestling Tube",
-      "now": {
-        "title": "IWA Japan",
-        "episode": "IWA JAPAN - 03-07, 04-03 & - IWA Korakuen 5 Big Death Match · May 1, 1995",
-        "start": "2026-11-28T14:26:38.843000Z",
-        "end": "2026-11-28T16:26:22.773000Z",
-        "stream_url": ""
-      },
-      "next": {
-        "title": "IWA Japan",
-        "episode": "IWA JAPAN – IWA – Opening Glass Death Match · May 1, 1995",
-        "start": "2026-11-28T16:26:22.773000Z",
-        "end": "2026-11-28T18:11:05.613000Z",
-        "stream_url": ""
-      },
-      "next2": {
-        "title": "IWA Japan – Let's Go Volume 2",
-        "episode": "Jan 13, 2001 · Part 2",
-        "start": "2026-11-28T18:11:05.613000Z",
-        "end": "2026-11-28T19:10:03.733000Z",
-        "stream_url": ""
-      },
-      "guide_slots": 3,
-      "existing_embed": false,
-      "legacy_channel_number": null,
-      "player_type": "shared",
-      "embed_url": "https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ij-tv",
-      "embed_html": "<iframe src=\"https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ij-tv\" width=\"1280\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>",
-      "availability": "available",
-      "missing_scans": 0
-    },
-    {
       "number": 88,
       "id": "kaientai-dojo",
       "name": "Kaientai Dojo",
@@ -4638,45 +4568,6 @@
       "embed_url": "https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=muta",
       "embed_html": "<iframe src=\"https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=muta\" width=\"1280\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>",
       "player_type": "shared",
-      "availability": "available",
-      "missing_scans": 0
-    },
-    {
-      "number": 149,
-      "name": "Wrestle 1",
-      "callsign": "W1-TV",
-      "category": "wrestlers",
-      "tagline": "24/7 Wrestle 1",
-      "archived": false,
-      "id": "w1-tv",
-      "tube": "Other Japanese Wrestling Tube",
-      "now": {
-        "title": "WRESTLE-1 Tour 2015 Sunrise- Tag 3: NEW YEAR FIGHT",
-        "episode": "Jan 30, 2015",
-        "start": "2026-11-28T13:14:06.616000Z",
-        "end": "2026-11-28T15:14:06.646000Z",
-        "stream_url": ""
-      },
-      "next": {
-        "title": "WRESTLE-1 Tour 2019 Flashing Summer- Tag 1",
-        "episode": "Jan 8, 2019",
-        "start": "2026-11-28T15:14:06.646000Z",
-        "end": "2026-11-28T17:14:06.166000Z",
-        "stream_url": ""
-      },
-      "next2": {
-        "title": "WRESTLE-1 Tour 2019 Triumph- Tag 4",
-        "episode": "May 13, 2019",
-        "start": "2026-11-28T17:14:06.166000Z",
-        "end": "2026-11-28T19:17:03.536000Z",
-        "stream_url": ""
-      },
-      "guide_slots": 3,
-      "existing_embed": false,
-      "legacy_channel_number": null,
-      "player_type": "shared",
-      "embed_url": "https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=w1-tv",
-      "embed_html": "<iframe src=\"https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=w1-tv\" width=\"1280\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>",
       "availability": "available",
       "missing_scans": 0
     },
@@ -5239,26 +5130,20 @@
       "id": "si-tv",
       "tube": "Shoot / MMA Tube",
       "now": {
-        "title": "Wrestling Shoot Interviews",
-        "episode": "Ric Flair Shoot Interview · Part 4",
-        "start": "2026-11-28T11:40:59.433000Z",
-        "end": "2026-11-28T14:43:14.203000Z",
-        "stream_url": ""
-      },
-      "next": {
         "title": "You Shoot Tamara Lynn Sytch",
         "episode": "",
         "start": "2026-11-28T14:43:14.203000Z",
         "end": "2026-11-28T17:05:07.733000Z",
         "stream_url": ""
       },
-      "next2": {
+      "next": {
         "title": "The Phenomenal Interview AJ Styles",
         "episode": "",
         "start": "2026-11-28T17:05:07.733000Z",
         "end": "2026-11-28T18:32:38.643000Z",
         "stream_url": ""
       },
+      "next2": null,
       "guide_slots": 3,
       "existing_embed": false,
       "legacy_channel_number": null,
@@ -5582,123 +5467,6 @@
       "missing_scans": 0
     },
     {
-      "number": 119,
-      "name": "SMW TV",
-      "callsign": "ST-TV",
-      "category": "wrestlers",
-      "tagline": "24/7 SMW TV",
-      "archived": false,
-      "id": "st-tv",
-      "tube": "Territories / Classic US Tube",
-      "now": {
-        "title": "SMW",
-        "episode": "SMW Fire on the Mountain · Aug 8, 1992",
-        "start": "2026-11-28T13:57:06.151000Z",
-        "end": "2026-11-28T15:54:45.251000Z",
-        "stream_url": ""
-      },
-      "next": {
-        "title": "SMW",
-        "episode": "SMW TV · Aug 8, 1992",
-        "start": "2026-11-28T15:54:45.251000Z",
-        "end": "2026-11-28T16:39:44.841000Z",
-        "stream_url": ""
-      },
-      "next2": {
-        "title": "SMW",
-        "episode": "SMW TV · Jan 1, 1994",
-        "start": "2026-11-28T16:39:44.841000Z",
-        "end": "2026-11-28T17:28:53.541000Z",
-        "stream_url": ""
-      },
-      "guide_slots": 5,
-      "existing_embed": false,
-      "legacy_channel_number": null,
-      "player_type": "shared",
-      "embed_url": "https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=st-tv",
-      "embed_html": "<iframe src=\"https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=st-tv\" width=\"1280\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>",
-      "availability": "available",
-      "missing_scans": 0
-    },
-    {
-      "number": 131,
-      "name": "USWA TV",
-      "callsign": "UT-TV",
-      "category": "wrestlers",
-      "tagline": "24/7 USWA TV",
-      "archived": false,
-      "id": "ut-tv",
-      "tube": "Territories / Classic US Tube",
-      "now": {
-        "title": "USWA Memphis Wrestling 1990",
-        "episode": "USWA Championship Sports · Mar 10, 1990",
-        "start": "2026-11-28T13:54:47.436000Z",
-        "end": "2026-11-28T15:40:41.016000Z",
-        "stream_url": ""
-      },
-      "next": {
-        "title": "USWA Memphis Wrestling 1991",
-        "episode": "Jun 8, 1991",
-        "start": "2026-11-28T15:40:41.016000Z",
-        "end": "2026-11-28T16:47:01.126000Z",
-        "stream_url": ""
-      },
-      "next2": {
-        "title": "USWA Memphis Wrestling 1990",
-        "episode": "USWA Challenge · Jul 1, 1990",
-        "start": "2026-11-28T16:47:01.126000Z",
-        "end": "2026-11-28T17:44:44.796000Z",
-        "stream_url": ""
-      },
-      "guide_slots": 4,
-      "existing_embed": false,
-      "legacy_channel_number": null,
-      "player_type": "shared",
-      "embed_url": "https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ut-tv",
-      "embed_html": "<iframe src=\"https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ut-tv\" width=\"1280\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>",
-      "availability": "available",
-      "missing_scans": 0
-    },
-    {
-      "number": 133,
-      "name": "Von Erich",
-      "callsign": "VE-TV",
-      "category": "wrestlers",
-      "tagline": "24/7 Von Erich",
-      "archived": false,
-      "id": "ve-tv",
-      "tube": "Territories / Classic US Tube",
-      "now": {
-        "title": "WORLD CLASS Championship Wrestling Terry Taylor Chris Adams 1988 Feud",
-        "episode": "",
-        "start": "2026-11-28T14:27:27.894000Z",
-        "end": "2026-11-28T15:59:18.234000Z",
-        "stream_url": ""
-      },
-      "next": {
-        "title": "Rick Rude vs. Bruiser Brody WCCW Heavyweight Championship World Class Championship…",
-        "episode": "May 17, 1986",
-        "start": "2026-11-28T15:59:18.234000Z",
-        "end": "2026-11-28T16:12:12.104000Z",
-        "stream_url": ""
-      },
-      "next2": {
-        "title": "WCCW Supercards",
-        "episode": "WCCW 1st Cotton Bowl Extravaganza · Oct 27, 1984",
-        "start": "2026-11-28T16:12:12.104000Z",
-        "end": "2026-11-28T17:44:32.674000Z",
-        "stream_url": ""
-      },
-      "guide_slots": 5,
-      "existing_embed": false,
-      "legacy_channel_number": null,
-      "player_type": "shared",
-      "embed_url": "https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ve-tv",
-      "embed_html": "<iframe src=\"https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ve-tv\" width=\"1280\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>",
-      "availability": "available",
-      "missing_scans": 0
-    },
-    {
       "number": 31,
       "name": "American Wrestling Association",
       "callsign": "AMER",
@@ -5720,50 +5488,6 @@
       "missing_scans": 2,
       "suggested_replacements": [
         "awa"
-      ]
-    },
-    {
-      "number": 81,
-      "name": "Portland Wrestling",
-      "callsign": "P-TV",
-      "category": "promotions",
-      "tagline": "24/7 Portland Wrestling",
-      "archived": false,
-      "id": "p-tv",
-      "tube": "Territories / Classic US Tube",
-      "now": {
-        "title": "Portland Wrestling In The Seventies And Early Eighties",
-        "episode": "Portland Wrestling - SHOW · Jun 29, 1985",
-        "start": "2026-11-22T19:06:52.096000Z",
-        "end": "2026-11-22T20:51:07.366000Z",
-        "stream_url": ""
-      },
-      "next": {
-        "title": "Roddy Piper & Rick Martel vs. Kiwi Sheepherders",
-        "episode": "May 3, 1980",
-        "start": "2026-11-22T20:51:07.366000Z",
-        "end": "2026-11-22T21:26:16.036000Z",
-        "stream_url": ""
-      },
-      "next2": {
-        "title": "Bonny Eagle High School vs. Portland High School Mens Varsity Wrestling",
-        "episode": "",
-        "start": "2026-11-22T21:26:16.036000Z",
-        "end": "2026-11-22T23:25:39.746000Z",
-        "stream_url": ""
-      },
-      "guide_slots": 4,
-      "existing_embed": false,
-      "legacy_channel_number": null,
-      "player_type": "shared",
-      "embed_url": "https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=p-tv",
-      "embed_html": "<iframe src=\"https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=p-tv\" width=\"1280\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>",
-      "availability": "unavailable",
-      "missing_scans": 2,
-      "suggested_replacements": [
-        "rndm",
-        "midsouth",
-        "memphis"
       ]
     },
     {
@@ -5816,24 +5540,24 @@
       "id": "yr-1975",
       "tube": "Years / Mixed Wrestling Tube",
       "now": {
-        "title": "05.02 Dory Funk Jr & Terry Funk vs. Giant Baba & Jumbo Tsuruta NWA Big Time Wrestling",
-        "episode": "1975",
-        "start": "2026-11-28T14:08:18.960000Z",
-        "end": "2026-11-28T14:43:08.570000Z",
-        "stream_url": ""
-      },
-      "next": {
         "title": "09.10 Antonio Inoki vs. Lou Thesz NJPW Toukon Series Day 38",
         "episode": "1975",
         "start": "2026-11-28T14:43:08.570000Z",
         "end": "2026-11-28T15:05:31.400000Z",
         "stream_url": ""
       },
-      "next2": {
+      "next": {
         "title": "09.12 Giant Baba vs. Harley Race AJPW Open Championship League Day 4",
         "episode": "1975",
         "start": "2026-11-28T15:05:31.400000Z",
         "end": "2026-11-28T15:36:47.780000Z",
+        "stream_url": ""
+      },
+      "next2": {
+        "title": "09.12 Horst Hoffman vs. Jumbo Tsuruta AJPW Open Championship League Day 4",
+        "episode": "1975",
+        "start": "2026-11-28T15:36:47.780000Z",
+        "end": "2026-11-28T15:54:53.850000Z",
         "stream_url": ""
       },
       "guide_slots": 9,
@@ -6050,24 +5774,24 @@
       "id": "yr-1981",
       "tube": "Years / Mixed Wrestling Tube",
       "now": {
-        "title": "01.18 Giant Baba vs. Verne Gagne AJPW New Year Giant Series Day 13",
-        "episode": "1981",
-        "start": "2026-11-28T14:14:01.039000Z",
-        "end": "2026-11-28T14:43:03.869000Z",
-        "stream_url": ""
-      },
-      "next": {
         "title": "02.06 Gino Hernandez vs. Wahoo McDaniel Houston Wrestling",
         "episode": "1981",
         "start": "2026-11-28T14:43:03.869000Z",
         "end": "2026-11-28T15:00:20.429000Z",
         "stream_url": ""
       },
-      "next2": {
+      "next": {
         "title": "02.12 Dick Murdoch vs. Harley Race AJPW Excite Series Day 2",
         "episode": "1981",
         "start": "2026-11-28T15:00:20.429000Z",
         "end": "2026-11-28T15:17:51.969000Z",
+        "stream_url": ""
+      },
+      "next2": {
+        "title": "02.15 Giant Baba vs. Harley Race AJPW Excite Series Day 5",
+        "episode": "1981",
+        "start": "2026-11-28T15:17:51.969000Z",
+        "end": "2026-11-28T15:52:30.479000Z",
         "stream_url": ""
       },
       "guide_slots": 11,
@@ -6622,24 +6346,24 @@
       "tagline": "Every promotion, every show that aired in 1996",
       "archived": false,
       "now": {
-        "title": "RINGS – Maelstrom IV",
-        "episode": "Jun 29, 1996",
-        "start": "2026-11-28T12:48:50.203000Z",
-        "end": "2026-11-28T14:44:30.243000Z",
-        "stream_url": ""
-      },
-      "next": {
         "title": "WCW Saturday Night",
         "episode": "Feb 24, 1996",
         "start": "2026-11-28T14:44:30.243000Z",
         "end": "2026-11-28T16:41:09.273000Z",
         "stream_url": ""
       },
-      "next2": {
+      "next": {
         "title": "WCW Pro Wrestling",
         "episode": "Oct 1996",
         "start": "2026-11-28T16:41:09.273000Z",
         "end": "2026-11-28T17:55:17.813000Z",
+        "stream_url": ""
+      },
+      "next2": {
+        "title": "RINGS – Maelstrom V",
+        "episode": "Jul 16, 1996",
+        "start": "2026-11-28T17:55:17.813000Z",
+        "end": "2026-11-28T19:51:09.433000Z",
         "stream_url": ""
       },
       "guide_slots": 4,
@@ -6959,6 +6683,276 @@
       "availability": "unavailable",
       "missing_scans": 2,
       "suggested_replacements": []
+    },
+    {
+      "number": 79,
+      "name": "HUSTLE -",
+      "callsign": "HUSTLE",
+      "category": "wrestlers",
+      "tagline": "24/7 HUSTLE -",
+      "archived": false,
+      "id": "hustle",
+      "tube": "Puro Tube",
+      "now": {
+        "title": "Hustle – Hustle 6",
+        "episode": "Oct 23, 2004",
+        "start": "2026-11-28T13:05:25.506000Z",
+        "end": "2026-11-28T16:22:17.996000Z",
+        "stream_url": ""
+      },
+      "next": {
+        "title": "HUSTLE – HUSTLE House Christmas Special 1",
+        "episode": "Dec 23, 2004",
+        "start": "2026-11-28T16:22:17.996000Z",
+        "end": "2026-11-28T18:41:48.766000Z",
+        "stream_url": ""
+      },
+      "next2": null,
+      "guide_slots": 2,
+      "existing_embed": false,
+      "legacy_channel_number": null,
+      "player_type": "shared",
+      "embed_url": "https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hustle",
+      "embed_html": "<iframe src=\"https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hustle\" width=\"1280\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>",
+      "availability": "available",
+      "missing_scans": 0
+    },
+    {
+      "number": 80,
+      "name": "IWA Japan",
+      "callsign": "IJ-TV",
+      "category": "wrestlers",
+      "tagline": "24/7 IWA Japan",
+      "archived": false,
+      "id": "ij-tv",
+      "tube": "Puro Tube",
+      "now": {
+        "title": "IWA Japan",
+        "episode": "IWA JAPAN - 03-07, 04-03 & - IWA Korakuen 5 Big Death Match · May 1, 1995",
+        "start": "2026-11-28T14:26:38.843000Z",
+        "end": "2026-11-28T16:26:22.773000Z",
+        "stream_url": ""
+      },
+      "next": {
+        "title": "IWA Japan",
+        "episode": "IWA JAPAN – IWA – Opening Glass Death Match · May 1, 1995",
+        "start": "2026-11-28T16:26:22.773000Z",
+        "end": "2026-11-28T18:11:05.613000Z",
+        "stream_url": ""
+      },
+      "next2": {
+        "title": "IWA Japan – Let's Go Volume 2",
+        "episode": "Jan 13, 2001 · Part 2",
+        "start": "2026-11-28T18:11:05.613000Z",
+        "end": "2026-11-28T19:10:03.733000Z",
+        "stream_url": ""
+      },
+      "guide_slots": 3,
+      "existing_embed": false,
+      "legacy_channel_number": null,
+      "player_type": "shared",
+      "embed_url": "https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ij-tv",
+      "embed_html": "<iframe src=\"https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ij-tv\" width=\"1280\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>",
+      "availability": "available",
+      "missing_scans": 0
+    },
+    {
+      "number": 149,
+      "name": "Wrestle 1",
+      "callsign": "W1-TV",
+      "category": "wrestlers",
+      "tagline": "24/7 Wrestle 1",
+      "archived": false,
+      "id": "w1-tv",
+      "tube": "Puro Tube",
+      "now": {
+        "title": "WRESTLE-1 Tour 2015 Sunrise- Tag 3: NEW YEAR FIGHT",
+        "episode": "Jan 30, 2015",
+        "start": "2026-11-28T13:14:06.616000Z",
+        "end": "2026-11-28T15:14:06.646000Z",
+        "stream_url": ""
+      },
+      "next": {
+        "title": "WRESTLE-1 Tour 2019 Flashing Summer- Tag 1",
+        "episode": "Jan 8, 2019",
+        "start": "2026-11-28T15:14:06.646000Z",
+        "end": "2026-11-28T17:14:06.166000Z",
+        "stream_url": ""
+      },
+      "next2": {
+        "title": "WRESTLE-1 Tour 2019 Triumph- Tag 4",
+        "episode": "May 13, 2019",
+        "start": "2026-11-28T17:14:06.166000Z",
+        "end": "2026-11-28T19:17:03.536000Z",
+        "stream_url": ""
+      },
+      "guide_slots": 3,
+      "existing_embed": false,
+      "legacy_channel_number": null,
+      "player_type": "shared",
+      "embed_url": "https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=w1-tv",
+      "embed_html": "<iframe src=\"https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=w1-tv\" width=\"1280\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>",
+      "availability": "available",
+      "missing_scans": 0
+    },
+    {
+      "number": 119,
+      "name": "SMW TV",
+      "callsign": "ST-TV",
+      "category": "wrestlers",
+      "tagline": "24/7 SMW TV",
+      "archived": false,
+      "id": "st-tv",
+      "tube": "Retro Wrestling Tube",
+      "now": {
+        "title": "SMW",
+        "episode": "SMW Fire on the Mountain · Aug 8, 1992",
+        "start": "2026-11-28T13:57:06.151000Z",
+        "end": "2026-11-28T15:54:45.251000Z",
+        "stream_url": ""
+      },
+      "next": {
+        "title": "SMW",
+        "episode": "SMW TV · Aug 8, 1992",
+        "start": "2026-11-28T15:54:45.251000Z",
+        "end": "2026-11-28T16:39:44.841000Z",
+        "stream_url": ""
+      },
+      "next2": {
+        "title": "SMW",
+        "episode": "SMW TV · Jan 1, 1994",
+        "start": "2026-11-28T16:39:44.841000Z",
+        "end": "2026-11-28T17:28:53.541000Z",
+        "stream_url": ""
+      },
+      "guide_slots": 5,
+      "existing_embed": false,
+      "legacy_channel_number": null,
+      "player_type": "shared",
+      "embed_url": "https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=st-tv",
+      "embed_html": "<iframe src=\"https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=st-tv\" width=\"1280\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>",
+      "availability": "available",
+      "missing_scans": 0
+    },
+    {
+      "number": 131,
+      "name": "USWA TV",
+      "callsign": "UT-TV",
+      "category": "wrestlers",
+      "tagline": "24/7 USWA TV",
+      "archived": false,
+      "id": "ut-tv",
+      "tube": "Retro Wrestling Tube",
+      "now": {
+        "title": "USWA Memphis Wrestling 1990",
+        "episode": "USWA Championship Sports · Mar 10, 1990",
+        "start": "2026-11-28T13:54:47.436000Z",
+        "end": "2026-11-28T15:40:41.016000Z",
+        "stream_url": ""
+      },
+      "next": {
+        "title": "USWA Memphis Wrestling 1991",
+        "episode": "Jun 8, 1991",
+        "start": "2026-11-28T15:40:41.016000Z",
+        "end": "2026-11-28T16:47:01.126000Z",
+        "stream_url": ""
+      },
+      "next2": {
+        "title": "USWA Memphis Wrestling 1990",
+        "episode": "USWA Challenge · Jul 1, 1990",
+        "start": "2026-11-28T16:47:01.126000Z",
+        "end": "2026-11-28T17:44:44.796000Z",
+        "stream_url": ""
+      },
+      "guide_slots": 4,
+      "existing_embed": false,
+      "legacy_channel_number": null,
+      "player_type": "shared",
+      "embed_url": "https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ut-tv",
+      "embed_html": "<iframe src=\"https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ut-tv\" width=\"1280\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>",
+      "availability": "available",
+      "missing_scans": 0
+    },
+    {
+      "number": 133,
+      "name": "Von Erich",
+      "callsign": "VE-TV",
+      "category": "wrestlers",
+      "tagline": "24/7 Von Erich",
+      "archived": false,
+      "id": "ve-tv",
+      "tube": "Retro Wrestling Tube",
+      "now": {
+        "title": "WORLD CLASS Championship Wrestling Terry Taylor Chris Adams 1988 Feud",
+        "episode": "",
+        "start": "2026-11-28T14:27:27.894000Z",
+        "end": "2026-11-28T15:59:18.234000Z",
+        "stream_url": ""
+      },
+      "next": {
+        "title": "Rick Rude vs. Bruiser Brody WCCW Heavyweight Championship World Class Championship…",
+        "episode": "May 17, 1986",
+        "start": "2026-11-28T15:59:18.234000Z",
+        "end": "2026-11-28T16:12:12.104000Z",
+        "stream_url": ""
+      },
+      "next2": {
+        "title": "WCCW Supercards",
+        "episode": "WCCW 1st Cotton Bowl Extravaganza · Oct 27, 1984",
+        "start": "2026-11-28T16:12:12.104000Z",
+        "end": "2026-11-28T17:44:32.674000Z",
+        "stream_url": ""
+      },
+      "guide_slots": 5,
+      "existing_embed": false,
+      "legacy_channel_number": null,
+      "player_type": "shared",
+      "embed_url": "https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ve-tv",
+      "embed_html": "<iframe src=\"https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ve-tv\" width=\"1280\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>",
+      "availability": "available",
+      "missing_scans": 0
+    },
+    {
+      "number": 81,
+      "name": "Portland Wrestling",
+      "callsign": "P-TV",
+      "category": "promotions",
+      "tagline": "24/7 Portland Wrestling",
+      "archived": false,
+      "id": "p-tv",
+      "tube": "Retro Wrestling Tube",
+      "now": {
+        "title": "Portland Wrestling In The Seventies And Early Eighties",
+        "episode": "Portland Wrestling - SHOW · Jun 29, 1985",
+        "start": "2026-11-22T19:06:52.096000Z",
+        "end": "2026-11-22T20:51:07.366000Z",
+        "stream_url": ""
+      },
+      "next": {
+        "title": "Roddy Piper & Rick Martel vs. Kiwi Sheepherders",
+        "episode": "May 3, 1980",
+        "start": "2026-11-22T20:51:07.366000Z",
+        "end": "2026-11-22T21:26:16.036000Z",
+        "stream_url": ""
+      },
+      "next2": {
+        "title": "Bonny Eagle High School vs. Portland High School Mens Varsity Wrestling",
+        "episode": "",
+        "start": "2026-11-22T21:26:16.036000Z",
+        "end": "2026-11-22T23:25:39.746000Z",
+        "stream_url": ""
+      },
+      "guide_slots": 4,
+      "existing_embed": false,
+      "legacy_channel_number": null,
+      "player_type": "shared",
+      "embed_url": "https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=p-tv",
+      "embed_html": "<iframe src=\"https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=p-tv\" width=\"1280\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>",
+      "availability": "unavailable",
+      "missing_scans": 2,
+      "suggested_replacements": [
+        "rndm"
+      ]
     }
   ],
   "embed_ready_count": 159,
@@ -6974,6 +6968,12 @@
     "renumbered": [],
     "details_changed": [],
     "recategorized": [
+      "hustle",
+      "ij-tv",
+      "w1-tv",
+      "st-tv",
+      "ut-tv",
+      "ve-tv",
       "p-tv"
     ],
     "review": []

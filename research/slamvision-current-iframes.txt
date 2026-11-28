@@ -325,12 +325,6 @@ Dragongate (dgtv)
 Frontier Martial-Arts Wrestling (fmw)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=fmw" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-HUSTLE - (hustle)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hustle" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-IWA Japan (ij-tv)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ij-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
 Kaientai Dojo (kaientai-dojo)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=kaientai-dojo" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
@@ -342,9 +336,6 @@ Osaka Pro Wrestling (osaka-pro)
 
 The Great Muta (muta)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=muta" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-Wrestle 1 (w1-tv)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=w1-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 
 === Indies / Hardcore Tube ===
@@ -414,15 +405,6 @@ Memphis Wrestling (memphis)
 
 Mid-South Wrestling (midsouth)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=midsouth" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-SMW TV (st-tv)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=st-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-USWA TV (ut-tv)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ut-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-Von Erich (ve-tv)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ve-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 
 === Years / Mixed Wrestling Tube ===
@@ -512,4 +494,26 @@ Random wrestling (rndm)
 
 
 === Needs Review ===
+
+=== Puro Tube ===
+HUSTLE - (hustle)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hustle" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+IWA Japan (ij-tv)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ij-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+Wrestle 1 (w1-tv)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=w1-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+
+=== Retro Wrestling Tube ===
+SMW TV (st-tv)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=st-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+USWA TV (ut-tv)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ut-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+Von Erich (ve-tv)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ve-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 

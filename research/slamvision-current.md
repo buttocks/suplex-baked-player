@@ -1,6 +1,6 @@
 # SlamVision channel embeds by Baked.live tube
 
-Last catalog update: 2026-11-28T14:42:03.365417+00:00
+Last catalog update: 2026-11-28T14:44:34.275280+00:00
 
 Active: 159 · Tracked: 183
 
@@ -178,7 +178,7 @@ Provider dials change; iframe URLs use stable feed IDs.
 |---|---:|---|---|
 | DDT Pro-Wrestling (ddt-pro) | 63 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ddt-pro) |
 
-## Other Japanese Wrestling Tube (11 active)
+## Other Japanese Wrestling Tube (8 active)
 
 | Feed · Stable ID | Upstream # | Availability | Player |
 |---|---:|---|---|
@@ -186,13 +186,10 @@ Provider dials change; iframe URLs use stable feed IDs.
 | Big Japan Pro Wrestling (big-japan) | 58 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=big-japan) |
 | Dragongate (dgtv) | 65 | available | [Open](https://buttocks.github.io/suplex-baked-player/dragongate-slamvision.html) |
 | Frontier Martial-Arts Wrestling (fmw) | 76 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=fmw) |
-| HUSTLE - (hustle) | 79 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hustle) |
-| IWA Japan (ij-tv) | 80 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ij-tv) |
 | Kaientai Dojo (kaientai-dojo) | 88 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=kaientai-dojo) |
 | Michinoku Pro Wrestling (michinoku-pro) | 93 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=michinoku-pro) |
 | Osaka Pro Wrestling (osaka-pro) | 110 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=osaka-pro) |
 | The Great Muta (muta) | 126 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=muta) |
-| Wrestle 1 (w1-tv) | 149 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=w1-tv) |
 | Big Japan Pro Wrestling (bjw) | 37 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/bjw-slamvision.html) |
 
 ## Indies / Hardcore Tube (12 active)
@@ -223,7 +220,7 @@ Provider dials change; iframe URLs use stable feed IDs.
 | UWFi (uwfi-i-tv) | 132 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=uwfi-i-tv) |
 | MMA (mma-tv) | 65 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/mma-slamvision.html) |
 
-## Territories / Classic US Tube (8 active)
+## Territories / Classic US Tube (5 active)
 
 | Feed · Stable ID | Upstream # | Availability | Player |
 |---|---:|---|---|
@@ -232,11 +229,7 @@ Provider dials change; iframe URLs use stable feed IDs.
 | Jim Crockett Network (nwa-crockett) | 82 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=nwa-crockett) |
 | Memphis Wrestling (memphis) | 92 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=memphis) |
 | Mid-South Wrestling (midsouth) | 94 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=midsouth) |
-| SMW TV (st-tv) | 119 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=st-tv) |
-| USWA TV (ut-tv) | 131 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ut-tv) |
-| Von Erich (ve-tv) | 133 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ve-tv) |
 | American Wrestling Association (amer) | 31 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=amer) |
-| Portland Wrestling (p-tv) | 81 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=p-tv) |
 | The Territories (territories) | 98 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=territories) |
 
 ## Years / Mixed Wrestling Tube (28 active)
@@ -278,4 +271,21 @@ Provider dials change; iframe URLs use stable feed IDs.
 
 | Feed · Stable ID | Upstream # | Availability | Player |
 |---|---:|---|---|
+
+## Puro Tube (3 active)
+
+| Feed · Stable ID | Upstream # | Availability | Player |
+|---|---:|---|---|
+| HUSTLE - (hustle) | 79 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hustle) |
+| IWA Japan (ij-tv) | 80 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ij-tv) |
+| Wrestle 1 (w1-tv) | 149 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=w1-tv) |
+
+## Retro Wrestling Tube (3 active)
+
+| Feed · Stable ID | Upstream # | Availability | Player |
+|---|---:|---|---|
+| SMW TV (st-tv) | 119 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=st-tv) |
+| USWA TV (ut-tv) | 131 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ut-tv) |
+| Von Erich (ve-tv) | 133 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ve-tv) |
+| Portland Wrestling (p-tv) | 81 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=p-tv) |
 
