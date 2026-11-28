@@ -184,18 +184,18 @@ def rebuild(prev, upstream, guide, now):
             if any(c.get(k) != new.get(k) for k in ("tagline", "category", "archived")):
                 changes["details_changed"].append(c["id"])
             c.update({k: new.get(k) for k in FIELDS})
-            # Promote previously unclassified feeds without changing stable IDs or embeds.
-            if c.get("tube") == "Needs Review":
-                proposed = classify(c)
-                if proposed != "Needs Review":
-                    c["tube"] = proposed
-                    changes["recategorized"].append(c["id"])
             c["availability"], c["missing_scans"] = "available", 0
             if c["id"] in guide_by_id:
                 now_show, upcoming = guide_programs(guide_by_id[c["id"]], now)
                 c.update({"now": now_show, "next": upcoming[0] if upcoming else None,
                           "next2": upcoming[1] if len(upcoming) > 1 else None,
                           "guide_slots": len(guide_by_id[c["id"]])})
+        # Apply stable category overrides to unavailable entries too.
+        if c.get("tube") == "Needs Review":
+            proposed = classify(c)
+            if proposed != "Needs Review":
+                c["tube"] = proposed
+                changes["recategorized"].append(c["id"])
         entries.append(c)
     for id, new in incoming.items():
         tube = classify(new)
