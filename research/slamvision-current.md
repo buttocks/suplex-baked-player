@@ -1,6 +1,6 @@
 # SlamVision channel embeds by Baked.live tube
 
-Last catalog update: 2026-11-28T14:40:40.507097+00:00
+Last catalog update: 2026-11-28T14:42:03.365417+00:00
 
 Active: 159 · Tracked: 183
 
@@ -236,6 +236,7 @@ Provider dials change; iframe URLs use stable feed IDs.
 | USWA TV (ut-tv) | 131 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ut-tv) |
 | Von Erich (ve-tv) | 133 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ve-tv) |
 | American Wrestling Association (amer) | 31 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=amer) |
+| Portland Wrestling (p-tv) | 81 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=p-tv) |
 | The Territories (territories) | 98 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=territories) |
 
 ## Years / Mixed Wrestling Tube (28 active)
@@ -277,5 +278,4 @@ Provider dials change; iframe URLs use stable feed IDs.
 
 | Feed · Stable ID | Upstream # | Availability | Player |
 |---|---:|---|---|
-| Portland Wrestling (p-tv) | 81 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=p-tv) |
 

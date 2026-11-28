@@ -1,6 +1,6 @@
 {
-  "snapshot_utc": "2026-11-28T14:40:40.507097+00:00",
-  "last_updated_utc": "2026-11-28T14:40:40.507097+00:00",
+  "snapshot_utc": "2026-11-28T14:42:03.365417+00:00",
+  "last_updated_utc": "2026-11-28T14:42:03.365417+00:00",
   "total": 159,
   "tracked_total": 183,
   "destination_tubes": {
@@ -2953,23 +2953,23 @@
       "archived": false,
       "now": {
         "title": "WCW Main Event",
-        "episode": "Nov 4, 1990",
-        "start": "2026-11-28T13:46:51.723000Z",
-        "end": "2026-11-28T14:41:37.843000Z",
-        "stream_url": ""
-      },
-      "next": {
-        "title": "WCW Main Event",
         "episode": "Nov 22, 1992",
         "start": "2026-11-28T14:41:37.843000Z",
         "end": "2026-11-28T15:22:18.313000Z",
         "stream_url": ""
       },
-      "next2": {
+      "next": {
         "title": "WCW Main Event",
         "episode": "Feb 23, 1992",
         "start": "2026-11-28T15:22:18.313000Z",
         "end": "2026-11-28T16:13:53.943000Z",
+        "stream_url": ""
+      },
+      "next2": {
+        "title": "WCW Main Event",
+        "episode": "Jan 20, 1991",
+        "start": "2026-11-28T16:13:53.943000Z",
+        "end": "2026-11-28T16:53:21.153000Z",
         "stream_url": ""
       },
       "guide_slots": 7,
@@ -4344,24 +4344,24 @@
       "tagline": "The Future Flies Here",
       "archived": false,
       "now": {
-        "title": "Masha Slamovich vs. Shoko Nakajima",
-        "episode": "Dragon Gate · Jul 2024",
-        "start": "2026-11-28T14:21:22.606000Z",
-        "end": "2026-11-28T14:41:10.866000Z",
-        "stream_url": ""
-      },
-      "next": {
         "title": "Speedball X Something vs. Calvin Tankman & Titus Alexander",
         "episode": "Dragon Gate · Jul 2024",
         "start": "2026-11-28T14:41:10.866000Z",
         "end": "2026-11-28T15:09:20.326000Z",
         "stream_url": ""
       },
-      "next2": {
+      "next": {
         "title": "YAMATO vs. Kota Minoura",
         "episode": "Dragon Gate · Jun 2024",
         "start": "2026-11-28T15:09:20.326000Z",
         "end": "2026-11-28T15:52:18.426000Z",
+        "stream_url": ""
+      },
+      "next2": {
+        "title": "Mascara Dorada vs. Black Beast vs. Prometo",
+        "episode": "Dragon Gate · Jun 2024",
+        "start": "2026-11-28T15:52:18.426000Z",
+        "end": "2026-11-28T16:07:28.256000Z",
         "stream_url": ""
       },
       "guide_slots": 6,
@@ -5723,6 +5723,50 @@
       ]
     },
     {
+      "number": 81,
+      "name": "Portland Wrestling",
+      "callsign": "P-TV",
+      "category": "promotions",
+      "tagline": "24/7 Portland Wrestling",
+      "archived": false,
+      "id": "p-tv",
+      "tube": "Territories / Classic US Tube",
+      "now": {
+        "title": "Portland Wrestling In The Seventies And Early Eighties",
+        "episode": "Portland Wrestling - SHOW · Jun 29, 1985",
+        "start": "2026-11-22T19:06:52.096000Z",
+        "end": "2026-11-22T20:51:07.366000Z",
+        "stream_url": ""
+      },
+      "next": {
+        "title": "Roddy Piper & Rick Martel vs. Kiwi Sheepherders",
+        "episode": "May 3, 1980",
+        "start": "2026-11-22T20:51:07.366000Z",
+        "end": "2026-11-22T21:26:16.036000Z",
+        "stream_url": ""
+      },
+      "next2": {
+        "title": "Bonny Eagle High School vs. Portland High School Mens Varsity Wrestling",
+        "episode": "",
+        "start": "2026-11-22T21:26:16.036000Z",
+        "end": "2026-11-22T23:25:39.746000Z",
+        "stream_url": ""
+      },
+      "guide_slots": 4,
+      "existing_embed": false,
+      "legacy_channel_number": null,
+      "player_type": "shared",
+      "embed_url": "https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=p-tv",
+      "embed_html": "<iframe src=\"https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=p-tv\" width=\"1280\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>",
+      "availability": "unavailable",
+      "missing_scans": 2,
+      "suggested_replacements": [
+        "rndm",
+        "midsouth",
+        "memphis"
+      ]
+    },
+    {
       "number": 98,
       "id": "territories",
       "name": "The Territories",
@@ -5967,24 +6011,24 @@
       "id": "yr-1980",
       "tube": "Years / Mixed Wrestling Tube",
       "now": {
-        "title": "04.18 Abdullah The Butcher vs. Terry Funk AJPW 8th Champion Carnival Day 18",
-        "episode": "1980",
-        "start": "2026-11-28T14:20:27.996000Z",
-        "end": "2026-11-28T14:41:04.696000Z",
-        "stream_url": ""
-      },
-      "next": {
         "title": "04.18 Giant Baba vs. Jumbo Tsuruta AJPW 8th Champion Carnival Day 18",
         "episode": "1980",
         "start": "2026-11-28T14:41:04.696000Z",
         "end": "2026-11-28T15:00:44.736000Z",
         "stream_url": ""
       },
-      "next2": {
+      "next": {
         "title": "04.21 Ken Patera vs. Pat Patterson WWF on MSG Network",
         "episode": "1980",
         "start": "2026-11-28T15:00:44.736000Z",
         "end": "2026-11-28T15:16:30.636000Z",
+        "stream_url": ""
+      },
+      "next2": {
+        "title": "04.26 Buddy Rose vs. Rick Martel PNW",
+        "episode": "1980",
+        "start": "2026-11-28T15:16:30.636000Z",
+        "end": "2026-11-28T15:43:12.376000Z",
         "stream_url": ""
       },
       "guide_slots": 11,
@@ -6539,24 +6583,24 @@
       "tagline": "Every promotion, every show that aired in 1995",
       "archived": false,
       "now": {
-        "title": "Kong vs. Kansai",
-        "episode": "Aug 30, 1995",
-        "start": "2026-11-28T14:14:45.233000Z",
-        "end": "2026-11-28T14:40:49.143000Z",
-        "stream_url": ""
-      },
-      "next": {
         "title": "WCW Prime",
         "episode": "Feb 1995",
         "start": "2026-11-28T14:40:49.143000Z",
         "end": "2026-11-28T15:46:43.183000Z",
         "stream_url": ""
       },
-      "next2": {
+      "next": {
         "title": "WCW Wrestling From Worldwide",
         "episode": "Sep 1995",
         "start": "2026-11-28T15:46:43.183000Z",
         "end": "2026-11-28T16:19:39.973000Z",
+        "stream_url": ""
+      },
+      "next2": {
+        "title": "WCW Wrestling From Worldwide",
+        "episode": "Aug 1995",
+        "start": "2026-11-28T16:19:39.973000Z",
+        "end": "2026-11-28T16:52:36.813000Z",
         "stream_url": ""
       },
       "guide_slots": 6,
@@ -6617,26 +6661,20 @@
       "tagline": "Every promotion, every show that aired in 1997",
       "archived": false,
       "now": {
-        "title": "WCW Worldwide",
-        "episode": "Aug 1997",
-        "start": "2026-11-28T13:10:57.008000Z",
-        "end": "2026-11-28T14:41:34.108000Z",
-        "stream_url": ""
-      },
-      "next": {
         "title": "IWA Mid-South",
         "episode": "IWA Mid-South Extreme Measures · Feb 20, 1997",
         "start": "2026-11-28T14:41:34.108000Z",
         "end": "2026-11-28T16:18:24.138000Z",
         "stream_url": ""
       },
-      "next2": {
+      "next": {
         "title": "WWF Wrestling From Shotgun Saturday Night",
         "episode": "Oct 1997",
         "start": "2026-11-28T16:18:24.138000Z",
         "end": "2026-11-28T18:42:24.158000Z",
         "stream_url": ""
       },
+      "next2": null,
       "guide_slots": 3,
       "existing_embed": false,
       "legacy_channel_number": null,
@@ -6812,24 +6850,24 @@
       "tagline": "Surprise TV: a different promotion and decade every show",
       "archived": false,
       "now": {
-        "title": "Sasaki vs. Sugiura",
-        "episode": "Nov 14, 2011",
-        "start": "2026-11-28T14:17:56.223000Z",
-        "end": "2026-11-28T14:41:19.263000Z",
-        "stream_url": ""
-      },
-      "next": {
         "title": "Shiozaki vs. Yoshie",
         "episode": "Nov 14, 2011",
         "start": "2026-11-28T14:41:19.263000Z",
         "end": "2026-11-28T14:58:39.303000Z",
         "stream_url": ""
       },
-      "next2": {
+      "next": {
         "title": "WWE Velocity",
         "episode": "Oct 19, 2002",
         "start": "2026-11-28T14:58:39.303000Z",
         "end": "2026-11-28T15:21:50.563000Z",
+        "stream_url": ""
+      },
+      "next2": {
+        "title": "NOAH Lethal Odyssey Tour 2026",
+        "episode": "Mar 21, 2026",
+        "start": "2026-11-28T15:21:50.563000Z",
+        "end": "2026-11-28T16:56:02.873000Z",
         "stream_url": ""
       },
       "guide_slots": 6,
@@ -6921,48 +6959,6 @@
       "availability": "unavailable",
       "missing_scans": 2,
       "suggested_replacements": []
-    },
-    {
-      "number": 81,
-      "name": "Portland Wrestling",
-      "callsign": "P-TV",
-      "category": "promotions",
-      "tagline": "24/7 Portland Wrestling",
-      "archived": false,
-      "id": "p-tv",
-      "tube": "Needs Review",
-      "now": {
-        "title": "Portland Wrestling In The Seventies And Early Eighties",
-        "episode": "Portland Wrestling - SHOW · Jun 29, 1985",
-        "start": "2026-11-22T19:06:52.096000Z",
-        "end": "2026-11-22T20:51:07.366000Z",
-        "stream_url": ""
-      },
-      "next": {
-        "title": "Roddy Piper & Rick Martel vs. Kiwi Sheepherders",
-        "episode": "May 3, 1980",
-        "start": "2026-11-22T20:51:07.366000Z",
-        "end": "2026-11-22T21:26:16.036000Z",
-        "stream_url": ""
-      },
-      "next2": {
-        "title": "Bonny Eagle High School vs. Portland High School Mens Varsity Wrestling",
-        "episode": "",
-        "start": "2026-11-22T21:26:16.036000Z",
-        "end": "2026-11-22T23:25:39.746000Z",
-        "stream_url": ""
-      },
-      "guide_slots": 4,
-      "existing_embed": false,
-      "legacy_channel_number": null,
-      "player_type": "shared",
-      "embed_url": "https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=p-tv",
-      "embed_html": "<iframe src=\"https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=p-tv\" width=\"1280\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>",
-      "availability": "unavailable",
-      "missing_scans": 2,
-      "suggested_replacements": [
-        "rndm"
-      ]
     }
   ],
   "embed_ready_count": 159,
@@ -6978,27 +6974,7 @@
     "renumbered": [],
     "details_changed": [],
     "recategorized": [
-      "raw-93",
-      "raw-94",
-      "raw-95",
-      "raw-97",
-      "raw-98",
-      "raw-99",
-      "raw-2000",
-      "raw-2001",
-      "cc-tv",
-      "hauwf",
-      "hustle",
-      "ij-tv",
-      "ajwc-tv",
-      "jwp",
-      "raw-96",
-      "piper",
-      "st-tv",
-      "ut-tv",
-      "ve-tv",
-      "w1-tv",
-      "xwf"
+      "p-tv"
     ],
     "review": []
   }
