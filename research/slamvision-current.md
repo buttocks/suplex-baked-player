@@ -1,6 +1,6 @@
 # SlamVision channel embeds by Baked.live tube
 
-Last catalog update: 2026-11-26T21:52:28.571199+00:00
+Last catalog update: 2026-11-28T14:40:40.507097+00:00
 
 Active: 159 · Tracked: 183
 
@@ -46,12 +46,14 @@ Provider dials change; iframe URLs use stable feed IDs.
 | Lucha Underground (lu-tv) | 58 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/lucha-underground-slamvision.html) |
 | Rey Mysterio Greatest Hits (619) | 83 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=619) |
 
-## Joshi Tube (8 active)
+## Joshi Tube (10 active)
 
 | Feed · Stable ID | Upstream # | Availability | Player |
 |---|---:|---|---|
 | Joshi Indies (joshi-indies) | 84 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=joshi-indies) |
 | Joshi Puroresu (joshi) | 85 | available | [Open](https://buttocks.github.io/suplex-baked-player/joshi-slamvision.html) |
+| AJW Classics (ajwc-tv) | 86 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ajwc-tv) |
+| JWP (jwp) | 87 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=jwp) |
 | Marigold (marigold) | 91 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=marigold) |
 | Stardom (star) | 121 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=star) |
 | Stardom 5Star Grand Prix (stardom-5star) | 122 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=stardom-5star) |
@@ -60,11 +62,22 @@ Provider dials change; iframe URLs use stable feed IDs.
 | TJPW (tjpw-tv) | 129 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=tjpw-tv) |
 | Io Shirai (io) | 50 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=io) |
 
-## WWF / WWE Tube (12 active)
+## WWF / WWE Tube (23 active)
 
 | Feed · Stable ID | Upstream # | Availability | Player |
 |---|---:|---|---|
+| 1993 RAW (raw-93) | 30 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-93) |
+| 1994 RAW (raw-94) | 31 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-94) |
+| 1995 RAW (raw-95) | 33 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-95) |
+| 1997 RAW (raw-97) | 36 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-97) |
+| 1998 RAW (raw-98) | 38 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-98) |
+| 1999 RAW (raw-99) | 40 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-99) |
+| 2000 RAW (raw-2000) | 42 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-2000) |
+| 2001 RAW (raw-2001) | 44 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-2001) |
+| Thanksgiving Network Today (cc-tv) | 61 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=cc-tv) |
 | John Cena (cena) | 83 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=cena) |
+| 1996 RAW (raw-96) | 113 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-96) |
+| Roddy Piper (piper) | 115 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=piper) |
 | The Hulk Hogan Network (hhn) | 127 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hhn) |
 | Wrestlemania (wm) | 150 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wm) |
 | Wwe (wwe) | 152 | available | [Open](https://buttocks.github.io/suplex-baked-player/wwe-slamvision.html) |
@@ -165,7 +178,7 @@ Provider dials change; iframe URLs use stable feed IDs.
 |---|---:|---|---|
 | DDT Pro-Wrestling (ddt-pro) | 63 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ddt-pro) |
 
-## Other Japanese Wrestling Tube (8 active)
+## Other Japanese Wrestling Tube (11 active)
 
 | Feed · Stable ID | Upstream # | Availability | Player |
 |---|---:|---|---|
@@ -173,13 +186,16 @@ Provider dials change; iframe URLs use stable feed IDs.
 | Big Japan Pro Wrestling (big-japan) | 58 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=big-japan) |
 | Dragongate (dgtv) | 65 | available | [Open](https://buttocks.github.io/suplex-baked-player/dragongate-slamvision.html) |
 | Frontier Martial-Arts Wrestling (fmw) | 76 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=fmw) |
+| HUSTLE - (hustle) | 79 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hustle) |
+| IWA Japan (ij-tv) | 80 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ij-tv) |
 | Kaientai Dojo (kaientai-dojo) | 88 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=kaientai-dojo) |
 | Michinoku Pro Wrestling (michinoku-pro) | 93 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=michinoku-pro) |
 | Osaka Pro Wrestling (osaka-pro) | 110 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=osaka-pro) |
 | The Great Muta (muta) | 126 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=muta) |
+| Wrestle 1 (w1-tv) | 149 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=w1-tv) |
 | Big Japan Pro Wrestling (bjw) | 37 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/bjw-slamvision.html) |
 
-## Indies / Hardcore Tube (11 active)
+## Indies / Hardcore Tube (12 active)
 
 | Feed · Stable ID | Upstream # | Availability | Player |
 |---|---:|---|---|
@@ -194,6 +210,7 @@ Provider dials change; iframe URLs use stable feed IDs.
 | Revolution Pro Wrestling (revpro) | 114 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=revpro) |
 | What Culture Pro Wrestling (wcpw) | 134 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wcpw) |
 | Wrestling Society X (wsx) | 151 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wsx) |
+| XWF (xwf) | 161 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=xwf) |
 | Maple leaf pro (mlp) | 59 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=mlp) |
 
 ## Shoot / MMA Tube (4 active)
@@ -206,14 +223,18 @@ Provider dials change; iframe URLs use stable feed IDs.
 | UWFi (uwfi-i-tv) | 132 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=uwfi-i-tv) |
 | MMA (mma-tv) | 65 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/mma-slamvision.html) |
 
-## Territories / Classic US Tube (4 active)
+## Territories / Classic US Tube (8 active)
 
 | Feed · Stable ID | Upstream # | Availability | Player |
 |---|---:|---|---|
 | American Wrestling Association (awa) | 56 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=awa) |
+| Herb Abrams Network (hauwf) | 78 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hauwf) |
 | Jim Crockett Network (nwa-crockett) | 82 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=nwa-crockett) |
 | Memphis Wrestling (memphis) | 92 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=memphis) |
 | Mid-South Wrestling (midsouth) | 94 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=midsouth) |
+| SMW TV (st-tv) | 119 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=st-tv) |
+| USWA TV (ut-tv) | 131 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ut-tv) |
+| Von Erich (ve-tv) | 133 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ve-tv) |
 | American Wrestling Association (amer) | 31 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=amer) |
 | The Territories (territories) | 98 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=territories) |
 
@@ -252,30 +273,9 @@ Provider dials change; iframe URLs use stable feed IDs.
 | Monday night wars (mnw) | 64 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=mnw) |
 | Tag Team (tag) | 91 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=tag) |
 
-## Needs Review (21 active)
+## Needs Review (0 active)
 
 | Feed · Stable ID | Upstream # | Availability | Player |
 |---|---:|---|---|
-| 1993 RAW (raw-93) | 30 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-93) |
-| 1994 RAW (raw-94) | 31 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-94) |
-| 1995 RAW (raw-95) | 33 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-95) |
-| 1997 RAW (raw-97) | 36 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-97) |
-| 1998 RAW (raw-98) | 38 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-98) |
-| 1999 RAW (raw-99) | 40 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-99) |
-| 2000 RAW (raw-2000) | 42 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-2000) |
-| 2001 RAW (raw-2001) | 44 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-2001) |
-| Thanksgiving Network Today (cc-tv) | 61 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=cc-tv) |
-| Herb Abrams Network (hauwf) | 78 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hauwf) |
-| HUSTLE - (hustle) | 79 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hustle) |
-| IWA Japan (ij-tv) | 80 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ij-tv) |
-| AJW Classics (ajwc-tv) | 86 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ajwc-tv) |
-| JWP (jwp) | 87 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=jwp) |
-| 1996 RAW (raw-96) | 113 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-96) |
-| Roddy Piper (piper) | 115 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=piper) |
-| SMW TV (st-tv) | 119 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=st-tv) |
-| USWA TV (ut-tv) | 131 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ut-tv) |
-| Von Erich (ve-tv) | 133 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ve-tv) |
-| Wrestle 1 (w1-tv) | 149 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=w1-tv) |
-| XWF (xwf) | 161 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=xwf) |
 | Portland Wrestling (p-tv) | 81 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=p-tv) |
 

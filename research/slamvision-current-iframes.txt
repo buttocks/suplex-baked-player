@@ -76,6 +76,12 @@ Joshi Indies (joshi-indies)
 Joshi Puroresu (joshi)
 <iframe src="https://buttocks.github.io/suplex-baked-player/joshi-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
+AJW Classics (ajwc-tv)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ajwc-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+JWP (jwp)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=jwp" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 Marigold (marigold)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=marigold" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
@@ -96,8 +102,41 @@ TJPW (tjpw-tv)
 
 
 === WWF / WWE Tube ===
+1993 RAW (raw-93)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-93" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+1994 RAW (raw-94)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-94" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+1995 RAW (raw-95)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-95" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+1997 RAW (raw-97)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-97" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+1998 RAW (raw-98)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-98" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+1999 RAW (raw-99)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-99" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+2000 RAW (raw-2000)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-2000" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+2001 RAW (raw-2001)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-2001" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+Thanksgiving Network Today (cc-tv)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=cc-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 John Cena (cena)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=cena" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+1996 RAW (raw-96)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-96" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+Roddy Piper (piper)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=piper" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 The Hulk Hogan Network (hhn)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hhn" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
@@ -286,6 +325,12 @@ Dragongate (dgtv)
 Frontier Martial-Arts Wrestling (fmw)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=fmw" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
+HUSTLE - (hustle)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hustle" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+IWA Japan (ij-tv)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ij-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 Kaientai Dojo (kaientai-dojo)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=kaientai-dojo" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
@@ -297,6 +342,9 @@ Osaka Pro Wrestling (osaka-pro)
 
 The Great Muta (muta)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=muta" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+Wrestle 1 (w1-tv)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=w1-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 
 === Indies / Hardcore Tube ===
@@ -333,6 +381,9 @@ What Culture Pro Wrestling (wcpw)
 Wrestling Society X (wsx)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wsx" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
+XWF (xwf)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=xwf" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 
 === Shoot / MMA Tube ===
 Bloodsport Network (bsn)
@@ -352,6 +403,9 @@ UWFi (uwfi-i-tv)
 American Wrestling Association (awa)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=awa" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
+Herb Abrams Network (hauwf)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hauwf" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 Jim Crockett Network (nwa-crockett)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=nwa-crockett" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
@@ -360,6 +414,15 @@ Memphis Wrestling (memphis)
 
 Mid-South Wrestling (midsouth)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=midsouth" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+SMW TV (st-tv)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=st-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+USWA TV (ut-tv)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ut-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+Von Erich (ve-tv)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ve-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 
 === Years / Mixed Wrestling Tube ===
@@ -449,67 +512,4 @@ Random wrestling (rndm)
 
 
 === Needs Review ===
-1993 RAW (raw-93)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-93" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-1994 RAW (raw-94)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-94" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-1995 RAW (raw-95)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-95" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-1997 RAW (raw-97)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-97" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-1998 RAW (raw-98)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-98" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-1999 RAW (raw-99)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-99" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2000 RAW (raw-2000)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-2000" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2001 RAW (raw-2001)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-2001" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-Thanksgiving Network Today (cc-tv)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=cc-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-Herb Abrams Network (hauwf)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hauwf" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-HUSTLE - (hustle)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hustle" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-IWA Japan (ij-tv)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ij-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-AJW Classics (ajwc-tv)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ajwc-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-JWP (jwp)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=jwp" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-1996 RAW (raw-96)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-96" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-Roddy Piper (piper)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=piper" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-SMW TV (st-tv)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=st-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-USWA TV (ut-tv)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ut-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-Von Erich (ve-tv)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ve-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-Wrestle 1 (w1-tv)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=w1-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-XWF (xwf)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=xwf" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
 
