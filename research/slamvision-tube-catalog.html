@@ -206,7 +206,7 @@ init();
      const card=document.createElement("article");card.className="card";
      const head=document.createElement("header"),name=document.createElement("h3"),pill=document.createElement("span");
      name.textContent=item.title;pill.className="pill ready";pill.textContent=item.tube;head.append(name,pill);
-     const desc=document.createElement("p");desc.className="desc";desc.textContent="Rotating Baked Network wrestling stream";
+     const desc=document.createElement("p");desc.className="desc";desc.textContent=item.source||"Rotating Baked Network stream";
      const actions=document.createElement("div");actions.className="actions";
      const open=document.createElement("a");open.className="actionlink";open.href=item.url;open.target="_blank";open.rel="noopener";open.textContent="Open stream ↗";
      const iframe='<iframe src="'+item.url+'" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
@@ -220,7 +220,7 @@ init();
    fetch(root+"managed.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("registry");return r.json()}),
    fetch(root+"discovery.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("sources");return r.json()})
  ]).then(([registry,discovery])=>{
-   feeds=(registry.managed||[]).filter(x=>x&&typeof x.title==="string"&&typeof x.tube==="string"&&allowed(x.url)).map(x=>({title:x.title,tube:x.tube,url:x.url}));
+   feeds=(registry.managed||[]).filter(x=>x&&typeof x.title==="string"&&typeof x.tube==="string"&&allowed(x.url)).map(x=>({title:x.title,tube:x.tube,url:x.url,source:x.source||""}));
    feeds.push({title:"MXC — Most Extreme Elimination Challenge",tube:"MXC",url:"https://buttocks.github.io/bakednetwork/tubes/MXC/feed.html?channel=mxc&embed=standard"});
    [...new Set(feeds.map(x=>x.tube))].sort((a,b)=>a.localeCompare(b)).forEach(x=>{const o=document.createElement("option");o.value=x;o.textContent=x;tube.append(o)});
    const profiles=new Map();
