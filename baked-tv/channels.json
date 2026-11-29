@@ -145,6 +145,19 @@
         "type": "broadcast",
         "id": "warp-zone"
       }
+    },
+    {
+      "id": "star-trek",
+      "number": "11",
+      "name": "Star Trek",
+      "category": "Science Fiction",
+      "type": "player",
+      "description": "A dedicated Star Trek channel player featuring official videos from the Star Trek YouTube channel.",
+      "player": "../star-trek-slamvision.html",
+      "accent": "#69c7e8",
+      "guide": {
+        "type": "player"
+      }
     }
   ]
 }
