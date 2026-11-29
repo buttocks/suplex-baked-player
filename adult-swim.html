@@ -95,10 +95,10 @@ function status(s){message.textContent=s;panel.style.display='flex'}
 function updateMute(){video.muted=audio.muted=muted;toggle.textContent=muted?'🔇 Unmute':'🔊 Mute'}
 toggle.onclick=()=>{muted=!muted;updateMute();if(!muted){video.play().catch(()=>{});audio.play().catch(()=>{})}};
 function wipe(){video.pause();audio.pause();video.removeAttribute('src');audio.removeAttribute('src');video.load();audio.load()}
-async function start(){try{const lineup=await broadcast.lineup();const channel=lineup.channels.find(c=>c.dial===54 && c.id==='late-nite-swimclub');if(!channel)throw Error('ADULT SWIM — BAKED TV not found in public broadcast lineup');channelId=channel.id;delay=1000;refreshGuide();await tune()}catch(e){status('Adult Swim archive schedule temporarily unavailable.\n'+e.message+'\nRetrying automatically…');setTimeout(start,15000)}}
+async function start(){try{const lineup=await broadcast.lineup();const channel=lineup.channels.find(c=>c.dial===54 && c.id==='late-nite-swimclub');if(!channel)throw Error('Adult Swim archive not found in the broadcast lineup');channelId=channel.id;delay=1000;refreshGuide();await tune()}catch(e){status('Adult Swim archive schedule temporarily unavailable.\n'+e.message+'\nRetrying automatically…');setTimeout(start,15000)}}
 async function tune(){if(!channelId)return;const token=++run;clearTimeout(timer);try{
 const data=await broadcast.tune(channelId);if(token!==run)return;
-delay=1000;current=data;refreshGuide();title.textContent=`${Adult Swim — ${data.title||'Station break'}`;wipe();
+delay=1000;current=data;refreshGuide();title.textContent=`Adult Swim — ${data.title||'Station break'}`;wipe();
 timer=setTimeout(tune,Math.max(1000,data.endMs-Date.now()+200));
 if(data.url){
 video.src=data.url;video.load();
