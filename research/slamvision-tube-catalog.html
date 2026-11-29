@@ -221,6 +221,7 @@ init();
    fetch(root+"discovery.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("sources");return r.json()})
  ]).then(([registry,discovery])=>{
    feeds=(registry.managed||[]).filter(x=>x&&typeof x.title==="string"&&typeof x.tube==="string"&&allowed(x.url)).map(x=>({title:x.title,tube:x.tube,url:x.url}));
+   feeds.push({title:"MXC — Most Extreme Elimination Challenge",tube:"MXC",url:"https://buttocks.github.io/bakednetwork/tubes/MXC/feed.html?channel=mxc&embed=standard"});
    [...new Set(feeds.map(x=>x.tube))].sort((a,b)=>a.localeCompare(b)).forEach(x=>{const o=document.createElement("option");o.value=x;o.textContent=x;tube.append(o)});
    const profiles=new Map();
    for(const cfg of discovery.channels||[])for(const p of cfg.dailymotion_channels||[])if(p.username&&p.name)profiles.set(p.username,p.name);
