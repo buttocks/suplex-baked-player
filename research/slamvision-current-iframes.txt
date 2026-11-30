@@ -126,13 +126,10 @@ TJPW (tjpw-tv)
 2001 RAW (raw-2001)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-2001" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-Thanksgiving Network Today (cc-tv)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=cc-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
 John Cena (cena)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=cena" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-1996 RAW (raw-96)
+RAW 96 (raw-96)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-96" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 Roddy Piper (piper)
@@ -372,7 +369,7 @@ What Culture Pro Wrestling (wcpw)
 Wrestling Society X (wsx)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wsx" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-XWF (xwf)
+XPW (xwf)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=xwf" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 

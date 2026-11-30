@@ -1,8 +1,8 @@
 # SlamVision channel embeds by Baked.live tube
 
-Last catalog update: 2026-11-28T14:44:34.275280+00:00
+Last catalog update: 2026-11-30T08:55:33.280380+00:00
 
-Active: 159 · Tracked: 183
+Active: 158 · Tracked: 183
 
 Provider dials change; iframe URLs use stable feed IDs.
 
@@ -62,7 +62,7 @@ Provider dials change; iframe URLs use stable feed IDs.
 | TJPW (tjpw-tv) | 129 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=tjpw-tv) |
 | Io Shirai (io) | 50 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=io) |
 
-## WWF / WWE Tube (23 active)
+## WWF / WWE Tube (22 active)
 
 | Feed · Stable ID | Upstream # | Availability | Player |
 |---|---:|---|---|
@@ -74,9 +74,8 @@ Provider dials change; iframe URLs use stable feed IDs.
 | 1999 RAW (raw-99) | 40 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-99) |
 | 2000 RAW (raw-2000) | 42 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-2000) |
 | 2001 RAW (raw-2001) | 44 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-2001) |
-| Thanksgiving Network Today (cc-tv) | 61 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=cc-tv) |
 | John Cena (cena) | 83 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=cena) |
-| 1996 RAW (raw-96) | 113 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-96) |
+| RAW 96 (raw-96) | 113 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-96) |
 | Roddy Piper (piper) | 115 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=piper) |
 | The Hulk Hogan Network (hhn) | 127 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hhn) |
 | Wrestlemania (wm) | 150 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wm) |
@@ -91,6 +90,7 @@ Provider dials change; iframe URLs use stable feed IDs.
 | WWF Wrestling Challenge (wwf-challenge) | 160 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-challenge) |
 | Andre The Giant (atg) | 31 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=atg) |
 | Attitude PPV (appv) | 34 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=appv) |
+| Thanksgiving Network Today (cc-tv) | 61 | temporarily_missing | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=cc-tv) |
 | The OTC (otc) | 96 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=otc) |
 | The Hart Family (hart) | 97 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hart) |
 | WWWF (wwwf) | 122 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/wwwf-slamvision.html) |
@@ -207,7 +207,7 @@ Provider dials change; iframe URLs use stable feed IDs.
 | Revolution Pro Wrestling (revpro) | 114 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=revpro) |
 | What Culture Pro Wrestling (wcpw) | 134 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wcpw) |
 | Wrestling Society X (wsx) | 151 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wsx) |
-| XWF (xwf) | 161 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=xwf) |
+| XPW (xwf) | 161 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=xwf) |
 | Maple leaf pro (mlp) | 59 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=mlp) |
 
 ## Shoot / MMA Tube (4 active)
