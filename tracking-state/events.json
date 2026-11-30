@@ -34776,6 +34776,54 @@
       "new_name": "Thanksgiving Network Today",
       "old_callsign": "CC-TV",
       "new_callsign": "TNT-TV"
+    },
+    {
+      "type": "feed_renamed",
+      "first_detected_utc": "2026-11-30T12:20:22Z",
+      "last_confirmed_prior_utc": "2026-11-30T02:12:42Z",
+      "time_accuracy": "observed between checks, not exact upstream change time",
+      "id": "raw-96",
+      "number": 113,
+      "old_name": "1996 RAW",
+      "new_name": "RAW 96",
+      "old_callsign": "RAW 96",
+      "new_callsign": "RAW 96"
+    },
+    {
+      "type": "feed_renamed",
+      "first_detected_utc": "2026-11-30T12:20:22Z",
+      "last_confirmed_prior_utc": "2026-11-30T02:12:42Z",
+      "time_accuracy": "observed between checks, not exact upstream change time",
+      "id": "xwf",
+      "number": 161,
+      "old_name": "XWF",
+      "new_name": "XPW",
+      "old_callsign": "XWF",
+      "new_callsign": "XPW"
+    },
+    {
+      "type": "dial_changed",
+      "first_detected_utc": "2026-11-30T12:20:22Z",
+      "last_confirmed_prior_utc": "2026-11-30T02:12:42Z",
+      "time_accuracy": "observed between checks, not exact upstream change time",
+      "number": 61,
+      "old_id": "cc-tv",
+      "new_id": null,
+      "old_name": "Thanksgiving Network Today",
+      "new_name": null,
+      "old_id_new_number": null,
+      "new_id_previous_number": null
+    },
+    {
+      "type": "feed_disappeared",
+      "first_detected_utc": "2026-11-30T12:20:22Z",
+      "last_confirmed_prior_utc": "2026-11-30T02:12:42Z",
+      "time_accuracy": "observed between checks, not exact upstream change time",
+      "id": "cc-tv",
+      "name": "Thanksgiving Network Today",
+      "old_number": 61,
+      "dial_now_holds": null,
+      "possible_new_ids": []
     }
   ]
 }

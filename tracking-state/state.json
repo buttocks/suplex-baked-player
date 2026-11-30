@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "first_successful_scan_utc": "2026-11-17T17:40:53.687Z",
-  "last_successful_scan_utc": "2026-11-30T02:12:42Z",
-  "successful_scan_count": 36,
-  "total_feeds": 159,
+  "last_successful_scan_utc": "2026-11-30T12:20:22Z",
+  "successful_scan_count": 37,
+  "total_feeds": 158,
   "channels_by_id": {
     "yr-1975": {
       "id": "yr-1975",
@@ -411,13 +411,6 @@
       "callsign": "CHI",
       "category": "promotions"
     },
-    "cc-tv": {
-      "id": "cc-tv",
-      "number": 61,
-      "name": "Thanksgiving Network Today",
-      "callsign": "TNT-TV",
-      "category": "wrestlers"
-    },
     "czw-tv": {
       "id": "czw-tv",
       "number": 62,
@@ -778,9 +771,9 @@
     "raw-96": {
       "id": "raw-96",
       "number": 113,
-      "name": "1996 RAW",
+      "name": "RAW 96",
       "callsign": "RAW 96",
-      "category": "eras"
+      "category": "wrestlers"
     },
     "revpro": {
       "id": "revpro",
@@ -1114,8 +1107,8 @@
     "xwf": {
       "id": "xwf",
       "number": 161,
-      "name": "XWF",
-      "callsign": "XWF",
+      "name": "XPW",
+      "callsign": "XPW",
       "category": "wrestlers"
     }
   },
@@ -1178,7 +1171,6 @@
     "58": "big-japan",
     "59": "bsn",
     "60": "chi",
-    "61": "cc-tv",
     "62": "czw-tv",
     "63": "ddt-pro",
     "64": "death",
@@ -1313,7 +1305,8 @@
     "5:9": 1,
     "5:16": 1,
     "6:15": 1,
-    "6:21": 1
+    "6:21": 1,
+    "0:7": 1
   },
   "checks_by_local_day": {
     "2026-11-18": 4,
@@ -1327,7 +1320,8 @@
     "2026-11-26": 3,
     "2026-11-27": 3,
     "2026-11-28": 3,
-    "2026-11-29": 3
+    "2026-11-29": 3,
+    "2026-11-30": 1
   },
-  "last_scan_change_count": 0
+  "last_scan_change_count": 4
 }
