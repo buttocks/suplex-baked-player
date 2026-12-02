@@ -111,6 +111,9 @@ TJPW (tjpw-tv)
 1995 RAW (raw-95)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-95" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
+1996 RAW (raw-96)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-96" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 1997 RAW (raw-97)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-97" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
@@ -219,25 +222,22 @@ TJPW (tjpw-tv)
 John Cena (cena)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=cena" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-RAW 96 (raw-96)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-96" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
 Roddy Piper (piper)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=piper" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 The Hulk Hogan Network (hhn)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hhn" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-Wrestlemania (wm)
+WrestleMania (wm)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wm" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-Wwe (wwe)
+WWE (wwe)
 <iframe src="https://buttocks.github.io/suplex-baked-player/wwe-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 WWE Velocity (wwe-velocity)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwe-velocity" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-wwf (wwf)
+World Wrestling Federation (wwf)
 <iframe src="https://buttocks.github.io/suplex-baked-player/wwf-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 WWF 1990-2000 (wwf-90-00)
@@ -246,11 +246,17 @@ WWF 1990-2000 (wwf-90-00)
 WWF All American Wrestling (wwf-wrestling)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-wrestling" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
+WWF Metal (wwf-metal)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-metal" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 WWF Prime Time Wrestling (wwf-ptw)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-ptw" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 WWF Sunday Night Heat (wwf-heat)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-heat" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+WWF Superstars of Wrestling (wwf-sow)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-sow" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 WWF WrestleMania (wwf-mania)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-mania" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
@@ -263,7 +269,7 @@ WWF Wrestling Challenge (wwf-challenge)
 1995 Nitro (nitro-95)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=nitro-95" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-1996 NItro (nitro-96)
+1996 Nitro (nitro-96)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=nitro-96" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 1997 Nitro (nitro-97)
@@ -388,7 +394,7 @@ ROH Wrestling (roh-wrestling)
 
 
 === TNA / Impact Tube ===
-Total Nonstop Action Wrestling (tna)
+TNA Wrestling (tna)
 <iframe src="https://buttocks.github.io/suplex-baked-player/tna-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 
@@ -496,14 +502,14 @@ American Wrestling Association (awa)
 Herb Abrams Network (hauwf)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hauwf" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-Jim Crockett Network (nwa-crockett)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=nwa-crockett" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
 Memphis Wrestling (memphis)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=memphis" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 Mid-South Wrestling (midsouth)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=midsouth" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+NWA Crockett (nwa-crockett)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=nwa-crockett" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 
 === Years / Mixed Wrestling Tube ===
@@ -615,7 +621,7 @@ Wrestling in 2009 (year-2009)
 Wrestling in 2010 (year-2010)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=year-2010" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-Random wrestling (rndm)
+Random Wrestling (rndm)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=rndm" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 
@@ -625,7 +631,7 @@ WAR (Tenryu) (war-tenryu)
 
 
 === Puro Tube ===
-HUSTLE - (hustle)
+HUSTLE (hustle)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hustle" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 IWA Japan (ij-tv)
