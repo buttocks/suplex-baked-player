@@ -7,6 +7,10 @@ const c=mergeDirectory(base,sv,net);
 assert.equal(new Set(c.map(x=>x.id)).size,c.length);
 assert.equal(c.filter(x=>x.source==='slamvision').length,sv.channels.length);
 assert.equal(c.filter(x=>x.source==='network').length,networkRows(net).length);
+for(const x of net.managed){assert.ok(allowedPlayer(x.url,'network'),x.id+' registered URL rejected');assert.ok(c.some(y=>y.source==='network'&&y.player===x.url),x.id+' missing from directory');}
+assert.ok(c.some(x=>x.id==='bn-mxc'),'MXC missing');
+assert.equal(allowedPlayer('https://buttocks.github.io/bakednetwork/tubes/NJPW/secondary/NJPWALT/feed.html?channel=njpwalt','network'),true);
+assert.equal(allowedPlayer('https://buttocks.github.io/bakednetwork/tubes/NJPW/secondary/NJPWALT/private.html','network'),false);
 for(const ch of base.channels)assert.ok(c.some(x=>x.id===ch.id));
 for(const x of sv.channels){const ch=c.find(y=>y.source==='slamvision'&&y.feedId===x.id);assert.ok(ch,x.id);assert.equal(ch.player,x.embed_url);assert.equal(ch.availability,x.availability||'available');assert.equal(ch.tube,x.tube)}
 assert.equal(c.filter(x=>x.feedId==='njpw').length,1);assert.equal(c.filter(x=>x.feedId==='wcw').length,1);

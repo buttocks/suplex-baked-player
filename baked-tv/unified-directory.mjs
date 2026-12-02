@@ -7,7 +7,7 @@ export function allowedPlayer(value,source){
  try{
   const u=new URL(value,REPO+'baked-tv/');
   if(u.origin!==PAGES||u.username||u.password||u.hash)return false;
-  if(source==='network')return /^\/bakednetwork\/tubes\/[^/]+\/feed\.html$/.test(u.pathname);
+  if(source==='network')return /^\/bakednetwork\/tubes\/(?:[A-Za-z0-9_-]+\/)+feed\.html$/.test(u.pathname);
   return /^\/suplex-baked-player\/[a-z0-9-]+\.html$/.test(u.pathname);
  }catch{return false}
 }
