@@ -30,7 +30,7 @@ function note(text){status.textContent=text;status.hidden=false}
 function attachYouTube(){
  if(!active||active.episode.type!=='yt'||!window.YT?.Player||yt)return;
  const id=active.episode.id;
- yt=new YT.Player(screen,{events:{onReady:e=>{if(active?.episode.id!==id)return;if(muted)e.target.mute();else e.target.unMute();e.target.playVideo();},onStateChange:e=>{if(active?.episode.id===id&&e.data===YT.PlayerState.PLAYING){failed=false;status.hidden=true}},onError:e=>{if(active?.episode.id===id){failed=true;note('Source unavailable (YouTube '+e.data+'). Next scheduled episode: '+fmt(active.end));reveal()}}}});
+ yt=new YT.Player($('screen'),{events:{onReady:e=>{if(active?.episode.id!==id)return;if(muted)e.target.mute();else e.target.unMute();e.target.playVideo();},onStateChange:e=>{if(active?.episode.id===id&&e.data===YT.PlayerState.PLAYING){failed=false;status.hidden=true}},onError:e=>{if(active?.episode.id===id){failed=true;note('Source unavailable (YouTube '+e.data+'). Next scheduled episode: '+fmt(active.end));reveal()}}}});
 }
 function requestApi(){if(window.YT?.Player){attachYouTube();return}if(apiLoading)return;apiLoading=true;window.onYouTubeIframeAPIReady=attachYouTube;const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.append(s)}
 function tune(force=false){
