@@ -1,0 +1,19 @@
+name: Verify SnO sequential player
+on:
+  push:
+    branches: [main]
+    paths: ['sno.html','sno-catalog.json','sno-schedule.mjs','scripts/test-sno.mjs','.github/workflows/test-sno.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/test-sno.mjs

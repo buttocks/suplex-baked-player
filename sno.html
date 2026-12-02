@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><title>Sifl &amp; Olly 24/7 | Baked.TV</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#08060c;color:#f9f7f1;font:14px system-ui,sans-serif;overflow:hidden}
+iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+#controls{position:absolute;z-index:5;top:10px;left:10px;right:10px;display:flex;justify-content:space-between;gap:6px;pointer-events:none;transition:opacity .4s}
+#controls>div{display:flex;flex-wrap:wrap;gap:6px;pointer-events:auto}button{background:#171324f5;border:1px solid #9b9170;color:#fff;padding:8px 10px;border-radius:6px;cursor:pointer;font:600 12px system-ui}
+button:hover{background:#3b324a}button:focus-visible{outline:2px solid #ffe19a}#badge{color:#f9d16f;font-weight:800;font-size:11px;letter-spacing:.1em;padding:8px 10px;background:#171324e8;border-radius:6px;align-self:start}
+#guide{position:absolute;z-index:6;left:10px;top:52px;max-height:70vh;width:min(455px,calc(100vw - 20px));overflow:auto;background:#161322fa;border:1px solid #827a64;border-radius:8px;box-shadow:0 10px 32px #000b}
+[hidden]{display:none!important}header{padding:12px;border-bottom:1px solid #444050}header strong{letter-spacing:.1em}small{display:block;color:#c8c1b4;font-size:11px;margin-top:4px}ol{list-style:none;padding:0;margin:0}li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:8px;padding:10px 12px;border-bottom:1px solid #363140}li.now{background:#40323d;border-left:3px solid #f7d56b}.when{font-variant-numeric:tabular-nums;color:#e9cf92;font-size:11px}footer{padding:12px;font-size:11px;color:#c5bfb6;line-height:1.5}
+#status{position:absolute;z-index:3;left:12px;bottom:12px;max-width:calc(100% - 24px);background:#151223e8;padding:10px 13px;border-radius:6px;pointer-events:none;white-space:pre-line;font-size:12px}
+#hover{position:absolute;z-index:4;top:0;left:0;right:0;height:57px}body.idle #controls{opacity:0;visibility:hidden}body.idle #hover{pointer-events:auto}body:not(.idle) #hover{pointer-events:none}
+@media(max-width:460px){#controls{left:5px;right:5px;top:5px}button{padding:7px;font-size:11px}#badge{display:none}}
+</style></head><body>
+<iframe id="screen" title="Sifl and Olly broadcast" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<div id="hover" aria-hidden="true"></div>
+<div id="controls"><div><button id="guide-toggle" aria-expanded="false">☷ TV Guide</button><span id="badge">SIFL &amp; OLLY · 24/7</span></div><div><button id="sound">Unmute / start</button><button id="retune">Retune</button></div></div>
+<aside id="guide" hidden><header><strong>SIFL &amp; OLLY · TV GUIDE</strong><small id="info">Loading catalog…</small></header><ol id="rows"></ol><footer>Sequential broadcast · Local times · Episodes are hosted by their original providers. Season 3 coverage is unverified. If a provider blocks autoplay, use its play button.</footer></aside>
+<div id="status" role="status">Tuning into SnO…</div>
+<script type="module">
+import {validateCatalog,at,guide,embedUrl} from './sno-schedule.mjs';
+const $=id=>document.getElementById(id),screen=$('screen'),status=$('status');
+let catalog,staged,active,muted=true,idleTimer,yt=null,apiLoading=false,lastSeek=0,failed=false;
+const fmt=t=>new Date(t).toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});
+function reveal(){document.body.classList.remove('idle');clearTimeout(idleTimer);if($('guide').hidden&&active)idleTimer=setTimeout(()=>document.body.classList.add('idle'),4500)}
+document.addEventListener('pointermove',reveal);document.addEventListener('keydown',reveal);$('hover').addEventListener('pointerenter',reveal);
+$('guide-toggle').onclick=()=>{const open=$('guide').hidden;$('guide').hidden=!open;$('guide-toggle').setAttribute('aria-expanded',String(open));$('guide-toggle').textContent=open?'✕ Hide Guide':'☷ TV Guide';render();reveal()};
+function render(){if(!catalog)return;$('info').textContent=catalog.episodes.length+' programs · '+(catalog.total/3600).toFixed(1)+' hour rotation';const rows=$('rows');rows.replaceChildren();guide(catalog).forEach((s,i)=>{const li=document.createElement('li'),when=document.createElement('div'),name=document.createElement('div');if(!i)li.className='now';when.className='when';when.textContent=i?fmt(s.start):'● NOW';name.textContent=s.episode.title;li.append(when,name);rows.append(li)})}
+function note(text){status.textContent=text;status.hidden=false}
+function attachYouTube(){
+ if(!active||active.episode.type!=='yt'||!window.YT?.Player||yt)return;
+ const id=active.episode.id;
+ yt=new YT.Player(screen,{events:{onReady:e=>{if(active?.episode.id!==id)return;if(muted)e.target.mute();else e.target.unMute();e.target.playVideo();},onStateChange:e=>{if(active?.episode.id===id&&e.data===YT.PlayerState.PLAYING){failed=false;status.hidden=true}},onError:e=>{if(active?.episode.id===id){failed=true;note('Source unavailable (YouTube '+e.data+'). Next scheduled episode: '+fmt(active.end));reveal()}}}});
+}
+function requestApi(){if(window.YT?.Player){attachYouTube();return}if(apiLoading)return;apiLoading=true;window.onYouTubeIframeAPIReady=attachYouTube;const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.append(s)}
+function tune(force=false){
+ if(!catalog)return;
+ const next=at(catalog);
+ if(!force&&active?.start===next.start&&active?.episode.id===next.episode.id)return;
+ if(staged&&active&&active.end<=Date.now()){catalog=staged;staged=null;active=null;return tune(true)}
+ active=next;failed=false;lastSeek=Date.now();
+ // Detach the old API instance by replacing its element, without changing the shared clock.
+ if(yt){try{yt.destroy()}catch{}yt=null}
+ let frame=document.getElementById('screen');
+ if(!frame){frame=document.createElement('iframe');frame.id='screen';frame.title='Sifl and Olly broadcast';frame.allow='autoplay; encrypted-media; fullscreen; picture-in-picture; web-share';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';document.body.prepend(frame)}
+ frame.src=embedUrl(next,location.origin,muted);
+ note(next.episode.title+(next.episode.type==='dm'?'\nPress play if required by Dailymotion.':''));
+ if(next.episode.type==='yt')requestApi();
+ const start=next.start;
+ setTimeout(()=>{if(active?.start===start&&!failed)status.hidden=true},8000);
+ render();reveal();
+}
+$('retune').onclick=()=>tune(true);
+$('sound').onclick=()=>{muted=!muted;$('sound').textContent=muted?'Unmute / start':'Mute';if(yt&&active?.episode.type==='yt'){try{muted?yt.mute():yt.unMute();yt.playVideo()}catch{tune(true)}}else tune(true);reveal()};
+async function read(url){const r=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error('HTTP '+r.status);return validateCatalog(await r.json())}
+async function refresh(){
+ let next;
+ // Raw GitHub works even when a scheduled bot commit does not trigger Pages deployment.
+ try{next=await read('https://raw.githubusercontent.com/buttocks/bakednetwork/main/tubes/SnO/catalog.json')}catch{if(catalog)return;try{next=await read('./sno-catalog.json')}catch{note('Catalog unavailable. Retrying automatically.');return}}
+ if(!catalog){catalog=next;tune();return}
+ if(JSON.stringify(next.episodes)!==JSON.stringify(catalog.episodes)){if(active)staged=next;else{catalog=next;tune(true)}}
+}
+setInterval(()=>{if(!catalog)return;tune();if(yt&&!failed&&active?.episode.type==='yt'&&Date.now()-lastSeek>15000){try{const p=yt.getCurrentTime(),expected=at(catalog).offset;if(yt.getPlayerState()===1&&Math.abs(p-expected)>15)yt.seekTo(expected,true)}catch{}lastSeek=Date.now()}if(!$('guide').hidden)render()},2000);
+setInterval(refresh,300000);refresh();
+</script></body></html>

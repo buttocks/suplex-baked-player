@@ -1,0 +1,461 @@
+{
+  "schema": 1,
+  "name": "Sifl & Olly 24/7",
+  "source": "https://baked.live/tv/SnO",
+  "epoch": "2026-12-02T00:00:00Z",
+  "episodes": [
+    {
+      "type": "yt",
+      "id": "tgggQ9yXsB8",
+      "title": "Sifl & Olly S01E01 What Mysterious Coincidence Links Prodigy to Pink Floyd",
+      "seconds": 1292,
+      "season": 1,
+      "episode": 1
+    },
+    {
+      "type": "yt",
+      "id": "J4mRUxGr5To",
+      "title": "Sifl & Olly S01E02 - Waking With Ruby",
+      "seconds": 1294,
+      "season": 1,
+      "episode": 2
+    },
+    {
+      "type": "yt",
+      "id": "racjsGWiPF4",
+      "title": "Sifl & Olly -S01E03 - Functions of the Family with Paul Rogers",
+      "seconds": 1293,
+      "season": 1,
+      "episode": 3
+    },
+    {
+      "type": "yt",
+      "id": "lIdw7Gm6AWA",
+      "title": "Sifl & Olly S01E04 - Breakfast Serial",
+      "seconds": 1293,
+      "season": 1,
+      "episode": 4
+    },
+    {
+      "type": "yt",
+      "id": "T2GVzRK2g6c",
+      "title": "Sifl & Olly S01E05 - We're Sifl & Olly",
+      "seconds": 1293,
+      "season": 1,
+      "episode": 5
+    },
+    {
+      "type": "yt",
+      "id": "WV7vqgzU6PA",
+      "title": "Sifl & Olly S01E06 - Blacklisted Nursery Rhymes",
+      "seconds": 1295,
+      "season": 1,
+      "episode": 6
+    },
+    {
+      "type": "yt",
+      "id": "ej9nCzF9uGg",
+      "title": "Sifl & Olly S01E07 - Sifl's Robot",
+      "seconds": 1291,
+      "season": 1,
+      "episode": 7
+    },
+    {
+      "type": "yt",
+      "id": "Bzp8S8J1hMA",
+      "title": "Sifl & Olly S01E08 - Interview With Scanners",
+      "seconds": 1292,
+      "season": 1,
+      "episode": 8
+    },
+    {
+      "type": "yt",
+      "id": "1GKKIyPgJD0",
+      "title": "Sifl & Olly S01E09 - Pac-Man The Movie",
+      "seconds": 1293,
+      "season": 1,
+      "episode": 9
+    },
+    {
+      "type": "yt",
+      "id": "NEQghWwsOYs",
+      "title": "Sifl & Olly S01E10 - Chester's Pet Fax Machine",
+      "seconds": 1290,
+      "season": 1,
+      "episode": 10
+    },
+    {
+      "type": "yt",
+      "id": "Brq55vP4zS8",
+      "title": "Sifl & Olly S01E11 - Dirk Stiener MTV Programmer",
+      "seconds": 1293,
+      "season": 1,
+      "episode": 11
+    },
+    {
+      "type": "yt",
+      "id": "s2yg818VHJ4",
+      "title": "Sifl & Olly S01E12 - Bug on TV",
+      "seconds": 1293,
+      "season": 1,
+      "episode": 12
+    },
+    {
+      "type": "yt",
+      "id": "oZhRoBtBqCE",
+      "title": "Sifl & Olly S01E13 - You're Off The Handball Team",
+      "seconds": 1292,
+      "season": 1,
+      "episode": 13
+    },
+    {
+      "type": "yt",
+      "id": "Cope_BX9x_Y",
+      "title": "Sifl & Olly S01E14 - Champs 1 & Crackers",
+      "seconds": 1294,
+      "season": 1,
+      "episode": 14
+    },
+    {
+      "type": "yt",
+      "id": "W8zCgRPMqzY",
+      "title": "Sifl & Olly S01E15 - Mood Tooth",
+      "seconds": 1294,
+      "season": 1,
+      "episode": 15
+    },
+    {
+      "type": "yt",
+      "id": "BOipQMQaOBw",
+      "title": "Sifl & Olly S01E16 - Interview With The Orgasm & G-Spot",
+      "seconds": 1296,
+      "season": 1,
+      "episode": 16
+    },
+    {
+      "type": "yt",
+      "id": "E8eSMq-yd_c",
+      "title": "Sifl & Olly S01E17 - Spelling Bee-2000",
+      "seconds": 1293,
+      "season": 1,
+      "episode": 17
+    },
+    {
+      "type": "yt",
+      "id": "fQ9Smz4W4xQ",
+      "title": "Sifl & Olly S01E18 - Interview with The Center of an Atom",
+      "seconds": 1294,
+      "season": 1,
+      "episode": 18
+    },
+    {
+      "type": "yt",
+      "id": "6PIygjEdjCs",
+      "title": "Sifl & Olly S01E19 - Interview With Mars",
+      "seconds": 1293,
+      "season": 1,
+      "episode": 19
+    },
+    {
+      "type": "yt",
+      "id": "xDNQBQ4K4Dw",
+      "title": "Sifl & Olly S01E20 - Cereal Salesmen",
+      "seconds": 1289,
+      "season": 1,
+      "episode": 20
+    },
+    {
+      "type": "yt",
+      "id": "3RO-YFyPqw8",
+      "title": "Sifl & Olly  S02E00 - The Sifl & Olly Top 9 Favorite Videos",
+      "seconds": 1229,
+      "season": 2,
+      "episode": 0
+    },
+    {
+      "type": "yt",
+      "id": "4nu53R1ZPOE",
+      "title": "Sifl & Olly S02E01 - Snailsuit Chester",
+      "seconds": 1293,
+      "season": 2,
+      "episode": 1
+    },
+    {
+      "type": "yt",
+      "id": "bnKABehx4IU",
+      "title": "Sifl & Olly S02E02 - Naked Girl",
+      "seconds": 1295,
+      "season": 2,
+      "episode": 2
+    },
+    {
+      "type": "yt",
+      "id": "eTs2pO1UhlY",
+      "title": "Sifl & Olly S02E03 - Sex Girl Intro",
+      "seconds": 1294,
+      "season": 2,
+      "episode": 3
+    },
+    {
+      "type": "yt",
+      "id": "Hv3ELLy6qeA",
+      "title": "Sifl & Olly S02E04 - Modern Lover",
+      "seconds": 1294,
+      "season": 2,
+      "episode": 4
+    },
+    {
+      "type": "yt",
+      "id": "NM_afOm6dLQ",
+      "title": "Sifl & Olly S02E05 - Weed Puller & Secret Finger Fan Club President",
+      "seconds": 1294,
+      "season": 2,
+      "episode": 5
+    },
+    {
+      "type": "yt",
+      "id": "lL15RapIB5c",
+      "title": "Sifl & Olly S02E06 - Sifl & Olly Go To The Mall",
+      "seconds": 1295,
+      "season": 2,
+      "episode": 6
+    },
+    {
+      "type": "yt",
+      "id": "-ZzT8Qn7WCk",
+      "title": "Sifl & Olly S02E07 - Squirrels",
+      "seconds": 1293,
+      "season": 2,
+      "episode": 7
+    },
+    {
+      "type": "yt",
+      "id": "xLyn2Awndps",
+      "title": "Sifl & Olly S02E08 - Talking Monkeys",
+      "seconds": 1296,
+      "season": 2,
+      "episode": 8
+    },
+    {
+      "type": "yt",
+      "id": "HefzOI8ay0A",
+      "title": "Sifl & Olly S02E09 - Hippie Indian",
+      "seconds": 1293,
+      "season": 2,
+      "episode": 9
+    },
+    {
+      "type": "yt",
+      "id": "VnlF00QFgyY",
+      "title": "Sifl & Olly S02E10 - The Nuclear Decapitator with a Bad Attitude' Rollerderby K",
+      "seconds": 1295,
+      "season": 2,
+      "episode": 10
+    },
+    {
+      "type": "yt",
+      "id": "sOGmPR595J8",
+      "title": "Sifl & Olly S02E11 - Dr. Bubba The Spy",
+      "seconds": 1292,
+      "season": 2,
+      "episode": 11
+    },
+    {
+      "type": "yt",
+      "id": "IcRvPs21NJo",
+      "title": "Sifl & Olly S02E12 Sexy Ghost Intro",
+      "seconds": 1296,
+      "season": 2,
+      "episode": 12
+    },
+    {
+      "type": "yt",
+      "id": "o7f2gi0Y2s0",
+      "title": "Sifl & Olly S02E13 - Chester The Actor",
+      "seconds": 1294,
+      "season": 2,
+      "episode": 13
+    },
+    {
+      "type": "yt",
+      "id": "u6heNXzv9RE",
+      "title": "Sifl & Olly S02E14 - Chester Takes an IQ Test",
+      "seconds": 1295,
+      "season": 2,
+      "episode": 14
+    },
+    {
+      "type": "yt",
+      "id": "ZQnkrUzhcq0",
+      "title": "SnO s2 e15",
+      "seconds": 1288,
+      "season": 2,
+      "episode": 15
+    },
+    {
+      "type": "yt",
+      "id": "EauXhfVYbxo",
+      "title": "SnO s2 e16",
+      "seconds": 1295,
+      "season": 2,
+      "episode": 16
+    },
+    {
+      "type": "yt",
+      "id": "MSq-UwL15IQ",
+      "title": "SnO s2 e17",
+      "seconds": 1296,
+      "season": 2,
+      "episode": 17
+    },
+    {
+      "type": "yt",
+      "id": "h3MH6G58_m0",
+      "title": "SnO s2 e18",
+      "seconds": 1296,
+      "season": 2,
+      "episode": 18
+    },
+    {
+      "type": "yt",
+      "id": "DBIaEPBiIac",
+      "title": "SnO s2 e19",
+      "seconds": 1294,
+      "season": 2,
+      "episode": 19
+    },
+    {
+      "type": "yt",
+      "id": "7M5VRngljbM",
+      "title": "SnO s2 e20",
+      "seconds": 1296,
+      "season": 2,
+      "episode": 20
+    },
+    {
+      "type": "dm",
+      "id": "k1zO5xRJbpd3z6tVLwf",
+      "title": "Season 3 — Lost Episodes compilation (contents unverified)",
+      "seconds": 3596,
+      "season": 3,
+      "episode": 1
+    },
+    {
+      "type": "yt",
+      "id": "6VYRF3Hf7dw",
+      "title": "SnO s4n5 e00 Easy as Pie Promo   The Return of Sifl & Olly",
+      "seconds": 284,
+      "season": 4,
+      "episode": 0
+    },
+    {
+      "type": "yt",
+      "id": "Nzh0WQW8JIc",
+      "title": "SnO s4n5 e01 Kinetic Demo",
+      "seconds": 399,
+      "season": 4,
+      "episode": 1
+    },
+    {
+      "type": "yt",
+      "id": "nkqXU9GVIBM",
+      "title": "SnO s4n5 e02 Calls From The Gamers",
+      "seconds": 384,
+      "season": 4,
+      "episode": 2
+    },
+    {
+      "type": "yt",
+      "id": "QFgM9Lk-57s",
+      "title": "SnO s4n5 e03 Red Head Redemption",
+      "seconds": 311,
+      "season": 4,
+      "episode": 3
+    },
+    {
+      "type": "yt",
+      "id": "YkWlnWHFcEQ",
+      "title": "SnO s4n5 e04 Feed The Shark",
+      "seconds": 294,
+      "season": 4,
+      "episode": 4
+    },
+    {
+      "type": "yt",
+      "id": "-tInSCmI4_M",
+      "title": "SnO s4n5 e05 Olly's Top 3",
+      "seconds": 360,
+      "season": 4,
+      "episode": 5
+    },
+    {
+      "type": "yt",
+      "id": "9edoZM_lC4M",
+      "title": "SnO s4n5 e06 Fellout Las Vegas",
+      "seconds": 416,
+      "season": 4,
+      "episode": 6
+    },
+    {
+      "type": "yt",
+      "id": "9TsU9r6Wkfg",
+      "title": "SnO s4n5 e07 Cloud's Edge",
+      "seconds": 403,
+      "season": 4,
+      "episode": 7
+    },
+    {
+      "type": "yt",
+      "id": "D3ssMrZCwtc",
+      "title": "SnO s4n5 e08 Mach Effect 3",
+      "seconds": 313,
+      "season": 4,
+      "episode": 8
+    },
+    {
+      "type": "yt",
+      "id": "Y4kHmdF2NHg",
+      "title": "SnO s4n5 e09 View Counts",
+      "seconds": 519,
+      "season": 5,
+      "episode": 1
+    },
+    {
+      "type": "yt",
+      "id": "GgRF9EanY3Q",
+      "title": "SnO s4n5 e10 Games Of Deceit",
+      "seconds": 536,
+      "season": 5,
+      "episode": 2
+    },
+    {
+      "type": "yt",
+      "id": "7qU0V6pbL8E",
+      "title": "SnO s4n5 e11 Calls From Gamers",
+      "seconds": 789,
+      "season": 5,
+      "episode": 3
+    },
+    {
+      "type": "yt",
+      "id": "24VthoMOiO8",
+      "title": "SnO s4n5 e12 Motion Capture Demo",
+      "seconds": 566,
+      "season": 5,
+      "episode": 4
+    },
+    {
+      "type": "yt",
+      "id": "Ww6qbqhUih0",
+      "title": "SnO s4n5 e13 Pirates Of Area 52",
+      "seconds": 457,
+      "season": 5,
+      "episode": 5
+    }
+  ],
+  "notes": [
+    "Season 3 compilation coverage unverified; MTV Europe Shorts not identified.",
+    "Revival split follows the 2012 eight-episode and 2013 five-episode runs; TVDB combines them as season 4.",
+    "Season 2 opening special and revival promo included. Unrelated uploads and unnumbered extras excluded."
+  ]
+}

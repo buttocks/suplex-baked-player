@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {validateCatalog,at,guide,embedUrl} from '../sno-schedule.mjs';
+const c=validateCatalog(JSON.parse(fs.readFileSync(new URL('../sno-catalog.json',import.meta.url))));
+assert.equal(c.episodes.length,56);
+assert.equal(c.total,62597);
+for(const season of [1,2])assert.deepEqual(c.episodes.filter(e=>e.season===season&&e.episode>0).map(e=>e.episode),Array.from({length:20},(_,i)=>i+1));
+const epoch=Date.parse(c.epoch);
+assert.equal(at(c,epoch).index,0);assert.equal(at(c,epoch+10000).offset,10);
+assert.equal(at(c,epoch+c.episodes[0].seconds*1000).index,1);
+assert.equal(at(c,epoch+c.total*1000).index,0);
+assert.equal(at(c,epoch-1000).index,55);
+const g=guide(c,epoch+c.total*1000-1000,3);assert.deepEqual(g.map(x=>x.index),[55,0,1]);assert.equal(g[0].end,g[1].start);
+assert.equal(new URL(embedUrl(at(c,epoch+12000),'https://buttocks.github.io')).searchParams.get('start'),'12');
+const dm=c.episodes.find(e=>e.type==='dm');assert.equal(new URL(embedUrl({episode:dm,offset:123},'https://buttocks.github.io')).searchParams.get('startTime'),'123');
+assert.throws(()=>validateCatalog({...c,episodes:[...c.episodes,c.episodes[0]]}));
+console.log('SNO_SCHEDULE_TESTS passed: ordered 56-program cycle, boundaries, guide, provider URL construction');

@@ -158,6 +158,19 @@
       "guide": {
         "type": "player"
       }
+    },
+    {
+      "id": "sno",
+      "number": "12",
+      "name": "Sifl & Olly 24/7",
+      "category": "Comedy",
+      "type": "player",
+      "description": "Sequential Sifl & Olly episodes and revival series, following SnO's episode catalog.",
+      "player": "../sno.html",
+      "accent": "#e6ca6a",
+      "guide": {
+        "type": "player"
+      }
     }
   ]
 }
