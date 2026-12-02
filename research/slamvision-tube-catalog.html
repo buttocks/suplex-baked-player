@@ -52,6 +52,10 @@ details.recent p{margin:5px 0;font-size:12px;color:#b9c5d9}
 #dm-source-list a:hover{border-color:#f5bd5b;color:#f5bd5b}
 @media(max-width:600px){.mixed-catalog{padding:12px}}
 </style>
+<script>
+// Compatibility: preserve existing bookmarked destination-tube links.
+if(!new URLSearchParams(location.search).has('legacy')){const u=new URL('../baked-tv/',location.href);const p=new URLSearchParams(location.search);for(const [k,v] of p)u.searchParams.set(k,v);if(!p.has('source'))u.searchParams.set('source','slamvision');location.replace(u.href);}
+</script>
 </head>
 <body>
 <main>

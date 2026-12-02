@@ -1,0 +1,20 @@
+name: Test unified Baked.TV directory
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['baked-tv/**','research/slamvision-tube-catalog.html','research/slamvision-current.json','scripts/test-unified-directory.mjs','.github/workflows/test-unified-directory.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/test-unified-directory.mjs
+      - run: python3 scripts/test_slamvision_catalog.py

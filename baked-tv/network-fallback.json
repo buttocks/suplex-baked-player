@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "managed": [
+    {
+      "id": "njpw-classics",
+      "title": "BAKED TV — NJPW CLASSICS",
+      "tube": "NJPW",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/NJPW/feed.html?channel=classics&v=overlay2-20261124"
+    },
+    {
+      "id": "njpw-events",
+      "title": "BAKED TV — NJPW EVENT ARCHIVE",
+      "tube": "NJPW",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/NJPW/feed.html?channel=events&v=overlay2-20261124"
+    },
+    {
+      "id": "lucha-libre",
+      "title": "BAKED TV — LUCHA LIBRE",
+      "tube": "luchatube",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/luchatube/feed.html?channel=lucha&v=lucha1-20261124"
+    },
+    {
+      "id": "wcw-baked-tv",
+      "title": "BAKED TV — WCW CLASSICS",
+      "tube": "WCW",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/WCW/feed.html?channel=wcw&v=fallback-20261125"
+    },
+    {
+      "id": "wwf-wwe-baked-tv",
+      "title": "BAKED TV — WWF / WWE CLASSICS",
+      "tube": "WWF-WWE",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/WWE-WWF/feed.html?channel=wwf-wwe&v=fallback-20261125"
+    },
+    {
+      "id": "retro-baked-tv",
+      "title": "BAKED TV — RETRO WRESTLING",
+      "tube": "RetroWrestling",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/RetroWrestling/feed.html?channel=retro&v=fallback-20261125"
+    },
+    {
+      "id": "wrestling-baked-tv",
+      "title": "BAKED TV — WRESTLING",
+      "tube": "Wrestling",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/WrestleTube/feed.html?channel=wrestling&v=fallback-20261125"
+    },
+    {
+      "id": "ddt-baked-tv",
+      "title": "BAKED TV — DDT",
+      "tube": "ddt",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/DDT/feed.html?channel=ddt&embed=standard"
+    },
+    {
+      "id": "nwa-tna-baked-tv",
+      "title": "BAKED TV — NWA-TNA",
+      "tube": "NWA-TNA",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/NWA-TNA/feed.html?channel=nwa-tna&embed=standard"
+    },
+    {
+      "id": "njpwalt-baked-tv",
+      "title": "BAKED TV — NJPW ALT",
+      "tube": "NJPWALT",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/NJPW/secondary/NJPWALT/feed.html?channel=njpwalt"
+    },
+    {
+      "id": "mtv-baked-tv",
+      "title": "BAKED TV — MTV",
+      "tube": "MTV",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/MTV/feed.html?channel=mtv&embed=standard"
+    },
+    {
+      "id": "shoot-baked-tv",
+      "title": "BAKED TV — SHOOT",
+      "tube": "shoot",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/Shoot/feed.html?channel=shoot&embed=standard"
+    },
+    {
+      "id": "ajpw-baked-tv",
+      "title": "BAKED TV — AJPW",
+      "tube": "ajpw",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/AJPW/feed.html?channel=ajpw&embed=standard"
+    },
+    {
+      "id": "joshi-baked-tv",
+      "title": "BAKED TV — JOSHI",
+      "tube": "joshi",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/Joshi/feed.html?channel=joshi&embed=standard"
+    },
+    {
+      "id": "wrestling4-baked-tv",
+      "title": "BAKED TV — WRESTLING 4",
+      "tube": "Wrestling4",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/WrestleTube/secondary/Wrestling4/feed.html?channel=wrestling4&embed=standard"
+    },
+    {
+      "id": "puro-baked-tv",
+      "title": "BAKED TV — PURORESU",
+      "tube": "puro",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/Puro/feed.html?channel=puro&embed=standard"
+    },
+    {
+      "id": "boxing-baked-tv",
+      "title": "BAKED TV — BOXING",
+      "tube": "boxing",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/Boxing/feed.html?channel=boxing&embed=standard"
+    },
+    {
+      "id": "joshi2-baked-tv",
+      "title": "BAKED TV — JOSHI 2",
+      "tube": "joshi2",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/Joshi/secondary/joshi2/feed.html?channel=joshi2&embed=standard"
+    },
+    {
+      "id": "sumo-baked-tv",
+      "title": "BAKED TV — SUMO",
+      "tube": "sumo",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/Sumo/feed.html?channel=sumo&embed=standard"
+    },
+    {
+      "id": "wrestling2-baked-tv",
+      "title": "BAKED TV — WRESTLING 2",
+      "tube": "wrestling2",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/WrestleTube/secondary/wrestling2/feed.html?channel=wrestling2&embed=standard"
+    },
+    {
+      "id": "wrestling3-baked-tv",
+      "title": "BAKED TV — WRESTLING 3",
+      "tube": "wrestling3",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/WrestleTube/secondary/wrestling3/feed.html?channel=wrestling3&embed=standard"
+    },
+    {
+      "id": "wrestling5-baked-tv",
+      "title": "BAKED TV — WRESTLING 5",
+      "tube": "wrestling5",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/WrestleTube/secondary/wrestling5/feed.html?channel=wrestling5&embed=standard"
+    },
+    {
+      "id": "nwa-tna-early-baked-tv",
+      "title": "BAKED TV — NWA-TNA ASYLUM YEARS",
+      "tube": "NWA-TNA",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/NWA-TNA/feed.html?channel=nwa-tna-early&embed=standard"
+    },
+    {
+      "id": "dg-baked-tv",
+      "title": "BAKED TV — DRAGON GATE",
+      "tube": "DG",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/DragonGate/feed.html?channel=dg&embed=standard"
+    },
+    {
+      "id": "dgalt-baked-tv",
+      "title": "BAKED TV — DRAGON GATE ALT",
+      "tube": "DGALT",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/DragonGate/secondary/DGalt/feed.html?channel=dgalt&embed=standard"
+    },
+    {
+      "id": "noah-baked-tv",
+      "title": "BAKED TV — NOAH",
+      "tube": "NOAH",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/NOAH/feed.html?channel=noah&embed=standard"
+    },
+    {
+      "id": "indies-baked-tv",
+      "title": "BAKED TV — INDIES",
+      "tube": "Indies",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/Indies/feed.html?channel=indies&embed=standard"
+    },
+    {
+      "id": "rizin-baked-tv",
+      "title": "BAKED TV — RIZIN",
+      "tube": "RIZIN",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/Rizin/feed.html?channel=rizin&embed=standard"
+    },
+    {
+      "id": "wid-baked-tv",
+      "title": "BAKED TV — WID SPORTS",
+      "tube": "WID",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/WID/feed.html?channel=wid&embed=standard"
+    },
+    {
+      "id": "roh-baked-tv",
+      "title": "BAKED TV — RING OF HONOR",
+      "tube": "roh",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/ROH/feed.html?channel=roh&embed=standard"
+    },
+    {
+      "id": "beavis-and-butthead-archive",
+      "title": "BAKED TV — BEAVIS & BUTT-HEAD",
+      "tube": "Beavis & Butt-Head",
+      "url": "https://buttocks.github.io/bakednetwork/tubes/BeavisButthead/feed.html?channel=beavisnbutthead&embed=standard&v=3",
+      "source": "Internet Archive · King Turd Collection"
+    }
+  ]
+}
