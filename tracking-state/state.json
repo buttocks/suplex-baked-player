@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "first_successful_scan_utc": "2026-11-17T17:40:53.687Z",
-  "last_successful_scan_utc": "2026-12-01T21:58:10Z",
-  "successful_scan_count": 39,
-  "total_feeds": 204,
+  "last_successful_scan_utc": "2026-12-02T17:28:12Z",
+  "successful_scan_count": 40,
+  "total_feeds": 232,
   "channels_by_id": {
     "yr-1975": {
       "id": "yr-1975",
@@ -355,1083 +355,1279 @@
       "callsign": "SD-1999",
       "category": "shows"
     },
+    "superstars-1999": {
+      "id": "superstars-1999",
+      "number": 51,
+      "name": "1999 Superstars",
+      "callsign": "SUPERSTARS-1999",
+      "category": "shows"
+    },
     "thunder-1999": {
       "id": "thunder-1999",
-      "number": 51,
+      "number": 52,
       "name": "1999 Thunder",
       "callsign": "THUNDER-1999",
       "category": "shows"
     },
     "nitro-2000": {
       "id": "nitro-2000",
-      "number": 52,
+      "number": 53,
       "name": "2000 Nitro",
       "callsign": "NITRO 2000",
       "category": "eras"
     },
     "raw-2000": {
       "id": "raw-2000",
-      "number": 53,
+      "number": 54,
       "name": "2000 RAW",
       "callsign": "RAW 2000",
       "category": "eras"
     },
     "sd-2000": {
       "id": "sd-2000",
-      "number": 54,
+      "number": 55,
       "name": "2000 SmackDown",
       "callsign": "SD-2000",
       "category": "shows"
     },
     "thunder-2000": {
       "id": "thunder-2000",
-      "number": 55,
+      "number": 56,
       "name": "2000 Thunder",
       "callsign": "THUNDER-2000",
       "category": "shows"
     },
     "nitro-2001": {
       "id": "nitro-2001",
-      "number": 56,
+      "number": 57,
       "name": "2001 Nitro",
       "callsign": "NITRO 2001",
       "category": "eras"
     },
     "raw-2001": {
       "id": "raw-2001",
-      "number": 57,
+      "number": 58,
       "name": "2001 RAW",
       "callsign": "RAW 2001",
       "category": "eras"
     },
     "sd-2001": {
       "id": "sd-2001",
-      "number": 58,
+      "number": 59,
       "name": "2001 SmackDown",
       "callsign": "SD-2001",
       "category": "shows"
     },
     "thunder-2001": {
       "id": "thunder-2001",
-      "number": 59,
+      "number": 60,
       "name": "2001 Thunder",
       "callsign": "THUNDER-2001",
       "category": "shows"
     },
     "raw-2002": {
       "id": "raw-2002",
-      "number": 60,
+      "number": 61,
       "name": "2002 RAW",
       "callsign": "RAW-2002",
       "category": "shows"
     },
     "sd-2002": {
       "id": "sd-2002",
-      "number": 61,
+      "number": 62,
       "name": "2002 SmackDown",
       "callsign": "SD-2002",
       "category": "shows"
     },
     "raw-2003": {
       "id": "raw-2003",
-      "number": 62,
+      "number": 63,
       "name": "2003 RAW",
       "callsign": "RAW-2003",
       "category": "shows"
     },
     "sd-2003": {
       "id": "sd-2003",
-      "number": 63,
+      "number": 64,
       "name": "2003 SmackDown",
       "callsign": "SD-2003",
       "category": "shows"
     },
     "raw-2004": {
       "id": "raw-2004",
-      "number": 64,
+      "number": 65,
       "name": "2004 RAW",
       "callsign": "RAW-2004",
       "category": "shows"
     },
     "sd-2004": {
       "id": "sd-2004",
-      "number": 65,
+      "number": 66,
       "name": "2004 SmackDown",
       "callsign": "SD-2004",
       "category": "shows"
     },
     "sd-2005": {
       "id": "sd-2005",
-      "number": 66,
+      "number": 67,
       "name": "2005 SmackDown",
       "callsign": "SD-2005",
       "category": "shows"
     },
     "sd-2006": {
       "id": "sd-2006",
-      "number": 67,
+      "number": 68,
       "name": "2006 SmackDown",
       "callsign": "SD-2006",
       "category": "shows"
     },
     "sd-2007": {
       "id": "sd-2007",
-      "number": 68,
+      "number": 69,
       "name": "2007 SmackDown",
       "callsign": "SD-2007",
       "category": "shows"
     },
     "sd-2008": {
       "id": "sd-2008",
-      "number": 69,
+      "number": 70,
       "name": "2008 SmackDown",
       "callsign": "SD-2008",
       "category": "shows"
     },
     "sd-2009": {
       "id": "sd-2009",
-      "number": 70,
+      "number": 71,
       "name": "2009 SmackDown",
       "callsign": "SD-2009",
       "category": "shows"
     },
     "sd-2010": {
       "id": "sd-2010",
-      "number": 71,
+      "number": 72,
       "name": "2010 SmackDown",
       "callsign": "SD-2010",
       "category": "shows"
     },
     "sd-2011": {
       "id": "sd-2011",
-      "number": 72,
+      "number": 73,
       "name": "2011 SmackDown",
       "callsign": "SD-2011",
       "category": "shows"
     },
     "sd-2012": {
       "id": "sd-2012",
-      "number": 73,
+      "number": 74,
       "name": "2012 SmackDown",
       "callsign": "SD-2012",
       "category": "shows"
     },
     "sd-2013": {
       "id": "sd-2013",
-      "number": 74,
+      "number": 75,
       "name": "2013 SmackDown",
       "callsign": "SD-2013",
       "category": "shows"
     },
     "sd-2014": {
       "id": "sd-2014",
-      "number": 75,
+      "number": 76,
       "name": "2014 SmackDown",
       "callsign": "SD-2014",
       "category": "shows"
     },
     "sd-2015": {
       "id": "sd-2015",
-      "number": 76,
+      "number": 77,
       "name": "2015 SmackDown",
       "callsign": "SD-2015",
       "category": "shows"
     },
     "sd-2016": {
       "id": "sd-2016",
-      "number": 77,
+      "number": 78,
       "name": "2016 SmackDown",
       "callsign": "SD-2016",
       "category": "shows"
     },
     "sd-2017": {
       "id": "sd-2017",
-      "number": 78,
+      "number": 79,
       "name": "2017 SmackDown",
       "callsign": "SD-2017",
       "category": "shows"
     },
     "sd-2018": {
       "id": "sd-2018",
-      "number": 79,
+      "number": 80,
       "name": "2018 SmackDown",
       "callsign": "SD-2018",
       "category": "shows"
     },
     "sd-2019": {
       "id": "sd-2019",
-      "number": 80,
+      "number": 81,
       "name": "2019 SmackDown",
       "callsign": "SD-2019",
       "category": "shows"
     },
     "sd-2020": {
       "id": "sd-2020",
-      "number": 81,
+      "number": 82,
       "name": "2020 SmackDown",
       "callsign": "SD-2020",
       "category": "shows"
     },
     "sd-2021": {
       "id": "sd-2021",
-      "number": 82,
+      "number": 83,
       "name": "2021 SmackDown",
       "callsign": "SD-2021",
       "category": "shows"
     },
     "sd-2022": {
       "id": "sd-2022",
-      "number": 83,
+      "number": 84,
       "name": "2022 SmackDown",
       "callsign": "SD-2022",
       "category": "shows"
     },
     "sd-2023": {
       "id": "sd-2023",
-      "number": 84,
+      "number": 85,
       "name": "2023 SmackDown",
       "callsign": "SD-2023",
       "category": "shows"
     },
     "sd-2024": {
       "id": "sd-2024",
-      "number": 85,
+      "number": 86,
       "name": "2024 SmackDown",
       "callsign": "SD-2024",
       "category": "shows"
     },
     "sd-2025": {
       "id": "sd-2025",
-      "number": 86,
+      "number": 87,
       "name": "2025 SmackDown",
       "callsign": "SD-2025",
       "category": "shows"
     },
     "aew-elevation": {
       "id": "aew-elevation",
-      "number": 87,
+      "number": 88,
       "name": "AEW Dark Elevation",
       "callsign": "AEW-ELEVATION",
       "category": "shows"
     },
     "aew-rampage": {
       "id": "aew-rampage",
-      "number": 88,
+      "number": 89,
       "name": "AEW Rampage",
       "callsign": "AEW-RAMPAGE",
       "category": "shows"
     },
     "aew-ai": {
       "id": "aew-ai",
-      "number": 89,
+      "number": 90,
       "name": "Best of All In",
       "callsign": "AEW-ALLIN",
       "category": "shows"
     },
+    "ajpw-events": {
+      "id": "ajpw-events",
+      "number": 91,
+      "name": "AJPW PPVs & Events",
+      "callsign": "AJPW-PPV",
+      "category": "shows"
+    },
     "ajpw": {
       "id": "ajpw",
-      "number": 90,
+      "number": 92,
       "name": "All Japan Pro-Wrestling",
       "callsign": "AJPW",
       "category": "promotions"
     },
     "ajpw-carnival": {
       "id": "ajpw-carnival",
-      "number": 91,
+      "number": 93,
       "name": "AJPW Champion Carnival",
       "callsign": "AJPW-CARNIVAL",
       "category": "shows"
     },
     "ajpw-dynamite": {
       "id": "ajpw-dynamite",
-      "number": 92,
+      "number": 94,
       "name": "AJPW Dynamite Series",
       "callsign": "AJPW-DYNAMITE",
       "category": "shows"
     },
     "ajpw-excite": {
       "id": "ajpw-excite",
-      "number": 93,
+      "number": 95,
       "name": "AJPW Excite Series",
       "callsign": "AJPW-EXCITE",
       "category": "shows"
     },
     "ajpw-series": {
       "id": "ajpw-series",
-      "number": 94,
+      "number": 96,
       "name": "AJPW New Year Giant Series",
       "callsign": "AJPW-SERIES",
       "category": "shows"
     },
     "ajpw-tagleague": {
       "id": "ajpw-tagleague",
-      "number": 95,
+      "number": 97,
       "name": "AJPW Real World Tag League",
       "callsign": "AJPW-TAGLEAGUE",
       "category": "shows"
     },
     "ajpw-summer": {
       "id": "ajpw-summer",
-      "number": 96,
+      "number": 98,
       "name": "AJPW Summer Action Series",
       "callsign": "AJPW-SUMMER",
       "category": "shows"
     },
     "ain": {
       "id": "ain",
-      "number": 97,
+      "number": 99,
       "name": "Antonio Inoki Network",
       "callsign": "AIN",
       "category": "wrestlers"
     },
     "awa": {
       "id": "awa",
-      "number": 98,
+      "number": 100,
       "name": "American Wrestling Association",
       "callsign": "AWA",
       "category": "promotions"
     },
     "battlarts": {
       "id": "battlarts",
-      "number": 99,
+      "number": 101,
       "name": "BattlArts",
       "callsign": "BATTLARTS",
       "category": "promotions"
     },
+    "bjw-events": {
+      "id": "bjw-events",
+      "number": 102,
+      "name": "Big Japan PPVs & Events",
+      "callsign": "BIG JA-PPV",
+      "category": "shows"
+    },
     "big-japan": {
       "id": "big-japan",
-      "number": 100,
+      "number": 103,
       "name": "Big Japan Pro Wrestling",
       "callsign": "BJW",
       "category": "promotions"
     },
     "bsn": {
       "id": "bsn",
-      "number": 101,
+      "number": 104,
       "name": "Bloodsport Network",
       "callsign": "BSN",
       "category": "promotions"
     },
     "chi": {
       "id": "chi",
-      "number": 102,
+      "number": 105,
       "name": "Chikara",
       "callsign": "CHI",
       "category": "promotions"
     },
+    "chikara-events": {
+      "id": "chikara-events",
+      "number": 106,
+      "name": "CHIKARA PPVs & Events",
+      "callsign": "CHIKAR-PPV",
+      "category": "shows"
+    },
     "czw-tv": {
       "id": "czw-tv",
-      "number": 103,
+      "number": 107,
       "name": "Combat Zone Wrestling",
       "callsign": "CZW",
       "category": "promotions"
     },
+    "ddt-events": {
+      "id": "ddt-events",
+      "number": 108,
+      "name": "DDT PPVs & Events",
+      "callsign": "DDT-PPV",
+      "category": "shows"
+    },
     "ddt-pro": {
       "id": "ddt-pro",
-      "number": 104,
+      "number": 109,
       "name": "DDT Pro-Wrestling",
       "callsign": "DDT",
       "category": "promotions"
     },
-    "death": {
-      "id": "death",
-      "number": 105,
-      "name": "Deathmatch",
-      "callsign": "DEATH",
-      "category": "wrestlers"
+    "dragongate-events": {
+      "id": "dragongate-events",
+      "number": 110,
+      "name": "Dragon Gate PPVs & Events",
+      "callsign": "DRAGON-PPV",
+      "category": "shows"
     },
     "dgtv": {
       "id": "dgtv",
-      "number": 106,
+      "number": 111,
       "name": "Dragongate",
       "callsign": "DGTV",
       "category": "promotions"
     },
     "93ecdub": {
       "id": "93ecdub",
-      "number": 107,
+      "number": 112,
       "name": "ECW 1993",
       "callsign": "ECW93",
       "category": "eras"
     },
     "94ecdub": {
       "id": "94ecdub",
-      "number": 108,
+      "number": 113,
       "name": "ECW 1994",
       "callsign": "ECW94",
       "category": "eras"
     },
     "96ecdub": {
       "id": "96ecdub",
-      "number": 109,
+      "number": 114,
       "name": "ECW 1996",
       "callsign": "ECW96",
       "category": "eras"
     },
     "97ecdub": {
       "id": "97ecdub",
-      "number": 110,
+      "number": 115,
       "name": "ECW 1997",
       "callsign": "ECW97",
       "category": "eras"
     },
     "98ecdub": {
       "id": "98ecdub",
-      "number": 111,
+      "number": 116,
       "name": "ECW 1998",
       "callsign": "ECW98",
       "category": "eras"
     },
     "99ecdub": {
       "id": "99ecdub",
-      "number": 112,
+      "number": 117,
       "name": "ECW 1999",
       "callsign": "ECW99",
       "category": "eras"
     },
     "200ecdub": {
       "id": "200ecdub",
-      "number": 113,
+      "number": 118,
       "name": "ECW 2000",
       "callsign": "ECW2000",
       "category": "eras"
     },
+    "ecw-events": {
+      "id": "ecw-events",
+      "number": 119,
+      "name": "ECW PPVs & Events",
+      "callsign": "ECW-PPV",
+      "category": "shows"
+    },
     "ecw-tv": {
       "id": "ecw-tv",
-      "number": 114,
-      "name": "Extreme Championship Wrestling",
+      "number": 120,
+      "name": "ECW Supershows",
       "callsign": "ECW",
       "category": "promotions"
     },
     "ecw-hardcoretv": {
       "id": "ecw-hardcoretv",
-      "number": 115,
+      "number": 121,
       "name": "ECW Hardcore TV",
       "callsign": "ECW-HARDCORE",
       "category": "shows"
     },
-    "euromat": {
-      "id": "euromat",
-      "number": 116,
-      "name": "EuroMat",
-      "callsign": "EUROMAT",
-      "category": "wrestlers"
-    },
     "fmw": {
       "id": "fmw",
-      "number": 117,
+      "number": 122,
       "name": "Frontier Martial-Arts Wrestling",
       "callsign": "FMW",
       "category": "promotions"
     },
     "gcw-tv": {
       "id": "gcw-tv",
-      "number": 118,
+      "number": 123,
       "name": "Game Changer Wrestling",
       "callsign": "GCW",
       "category": "promotions"
     },
+    "gcw-events": {
+      "id": "gcw-events",
+      "number": 124,
+      "name": "GCW PPVs & Events",
+      "callsign": "GCW-PPV",
+      "category": "shows"
+    },
     "hauwf": {
       "id": "hauwf",
-      "number": 119,
+      "number": 125,
       "name": "Herb Abrams Network",
       "callsign": "HAUWF",
-      "category": "wrestlers"
+      "category": "promotions"
     },
     "hustle": {
       "id": "hustle",
-      "number": 120,
+      "number": 126,
       "name": "HUSTLE",
       "callsign": "HUSTLE",
-      "category": "wrestlers"
+      "category": "promotions"
     },
     "ij-tv": {
       "id": "ij-tv",
-      "number": 121,
+      "number": 127,
       "name": "IWA Japan",
       "callsign": "IJ-TV",
-      "category": "wrestlers"
+      "category": "promotions"
     },
     "jcw": {
       "id": "jcw",
-      "number": 122,
+      "number": 128,
       "name": "Juggalo Championship Wrestling",
       "callsign": "JCW",
       "category": "promotions"
     },
     "cena": {
       "id": "cena",
-      "number": 123,
+      "number": 129,
       "name": "John Cena",
       "callsign": "CENA",
       "category": "wrestlers"
     },
     "joshi-indies": {
       "id": "joshi-indies",
-      "number": 124,
+      "number": 130,
       "name": "Joshi Indies",
       "callsign": "JOSHI-INDIES",
       "category": "promotions"
     },
+    "joshi-events": {
+      "id": "joshi-events",
+      "number": 131,
+      "name": "Joshi PPVs & Events",
+      "callsign": "JOSHI-PPV",
+      "category": "shows"
+    },
     "joshi": {
       "id": "joshi",
-      "number": 125,
+      "number": 132,
       "name": "Joshi Puroresu",
       "callsign": "JOSHI",
       "category": "promotions"
     },
     "ajwc-tv": {
       "id": "ajwc-tv",
-      "number": 126,
+      "number": 133,
       "name": "AJW Classics",
       "callsign": "AJWC-TV",
       "category": "shows"
     },
     "jwp": {
       "id": "jwp",
-      "number": 127,
+      "number": 134,
       "name": "JWP",
       "callsign": "JWP",
-      "category": "wrestlers"
+      "category": "promotions"
     },
     "kaientai-dojo": {
       "id": "kaientai-dojo",
-      "number": 128,
+      "number": 135,
       "name": "Kaientai Dojo",
       "callsign": "K-DOJO",
       "category": "promotions"
     },
     "omega-24-7": {
       "id": "omega-24-7",
-      "number": 129,
+      "number": 136,
       "name": "Kenny Omega",
       "callsign": "OMEGA 24/7",
       "category": "wrestlers"
     },
-    "100-lucha": {
-      "id": "100-lucha",
-      "number": 130,
-      "name": "Lucha Libre",
-      "callsign": "100% LUCHA",
+    "cmll-tv": {
+      "id": "cmll-tv",
+      "number": 137,
+      "name": "CMLL",
+      "callsign": "CMLL TV",
+      "category": "promotions"
+    },
+    "lu-tv": {
+      "id": "lu-tv",
+      "number": 138,
+      "name": "Lucha Underground",
+      "callsign": "LU-TV",
       "category": "promotions"
     },
     "marigold": {
       "id": "marigold",
-      "number": 131,
+      "number": 139,
       "name": "Marigold",
       "callsign": "MARIGOLD",
       "category": "promotions"
     },
     "memphis": {
       "id": "memphis",
-      "number": 132,
+      "number": 140,
       "name": "Memphis Wrestling",
       "callsign": "MEMPHIS",
       "category": "promotions"
     },
+    "michinoku-events": {
+      "id": "michinoku-events",
+      "number": 141,
+      "name": "Michinoku Pro PPVs & Events",
+      "callsign": "MICHIN-PPV",
+      "category": "shows"
+    },
     "michinoku-pro": {
       "id": "michinoku-pro",
-      "number": 133,
+      "number": 142,
       "name": "Michinoku Pro Wrestling",
       "callsign": "MICHI-PRO",
       "category": "promotions"
     },
+    "mid-south-wrestling-1984": {
+      "id": "mid-south-wrestling-1984",
+      "number": 143,
+      "name": "1984 Mid-South Wrestling",
+      "callsign": "MID-SOUTH--1984",
+      "category": "shows"
+    },
+    "mid-south-wrestling": {
+      "id": "mid-south-wrestling",
+      "number": 144,
+      "name": "Mid-South Wrestling",
+      "callsign": "MID-SOUTH-WR",
+      "category": "shows"
+    },
     "midsouth": {
       "id": "midsouth",
-      "number": 134,
-      "name": "Mid-South Wrestling",
+      "number": 145,
+      "name": "Mid-South Wrestling Matches",
       "callsign": "MIDSOUTH",
       "category": "promotions"
     },
+    "mid-south-power-pro-wrestling": {
+      "id": "mid-south-power-pro-wrestling",
+      "number": 146,
+      "name": "Mid-South Power Pro Wrestling",
+      "callsign": "POWER-PRO-WR",
+      "category": "shows"
+    },
     "mlw": {
       "id": "mlw",
-      "number": 135,
+      "number": 147,
       "name": "Major League Wrestling",
       "callsign": "MLW",
       "category": "promotions"
     },
+    "mlw-events": {
+      "id": "mlw-events",
+      "number": 148,
+      "name": "MLW PPVs & Events",
+      "callsign": "MLW-PPV",
+      "category": "shows"
+    },
+    "mlw-fusion": {
+      "id": "mlw-fusion",
+      "number": 149,
+      "name": "MLW Fusion",
+      "callsign": "FUSION",
+      "category": "shows"
+    },
+    "mlw-underground": {
+      "id": "mlw-underground",
+      "number": 150,
+      "name": "MLW Underground",
+      "callsign": "UNDERGROUND",
+      "category": "shows"
+    },
     "njpw": {
       "id": "njpw",
-      "number": 136,
+      "number": 151,
       "name": "New Japan Pro-Wrestling",
       "callsign": "NJPW",
       "category": "promotions"
     },
+    "njpw-events": {
+      "id": "njpw-events",
+      "number": 152,
+      "name": "NJPW PPVs & Events",
+      "callsign": "NJPW-PPV",
+      "category": "shows"
+    },
     "njpw-destructi": {
       "id": "njpw-destructi",
-      "number": 137,
+      "number": 153,
       "name": "NJPW Destruction",
       "callsign": "NJPW-DESTRUCTI",
       "category": "shows"
     },
     "njpw-fighting": {
       "id": "njpw-fighting",
-      "number": 138,
+      "number": 154,
       "name": "NJPW Fighting Spirit",
       "callsign": "NJPW-FIGHTING",
       "category": "shows"
     },
     "njpw-g1climax": {
       "id": "njpw-g1climax",
-      "number": 139,
+      "number": 155,
       "name": "NJPW G1 Climax",
       "callsign": "NJPW-G1",
       "category": "shows"
     },
     "njpw-japan": {
       "id": "njpw-japan",
-      "number": 140,
+      "number": 156,
       "name": "NJPW New Japan Cup",
       "callsign": "NJPW-JAPAN",
       "category": "shows"
     },
     "njpw-beginning": {
       "id": "njpw-beginning",
-      "number": 141,
+      "number": 157,
       "name": "NJPW The New Beginning",
       "callsign": "NJPW-BEGINNING",
       "category": "shows"
     },
     "njpw-wp": {
       "id": "njpw-wp",
-      "number": 142,
+      "number": 158,
       "name": "NJPW World Pro-Wrestling",
       "callsign": "NJPW-WORLDPRO",
       "category": "shows"
     },
     "njpw-league": {
       "id": "njpw-league",
-      "number": 143,
+      "number": 159,
       "name": "NJPW World Tag League",
       "callsign": "NJPW-LEAGUE",
       "category": "shows"
     },
     "njpw-wk": {
       "id": "njpw-wk",
-      "number": 144,
+      "number": 160,
       "name": "NJPW Wrestle Kingdom",
       "callsign": "NJPW-WK",
       "category": "shows"
     },
     "njpw-wrestling": {
       "id": "njpw-wrestling",
-      "number": 145,
+      "number": 161,
       "name": "NJPW Wrestling Dontaku",
       "callsign": "NJPW-WRESTLING",
       "category": "shows"
     },
+    "noah-events": {
+      "id": "noah-events",
+      "number": 162,
+      "name": "NOAH PPVs & Events",
+      "callsign": "NOAH-PPV",
+      "category": "shows"
+    },
     "noah-tv": {
       "id": "noah-tv",
-      "number": 146,
+      "number": 163,
       "name": "NOAH-TV",
       "callsign": "NOAH",
       "category": "promotions"
     },
     "noah-voyage": {
       "id": "noah-voyage",
-      "number": 147,
+      "number": 164,
       "name": "NOAH Great Voyage",
       "callsign": "NOAH-VOYAGE",
       "category": "shows"
     },
     "noah-n1victory": {
       "id": "noah-n1victory",
-      "number": 148,
+      "number": 165,
       "name": "NOAH N-1 Victory",
       "callsign": "NOAH-N1VICTORY",
       "category": "shows"
     },
     "noah-navigatio": {
       "id": "noah-navigatio",
-      "number": 149,
+      "number": 166,
       "name": "NOAH Navigation",
       "callsign": "NOAH-NAVIGATIO",
       "category": "shows"
     },
     "nwa-crockett": {
       "id": "nwa-crockett",
-      "number": 150,
+      "number": 167,
       "name": "NWA Crockett",
       "callsign": "JCN",
       "category": "promotions"
     },
     "osaka-pro": {
       "id": "osaka-pro",
-      "number": 151,
+      "number": 168,
       "name": "Osaka Pro Wrestling",
       "callsign": "OSAKA-PRO",
       "category": "promotions"
     },
+    "ott-wrestling": {
+      "id": "ott-wrestling",
+      "number": 169,
+      "name": "OTT Wrestling",
+      "callsign": "OTT",
+      "category": "promotions"
+    },
+    "progress-events": {
+      "id": "progress-events",
+      "number": 170,
+      "name": "PROGRESS PPVs & Events",
+      "callsign": "PROGRE-PPV",
+      "category": "shows"
+    },
+    "progress": {
+      "id": "progress",
+      "number": 171,
+      "name": "PROGRESS Wrestling",
+      "callsign": "PROGRESS",
+      "category": "promotions"
+    },
     "pwg": {
       "id": "pwg",
-      "number": 152,
+      "number": 172,
       "name": "Pro Wrestling Guerrilla",
       "callsign": "PWG",
       "category": "promotions"
     },
-    "rndm": {
-      "id": "rndm",
-      "number": 153,
-      "name": "Random Wrestling",
-      "callsign": "RNDM",
-      "category": "wrestlers"
-    },
     "revpro": {
       "id": "revpro",
-      "number": 154,
+      "number": 173,
       "name": "Revolution Pro Wrestling",
       "callsign": "REVPRO",
       "category": "promotions"
     },
+    "revpro-events": {
+      "id": "revpro-events",
+      "number": 174,
+      "name": "RevPro PPVs & Events",
+      "callsign": "REVPRO-PPV",
+      "category": "shows"
+    },
     "piper": {
       "id": "piper",
-      "number": 155,
+      "number": 175,
       "name": "Roddy Piper",
       "callsign": "PIPER",
       "category": "wrestlers"
     },
     "croh": {
       "id": "croh",
-      "number": 156,
-      "name": "Classic ROH",
+      "number": 176,
+      "name": "Ring of Honor",
       "callsign": "CROH",
-      "category": "eras"
+      "category": "promotions"
     },
     "roh-wrestling": {
       "id": "roh-wrestling",
-      "number": 157,
+      "number": 177,
       "name": "ROH Wrestling",
       "callsign": "ROH-WRESTLING",
       "category": "shows"
     },
     "si-tv": {
       "id": "si-tv",
-      "number": 158,
+      "number": 178,
       "name": "Shoot Interviews",
       "callsign": "SI-TV",
       "category": "wrestlers"
     },
     "st-tv": {
       "id": "st-tv",
-      "number": 159,
-      "name": "SMW TV",
-      "callsign": "ST-TV",
-      "category": "wrestlers"
+      "number": 179,
+      "name": "Smoky Mountain Wrestling TV",
+      "callsign": "SMW TV",
+      "category": "promotions"
     },
     "sh-tv": {
       "id": "sh-tv",
-      "number": 160,
+      "number": 180,
       "name": "Stan Hansen",
       "callsign": "SH-TV",
       "category": "wrestlers"
     },
     "star": {
       "id": "star",
-      "number": 161,
+      "number": 181,
       "name": "Stardom",
       "callsign": "STAR",
       "category": "promotions"
     },
+    "stardom-events": {
+      "id": "stardom-events",
+      "number": 182,
+      "name": "Stardom PPVs & Events",
+      "callsign": "STARDO-PPV",
+      "category": "shows"
+    },
     "stardom-5star": {
       "id": "stardom-5star",
-      "number": 162,
+      "number": 183,
       "name": "Stardom 5Star Grand Prix",
       "callsign": "STARDOM-5STAR",
       "category": "shows"
     },
     "stardom-cinder": {
       "id": "stardom-cinder",
-      "number": 163,
+      "number": 184,
       "name": "Stardom Cinderella Tournament",
       "callsign": "STARDOM-CINDER",
       "category": "shows"
     },
     "stardom-goddes": {
       "id": "stardom-goddes",
-      "number": 164,
+      "number": 185,
       "name": "Stardom Goddesses of Stardom",
       "callsign": "STARDOM-GODDES",
       "category": "shows"
     },
     "tbn": {
       "id": "tbn",
-      "number": 165,
+      "number": 186,
       "name": "The Baba Network",
       "callsign": "TBN",
       "category": "wrestlers"
     },
     "muta": {
       "id": "muta",
-      "number": 166,
+      "number": 187,
       "name": "The Great Muta",
       "callsign": "MUTA",
       "category": "wrestlers"
     },
     "hhn": {
       "id": "hhn",
-      "number": 167,
+      "number": 188,
       "name": "The Hulk Hogan Network",
       "callsign": "HHN",
       "category": "wrestlers"
     },
     "tsn": {
       "id": "tsn",
-      "number": 168,
-      "name": "The Shoot Network",
+      "number": 189,
+      "name": "The Shooters Channel",
       "callsign": "TSN",
       "category": "wrestlers"
     },
     "tjpw-tv": {
       "id": "tjpw-tv",
-      "number": 169,
+      "number": 190,
       "name": "TJPW",
       "callsign": "TJPW",
       "category": "promotions"
     },
+    "tjpw-events": {
+      "id": "tjpw-events",
+      "number": 191,
+      "name": "TJPW PPVs & Events",
+      "callsign": "TJPW-PPV",
+      "category": "shows"
+    },
+    "tna-events": {
+      "id": "tna-events",
+      "number": 192,
+      "name": "TNA PPVs & Events",
+      "callsign": "TNA-PPV",
+      "category": "shows"
+    },
     "tna": {
       "id": "tna",
-      "number": 170,
+      "number": 193,
       "name": "TNA Wrestling",
       "callsign": "TNA",
       "category": "promotions"
     },
     "ut-tv": {
       "id": "ut-tv",
-      "number": 171,
+      "number": 194,
       "name": "USWA TV",
       "callsign": "UT-TV",
-      "category": "wrestlers"
+      "category": "promotions"
     },
     "uwfi-i-tv": {
       "id": "uwfi-i-tv",
-      "number": 172,
+      "number": 195,
       "name": "UWFi",
       "callsign": "UWFI-I TV",
       "category": "wrestlers"
     },
-    "ve-tv": {
-      "id": "ve-tv",
-      "number": 173,
-      "name": "Von Erich",
-      "callsign": "VE-TV",
-      "category": "wrestlers"
-    },
     "war-tenryu": {
       "id": "war-tenryu",
-      "number": 174,
+      "number": 196,
       "name": "WAR (Tenryu)",
       "callsign": "WAR-JP",
       "category": "promotions"
     },
+    "wcpw-events": {
+      "id": "wcpw-events",
+      "number": 197,
+      "name": "WCPW PPVs & Events",
+      "callsign": "WCPW-PPV",
+      "category": "shows"
+    },
     "wcpw": {
       "id": "wcpw",
-      "number": 175,
+      "number": 198,
       "name": "What Culture Pro Wrestling",
       "callsign": "WCPW",
       "category": "promotions"
     },
+    "wcw-events": {
+      "id": "wcw-events",
+      "number": 199,
+      "name": "WCW PPVs & Events",
+      "callsign": "WCW-PPV",
+      "category": "shows"
+    },
     "wcw": {
       "id": "wcw",
-      "number": 176,
+      "number": 200,
       "name": "World Championship Wrestling",
       "callsign": "WCW",
       "category": "promotions"
     },
     "wcw-cotc": {
       "id": "wcw-cotc",
-      "number": 177,
+      "number": 201,
       "name": "WCW Clash of the Champions",
       "callsign": "WCW-CLASH",
       "category": "shows"
     },
     "wcw-fallbrawl": {
       "id": "wcw-fallbrawl",
-      "number": 178,
+      "number": 202,
       "name": "WCW Fall Brawl",
       "callsign": "WCW-FALLBRAWL",
       "category": "shows"
     },
     "wcw-bash": {
       "id": "wcw-bash",
-      "number": 179,
+      "number": 203,
       "name": "WCW Great American Bash",
       "callsign": "WCW-BASH",
       "category": "shows"
     },
     "wcw-halloween": {
       "id": "wcw-halloween",
-      "number": 180,
+      "number": 204,
       "name": "WCW Halloween Havoc",
       "callsign": "WCW-HALLOWEEN",
       "category": "shows"
     },
     "wcw-mainevent": {
       "id": "wcw-mainevent",
-      "number": 181,
+      "number": 205,
       "name": "WCW Main Event",
       "callsign": "WCW-MAINEVENT",
       "category": "shows"
     },
     "wcw-mn": {
       "id": "wcw-mn",
-      "number": 182,
+      "number": 206,
       "name": "WCW Monday Nitro",
       "callsign": "WCW-NITRO",
       "category": "shows"
     },
     "wcw-powerhour": {
       "id": "wcw-powerhour",
-      "number": 183,
+      "number": 207,
       "name": "WCW Power Hour",
       "callsign": "WCW-POWERHOUR",
       "category": "shows"
     },
     "wcw-prime": {
       "id": "wcw-prime",
-      "number": 184,
+      "number": 208,
       "name": "WCW Prime",
       "callsign": "WCW-PRIME",
       "category": "shows"
     },
     "wcw-pw": {
       "id": "wcw-pw",
-      "number": 185,
+      "number": 209,
       "name": "WCW Pro Wrestling",
       "callsign": "WCW-PRO",
       "category": "shows"
     },
     "wcw-sn": {
       "id": "wcw-sn",
-      "number": 186,
+      "number": 210,
       "name": "WCW Saturday Night",
       "callsign": "WCW-SATNIGHT",
       "category": "shows"
     },
     "wcw-starrcade": {
       "id": "wcw-starrcade",
-      "number": 187,
+      "number": 211,
       "name": "WCW Starrcade in Tokyo Dome",
       "callsign": "WCW-STARRCADE",
       "category": "shows"
     },
     "wcw-superbrawl": {
       "id": "wcw-superbrawl",
-      "number": 188,
+      "number": 212,
       "name": "WCW SuperBrawl",
       "callsign": "WCW-SUPERBRAWL",
       "category": "shows"
     },
     "wcw-worldwide": {
       "id": "wcw-worldwide",
-      "number": 189,
+      "number": 213,
       "name": "WCW Worldwide",
       "callsign": "WCW-WORLDWIDE",
       "category": "shows"
     },
+    "ve-tv": {
+      "id": "ve-tv",
+      "number": 214,
+      "name": "World Class TV",
+      "callsign": "WCCW TV",
+      "category": "promotions"
+    },
+    "world-of-sport": {
+      "id": "world-of-sport",
+      "number": 215,
+      "name": "World of Sport",
+      "callsign": "WOS",
+      "category": "promotions"
+    },
     "w1-tv": {
       "id": "w1-tv",
-      "number": 190,
+      "number": 216,
       "name": "Wrestle 1",
       "callsign": "W1-TV",
-      "category": "wrestlers"
-    },
-    "wm": {
-      "id": "wm",
-      "number": 191,
-      "name": "WrestleMania",
-      "callsign": "WM",
-      "category": "wrestlers"
+      "category": "promotions"
     },
     "wsx": {
       "id": "wsx",
-      "number": 192,
+      "number": 217,
       "name": "Wrestling Society X",
       "callsign": "WSX",
       "category": "promotions"
     },
     "wwe": {
       "id": "wwe",
-      "number": 193,
+      "number": 218,
       "name": "WWE",
       "callsign": "WWE",
       "category": "promotions"
     },
     "wwe-velocity": {
       "id": "wwe-velocity",
-      "number": 194,
+      "number": 219,
       "name": "WWE Velocity",
       "callsign": "WWE-VELOCITY",
       "category": "shows"
     },
     "wwf": {
       "id": "wwf",
-      "number": 195,
+      "number": 220,
       "name": "World Wrestling Federation",
       "callsign": "WWF",
       "category": "promotions"
     },
+    "wwf-events": {
+      "id": "wwf-events",
+      "number": 221,
+      "name": "WWF PPVs & Events",
+      "callsign": "WWF-PPV",
+      "category": "shows"
+    },
     "wwf-90-00": {
       "id": "wwf-90-00",
-      "number": 196,
+      "number": 222,
       "name": "WWF 1990-2000",
       "callsign": "WWF-RAW",
       "category": "shows"
     },
     "wwf-wrestling": {
       "id": "wwf-wrestling",
-      "number": 197,
+      "number": 223,
       "name": "WWF All American Wrestling",
       "callsign": "WWF-WRESTLING",
       "category": "shows"
     },
     "wwf-metal": {
       "id": "wwf-metal",
-      "number": 198,
+      "number": 224,
       "name": "WWF Metal",
       "callsign": "WWF-METAL",
       "category": "shows"
     },
     "wwf-ptw": {
       "id": "wwf-ptw",
-      "number": 199,
+      "number": 225,
       "name": "WWF Prime Time Wrestling",
       "callsign": "WWF-PRIMETIME",
       "category": "shows"
     },
     "wwf-heat": {
       "id": "wwf-heat",
-      "number": 200,
+      "number": 226,
       "name": "WWF Sunday Night Heat",
       "callsign": "WWF-HEAT",
       "category": "shows"
     },
     "wwf-sow": {
       "id": "wwf-sow",
-      "number": 201,
+      "number": 227,
       "name": "WWF Superstars of Wrestling",
       "callsign": "WWF-SUPERSTARS",
       "category": "shows"
     },
     "wwf-mania": {
       "id": "wwf-mania",
-      "number": 202,
+      "number": 228,
       "name": "WWF WrestleMania",
       "callsign": "WWF-MANIA",
       "category": "shows"
     },
     "wwf-challenge": {
       "id": "wwf-challenge",
-      "number": 203,
+      "number": 229,
       "name": "WWF Wrestling Challenge",
       "callsign": "WWF-CHALLENGE",
       "category": "shows"
     },
+    "wwf-wrestling-spotlight": {
+      "id": "wwf-wrestling-spotlight",
+      "number": 230,
+      "name": "WWF Wrestling Spotlight",
+      "callsign": "WRESTLING-SP",
+      "category": "shows"
+    },
+    "wxw": {
+      "id": "wxw",
+      "number": 231,
+      "name": "wXw Westside Xtreme Wrestling",
+      "callsign": "WXW",
+      "category": "shows"
+    },
     "xwf": {
       "id": "xwf",
-      "number": 204,
+      "number": 232,
       "name": "XPW",
       "callsign": "XPW",
-      "category": "wrestlers"
+      "category": "promotions"
     }
   },
   "dial_to_id": {
@@ -1485,160 +1681,188 @@
     "48": "nitro-99",
     "49": "raw-99",
     "50": "sd-1999",
-    "51": "thunder-1999",
-    "52": "nitro-2000",
-    "53": "raw-2000",
-    "54": "sd-2000",
-    "55": "thunder-2000",
-    "56": "nitro-2001",
-    "57": "raw-2001",
-    "58": "sd-2001",
-    "59": "thunder-2001",
-    "60": "raw-2002",
-    "61": "sd-2002",
-    "62": "raw-2003",
-    "63": "sd-2003",
-    "64": "raw-2004",
-    "65": "sd-2004",
-    "66": "sd-2005",
-    "67": "sd-2006",
-    "68": "sd-2007",
-    "69": "sd-2008",
-    "70": "sd-2009",
-    "71": "sd-2010",
-    "72": "sd-2011",
-    "73": "sd-2012",
-    "74": "sd-2013",
-    "75": "sd-2014",
-    "76": "sd-2015",
-    "77": "sd-2016",
-    "78": "sd-2017",
-    "79": "sd-2018",
-    "80": "sd-2019",
-    "81": "sd-2020",
-    "82": "sd-2021",
-    "83": "sd-2022",
-    "84": "sd-2023",
-    "85": "sd-2024",
-    "86": "sd-2025",
-    "87": "aew-elevation",
-    "88": "aew-rampage",
-    "89": "aew-ai",
-    "90": "ajpw",
-    "91": "ajpw-carnival",
-    "92": "ajpw-dynamite",
-    "93": "ajpw-excite",
-    "94": "ajpw-series",
-    "95": "ajpw-tagleague",
-    "96": "ajpw-summer",
-    "97": "ain",
-    "98": "awa",
-    "99": "battlarts",
-    "100": "big-japan",
-    "101": "bsn",
-    "102": "chi",
-    "103": "czw-tv",
-    "104": "ddt-pro",
-    "105": "death",
-    "106": "dgtv",
-    "107": "93ecdub",
-    "108": "94ecdub",
-    "109": "96ecdub",
-    "110": "97ecdub",
-    "111": "98ecdub",
-    "112": "99ecdub",
-    "113": "200ecdub",
-    "114": "ecw-tv",
-    "115": "ecw-hardcoretv",
-    "116": "euromat",
-    "117": "fmw",
-    "118": "gcw-tv",
-    "119": "hauwf",
-    "120": "hustle",
-    "121": "ij-tv",
-    "122": "jcw",
-    "123": "cena",
-    "124": "joshi-indies",
-    "125": "joshi",
-    "126": "ajwc-tv",
-    "127": "jwp",
-    "128": "kaientai-dojo",
-    "129": "omega-24-7",
-    "130": "100-lucha",
-    "131": "marigold",
-    "132": "memphis",
-    "133": "michinoku-pro",
-    "134": "midsouth",
-    "135": "mlw",
-    "136": "njpw",
-    "137": "njpw-destructi",
-    "138": "njpw-fighting",
-    "139": "njpw-g1climax",
-    "140": "njpw-japan",
-    "141": "njpw-beginning",
-    "142": "njpw-wp",
-    "143": "njpw-league",
-    "144": "njpw-wk",
-    "145": "njpw-wrestling",
-    "146": "noah-tv",
-    "147": "noah-voyage",
-    "148": "noah-n1victory",
-    "149": "noah-navigatio",
-    "150": "nwa-crockett",
-    "151": "osaka-pro",
-    "152": "pwg",
-    "153": "rndm",
-    "154": "revpro",
-    "155": "piper",
-    "156": "croh",
-    "157": "roh-wrestling",
-    "158": "si-tv",
-    "159": "st-tv",
-    "160": "sh-tv",
-    "161": "star",
-    "162": "stardom-5star",
-    "163": "stardom-cinder",
-    "164": "stardom-goddes",
-    "165": "tbn",
-    "166": "muta",
-    "167": "hhn",
-    "168": "tsn",
-    "169": "tjpw-tv",
-    "170": "tna",
-    "171": "ut-tv",
-    "172": "uwfi-i-tv",
-    "173": "ve-tv",
-    "174": "war-tenryu",
-    "175": "wcpw",
-    "176": "wcw",
-    "177": "wcw-cotc",
-    "178": "wcw-fallbrawl",
-    "179": "wcw-bash",
-    "180": "wcw-halloween",
-    "181": "wcw-mainevent",
-    "182": "wcw-mn",
-    "183": "wcw-powerhour",
-    "184": "wcw-prime",
-    "185": "wcw-pw",
-    "186": "wcw-sn",
-    "187": "wcw-starrcade",
-    "188": "wcw-superbrawl",
-    "189": "wcw-worldwide",
-    "190": "w1-tv",
-    "191": "wm",
-    "192": "wsx",
-    "193": "wwe",
-    "194": "wwe-velocity",
-    "195": "wwf",
-    "196": "wwf-90-00",
-    "197": "wwf-wrestling",
-    "198": "wwf-metal",
-    "199": "wwf-ptw",
-    "200": "wwf-heat",
-    "201": "wwf-sow",
-    "202": "wwf-mania",
-    "203": "wwf-challenge",
-    "204": "xwf"
+    "51": "superstars-1999",
+    "52": "thunder-1999",
+    "53": "nitro-2000",
+    "54": "raw-2000",
+    "55": "sd-2000",
+    "56": "thunder-2000",
+    "57": "nitro-2001",
+    "58": "raw-2001",
+    "59": "sd-2001",
+    "60": "thunder-2001",
+    "61": "raw-2002",
+    "62": "sd-2002",
+    "63": "raw-2003",
+    "64": "sd-2003",
+    "65": "raw-2004",
+    "66": "sd-2004",
+    "67": "sd-2005",
+    "68": "sd-2006",
+    "69": "sd-2007",
+    "70": "sd-2008",
+    "71": "sd-2009",
+    "72": "sd-2010",
+    "73": "sd-2011",
+    "74": "sd-2012",
+    "75": "sd-2013",
+    "76": "sd-2014",
+    "77": "sd-2015",
+    "78": "sd-2016",
+    "79": "sd-2017",
+    "80": "sd-2018",
+    "81": "sd-2019",
+    "82": "sd-2020",
+    "83": "sd-2021",
+    "84": "sd-2022",
+    "85": "sd-2023",
+    "86": "sd-2024",
+    "87": "sd-2025",
+    "88": "aew-elevation",
+    "89": "aew-rampage",
+    "90": "aew-ai",
+    "91": "ajpw-events",
+    "92": "ajpw",
+    "93": "ajpw-carnival",
+    "94": "ajpw-dynamite",
+    "95": "ajpw-excite",
+    "96": "ajpw-series",
+    "97": "ajpw-tagleague",
+    "98": "ajpw-summer",
+    "99": "ain",
+    "100": "awa",
+    "101": "battlarts",
+    "102": "bjw-events",
+    "103": "big-japan",
+    "104": "bsn",
+    "105": "chi",
+    "106": "chikara-events",
+    "107": "czw-tv",
+    "108": "ddt-events",
+    "109": "ddt-pro",
+    "110": "dragongate-events",
+    "111": "dgtv",
+    "112": "93ecdub",
+    "113": "94ecdub",
+    "114": "96ecdub",
+    "115": "97ecdub",
+    "116": "98ecdub",
+    "117": "99ecdub",
+    "118": "200ecdub",
+    "119": "ecw-events",
+    "120": "ecw-tv",
+    "121": "ecw-hardcoretv",
+    "122": "fmw",
+    "123": "gcw-tv",
+    "124": "gcw-events",
+    "125": "hauwf",
+    "126": "hustle",
+    "127": "ij-tv",
+    "128": "jcw",
+    "129": "cena",
+    "130": "joshi-indies",
+    "131": "joshi-events",
+    "132": "joshi",
+    "133": "ajwc-tv",
+    "134": "jwp",
+    "135": "kaientai-dojo",
+    "136": "omega-24-7",
+    "137": "cmll-tv",
+    "138": "lu-tv",
+    "139": "marigold",
+    "140": "memphis",
+    "141": "michinoku-events",
+    "142": "michinoku-pro",
+    "143": "mid-south-wrestling-1984",
+    "144": "mid-south-wrestling",
+    "145": "midsouth",
+    "146": "mid-south-power-pro-wrestling",
+    "147": "mlw",
+    "148": "mlw-events",
+    "149": "mlw-fusion",
+    "150": "mlw-underground",
+    "151": "njpw",
+    "152": "njpw-events",
+    "153": "njpw-destructi",
+    "154": "njpw-fighting",
+    "155": "njpw-g1climax",
+    "156": "njpw-japan",
+    "157": "njpw-beginning",
+    "158": "njpw-wp",
+    "159": "njpw-league",
+    "160": "njpw-wk",
+    "161": "njpw-wrestling",
+    "162": "noah-events",
+    "163": "noah-tv",
+    "164": "noah-voyage",
+    "165": "noah-n1victory",
+    "166": "noah-navigatio",
+    "167": "nwa-crockett",
+    "168": "osaka-pro",
+    "169": "ott-wrestling",
+    "170": "progress-events",
+    "171": "progress",
+    "172": "pwg",
+    "173": "revpro",
+    "174": "revpro-events",
+    "175": "piper",
+    "176": "croh",
+    "177": "roh-wrestling",
+    "178": "si-tv",
+    "179": "st-tv",
+    "180": "sh-tv",
+    "181": "star",
+    "182": "stardom-events",
+    "183": "stardom-5star",
+    "184": "stardom-cinder",
+    "185": "stardom-goddes",
+    "186": "tbn",
+    "187": "muta",
+    "188": "hhn",
+    "189": "tsn",
+    "190": "tjpw-tv",
+    "191": "tjpw-events",
+    "192": "tna-events",
+    "193": "tna",
+    "194": "ut-tv",
+    "195": "uwfi-i-tv",
+    "196": "war-tenryu",
+    "197": "wcpw-events",
+    "198": "wcpw",
+    "199": "wcw-events",
+    "200": "wcw",
+    "201": "wcw-cotc",
+    "202": "wcw-fallbrawl",
+    "203": "wcw-bash",
+    "204": "wcw-halloween",
+    "205": "wcw-mainevent",
+    "206": "wcw-mn",
+    "207": "wcw-powerhour",
+    "208": "wcw-prime",
+    "209": "wcw-pw",
+    "210": "wcw-sn",
+    "211": "wcw-starrcade",
+    "212": "wcw-superbrawl",
+    "213": "wcw-worldwide",
+    "214": "ve-tv",
+    "215": "world-of-sport",
+    "216": "w1-tv",
+    "217": "wsx",
+    "218": "wwe",
+    "219": "wwe-velocity",
+    "220": "wwf",
+    "221": "wwf-events",
+    "222": "wwf-90-00",
+    "223": "wwf-wrestling",
+    "224": "wwf-metal",
+    "225": "wwf-ptw",
+    "226": "wwf-heat",
+    "227": "wwf-sow",
+    "228": "wwf-mania",
+    "229": "wwf-challenge",
+    "230": "wwf-wrestling-spotlight",
+    "231": "wxw",
+    "232": "xwf"
   },
   "checks_by_local_hour": {
     "2:1": 1,
@@ -1676,7 +1900,8 @@
     "6:21": 1,
     "0:7": 1,
     "0:22": 1,
-    "1:16": 1
+    "1:16": 1,
+    "2:12": 1
   },
   "checks_by_local_day": {
     "2026-11-18": 4,
@@ -1692,7 +1917,8 @@
     "2026-11-28": 3,
     "2026-11-29": 3,
     "2026-11-30": 2,
-    "2026-12-01": 1
+    "2026-12-01": 1,
+    "2026-12-02": 1
   },
-  "last_scan_change_count": 193
+  "last_scan_change_count": 375
 }
