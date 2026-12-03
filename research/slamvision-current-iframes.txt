@@ -7,6 +7,9 @@ Antonio Inoki Network (ain)
 New Japan Pro-Wrestling (njpw)
 <iframe src="https://buttocks.github.io/suplex-baked-player/njpw-slamvision.html?channel=01" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
+NJPW PPVs & Events (njpw-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=njpw-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 NJPW Destruction (njpw-destructi)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=njpw-destructi" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
@@ -36,6 +39,9 @@ NJPW Wrestling Dontaku (njpw-wrestling)
 
 
 === AJPW Tube ===
+AJPW PPVs & Events (ajpw-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ajpw-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 All Japan Pro-Wrestling (ajpw)
 <iframe src="https://buttocks.github.io/suplex-baked-player/ajpw-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
@@ -65,13 +71,22 @@ The Baba Network (tbn)
 
 
 === Lucha Tube ===
-Lucha Libre (100-lucha)
-<iframe src="https://buttocks.github.io/suplex-baked-player/lucha-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+AAA Lucha (aaa-tv)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=aaa-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+CMLL (cmll-tv)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=cmll-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+Lucha Underground (lu-tv)
+<iframe src="https://buttocks.github.io/suplex-baked-player/lucha-underground-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 
 === Joshi Tube ===
 Joshi Indies (joshi-indies)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=joshi-indies" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+Joshi PPVs & Events (joshi-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=joshi-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 Joshi Puroresu (joshi)
 <iframe src="https://buttocks.github.io/suplex-baked-player/joshi-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
@@ -88,6 +103,9 @@ Marigold (marigold)
 Stardom (star)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=star" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
+Stardom PPVs & Events (stardom-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=stardom-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 Stardom 5Star Grand Prix (stardom-5star)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=stardom-5star" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
@@ -99,6 +117,9 @@ Stardom Goddesses of Stardom (stardom-goddes)
 
 TJPW (tjpw-tv)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=tjpw-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+TJPW PPVs & Events (tjpw-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=tjpw-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 
 === WWF / WWE Tube ===
@@ -123,101 +144,23 @@ TJPW (tjpw-tv)
 1999 RAW (raw-99)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-99" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-1999 SmackDown (sd-1999)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-1999" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+1999 Superstars (superstars-1999)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=superstars-1999" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 2000 RAW (raw-2000)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-2000" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-2000 SmackDown (sd-2000)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2000" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
 2001 RAW (raw-2001)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-2001" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2001 SmackDown (sd-2001)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2001" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 2002 RAW (raw-2002)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-2002" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-2002 SmackDown (sd-2002)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2002" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
 2003 RAW (raw-2003)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-2003" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-2003 SmackDown (sd-2003)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2003" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
 2004 RAW (raw-2004)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=raw-2004" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2004 SmackDown (sd-2004)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2004" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2005 SmackDown (sd-2005)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2005" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2006 SmackDown (sd-2006)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2006" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2007 SmackDown (sd-2007)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2007" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2008 SmackDown (sd-2008)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2008" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2009 SmackDown (sd-2009)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2009" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2010 SmackDown (sd-2010)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2010" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2011 SmackDown (sd-2011)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2011" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2012 SmackDown (sd-2012)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2012" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2013 SmackDown (sd-2013)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2013" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2014 SmackDown (sd-2014)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2014" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2015 SmackDown (sd-2015)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2015" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2016 SmackDown (sd-2016)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2016" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2017 SmackDown (sd-2017)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2017" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2018 SmackDown (sd-2018)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2018" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2019 SmackDown (sd-2019)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2019" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2020 SmackDown (sd-2020)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2020" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2021 SmackDown (sd-2021)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2021" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2022 SmackDown (sd-2022)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2022" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2023 SmackDown (sd-2023)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2023" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2024 SmackDown (sd-2024)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2024" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-2025 SmackDown (sd-2025)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-2025" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 John Cena (cena)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=cena" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
@@ -228,9 +171,6 @@ Roddy Piper (piper)
 The Hulk Hogan Network (hhn)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hhn" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-WrestleMania (wm)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wm" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
 WWE (wwe)
 <iframe src="https://buttocks.github.io/suplex-baked-player/wwe-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
@@ -239,6 +179,9 @@ WWE Velocity (wwe-velocity)
 
 World Wrestling Federation (wwf)
 <iframe src="https://buttocks.github.io/suplex-baked-player/wwf-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+WWF PPVs & Events (wwf-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 WWF 1990-2000 (wwf-90-00)
 <iframe src="https://buttocks.github.io/suplex-baked-player/wwf-90-00-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
@@ -263,6 +206,9 @@ WWF WrestleMania (wwf-mania)
 
 WWF Wrestling Challenge (wwf-challenge)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-challenge" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+WWF Wrestling Spotlight (wwf-wrestling-spotlight)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-wrestling-spotlight" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 
 === WCW Tube ===
@@ -298,6 +244,9 @@ WWF Wrestling Challenge (wwf-challenge)
 
 2001 Thunder (thunder-2001)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=thunder-2001" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+WCW PPVs & Events (wcw-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wcw-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 World Championship Wrestling (wcw)
 <iframe src="https://buttocks.github.io/suplex-baked-player/wcw-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
@@ -341,6 +290,9 @@ WCW SuperBrawl (wcw-superbrawl)
 WCW Worldwide (wcw-worldwide)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wcw-worldwide" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
+WCW Worldwide (worldwide-tv)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=worldwide-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 
 === ECW Tube ===
 ECW 1993 (93ecdub)
@@ -364,7 +316,10 @@ ECW 1999 (99ecdub)
 ECW 2000 (200ecdub)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=200ecdub" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-Extreme Championship Wrestling (ecw-tv)
+ECW PPVs & Events (ecw-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ecw-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+ECW Supershows (ecw-tv)
 <iframe src="https://buttocks.github.io/suplex-baked-player/ecw-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 ECW Hardcore TV (ecw-hardcoretv)
@@ -386,7 +341,7 @@ Kenny Omega (omega-24-7)
 
 
 === ROH Tube ===
-Classic ROH (croh)
+Ring of Honor (croh)
 <iframe src="https://buttocks.github.io/suplex-baked-player/classic-roh-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 ROH Wrestling (roh-wrestling)
@@ -394,11 +349,17 @@ ROH Wrestling (roh-wrestling)
 
 
 === TNA / Impact Tube ===
+TNA PPVs & Events (tna-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=tna-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 TNA Wrestling (tna)
 <iframe src="https://buttocks.github.io/suplex-baked-player/tna-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 
 === NOAH Tube ===
+NOAH PPVs & Events (noah-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=noah-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 NOAH-TV (noah-tv)
 <iframe src="https://buttocks.github.io/suplex-baked-player/noah-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
@@ -413,6 +374,9 @@ NOAH Navigation (noah-navigatio)
 
 
 === DDT Tube ===
+DDT PPVs & Events (ddt-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ddt-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 DDT Pro-Wrestling (ddt-pro)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ddt-pro" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
@@ -421,8 +385,14 @@ DDT Pro-Wrestling (ddt-pro)
 BattlArts (battlarts)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=battlarts" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
+Big Japan PPVs & Events (bjw-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=bjw-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 Big Japan Pro Wrestling (big-japan)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=big-japan" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+Dragon Gate PPVs & Events (dragongate-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=dragongate-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 Dragongate (dgtv)
 <iframe src="https://buttocks.github.io/suplex-baked-player/dragongate-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
@@ -432,6 +402,9 @@ Frontier Martial-Arts Wrestling (fmw)
 
 Kaientai Dojo (kaientai-dojo)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=kaientai-dojo" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+Michinoku Pro PPVs & Events (michinoku-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=michinoku-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 Michinoku Pro Wrestling (michinoku-pro)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=michinoku-pro" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
@@ -447,17 +420,17 @@ The Great Muta (muta)
 Chikara (chi)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=chi" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
+CHIKARA PPVs & Events (chikara-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=chikara-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 Combat Zone Wrestling (czw-tv)
 <iframe src="https://buttocks.github.io/suplex-baked-player/czw-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-Deathmatch (death)
-<iframe src="https://buttocks.github.io/suplex-baked-player/deathmatch-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-EuroMat (euromat)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=euromat" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
 Game Changer Wrestling (gcw-tv)
 <iframe src="https://buttocks.github.io/suplex-baked-player/gcw-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+GCW PPVs & Events (gcw-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=gcw-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 Juggalo Championship Wrestling (jcw)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=jcw" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
@@ -465,11 +438,23 @@ Juggalo Championship Wrestling (jcw)
 Major League Wrestling (mlw)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=mlw" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
+MLW PPVs & Events (mlw-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=mlw-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+MLW Fusion (mlw-fusion)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=mlw-fusion" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+MLW Underground (mlw-underground)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=mlw-underground" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 Pro Wrestling Guerrilla (pwg)
 <iframe src="https://buttocks.github.io/suplex-baked-player/pwg-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 Revolution Pro Wrestling (revpro)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=revpro" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+WCPW PPVs & Events (wcpw-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wcpw-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 What Culture Pro Wrestling (wcpw)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wcpw" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
@@ -488,7 +473,7 @@ Bloodsport Network (bsn)
 Shoot Interviews (si-tv)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=si-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-The Shoot Network (tsn)
+The Shooters Channel (tsn)
 <iframe src="https://buttocks.github.io/suplex-baked-player/shoot-network-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 UWFi (uwfi-i-tv)
@@ -505,8 +490,17 @@ Herb Abrams Network (hauwf)
 Memphis Wrestling (memphis)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=memphis" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-Mid-South Wrestling (midsouth)
+1984 Mid-South Wrestling (mid-south-wrestling-1984)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=mid-south-wrestling-1984" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+Mid-South Wrestling (mid-south-wrestling)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=mid-south-wrestling" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+Mid-South Wrestling Matches (midsouth)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=midsouth" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+Mid-South Power Pro Wrestling (mid-south-power-pro-wrestling)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=mid-south-power-pro-wrestling" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 NWA Crockett (nwa-crockett)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=nwa-crockett" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
@@ -621,13 +615,34 @@ Wrestling in 2009 (year-2009)
 Wrestling in 2010 (year-2010)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=year-2010" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-Random Wrestling (rndm)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=rndm" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
 
 === Needs Review ===
+championship wrestling from florida (fcw-tv)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=fcw-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+OTT Wrestling (ott-wrestling)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ott-wrestling" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+PROGRESS PPVs & Events (progress-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=progress-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+PROGRESS Wrestling (progress)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=progress" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+RevPro PPVs & Events (revpro-events)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=revpro-events" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+Tri-State Wrestling Alliance (twa-tv)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=twa-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
 WAR (Tenryu) (war-tenryu)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=war-tenryu" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+World of Sport (world-of-sport)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=world-of-sport" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+wXw Westside Xtreme Wrestling (wxw)
+<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wxw" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 
 === Puro Tube ===
@@ -642,13 +657,13 @@ Wrestle 1 (w1-tv)
 
 
 === Retro Wrestling Tube ===
-SMW TV (st-tv)
+Smoky Mountain Wrestling TV (st-tv)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=st-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 USWA TV (ut-tv)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ut-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-Von Erich (ve-tv)
+World Class TV (ve-tv)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=ve-tv" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 
