@@ -1,6 +1,24 @@
 {
   "events": [
     {
+      "at": "2026-12-04T21:08:13.869361+00:00",
+      "changes": {
+        "added": [],
+        "missing": [],
+        "removed": [
+          "wcw-prime"
+        ],
+        "restored": [],
+        "renamed": [],
+        "renumbered": [],
+        "details_changed": [],
+        "recategorized": [],
+        "review": []
+      },
+      "active": 208,
+      "tracked": 264
+    },
+    {
       "at": "2026-12-04T08:07:07.375308+00:00",
       "changes": {
         "added": [],

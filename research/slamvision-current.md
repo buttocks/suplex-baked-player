@@ -1,6 +1,6 @@
 # SlamVision channel embeds by Baked.live tube
 
-Last catalog update: 2026-12-04T08:07:07.375308+00:00
+Last catalog update: 2026-12-04T21:08:13.869361+00:00
 
 Active: 208 · Tracked: 264
 
@@ -168,7 +168,7 @@ Provider dials change; iframe URLs use stable feed IDs.
 | WCW Worldwide (wcw-worldwide) | 188 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wcw-worldwide) |
 | WCW Worldwide (worldwide-tv) | 189 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=worldwide-tv) |
 | World Championship Wrestling (wcw-tv) | 99 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wcw-tv) |
-| WCW Prime (wcw-prime) | 184 | temporarily_missing | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wcw-prime) |
+| WCW Prime (wcw-prime) | 184 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wcw-prime) |
 
 ## ECW Tube (10 active)
 
