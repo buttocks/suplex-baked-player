@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "first_successful_scan_utc": "2026-11-17T17:40:53.687Z",
-  "last_successful_scan_utc": "2026-12-03T19:04:53Z",
-  "successful_scan_count": 41,
-  "total_feeds": 209,
+  "last_successful_scan_utc": "2026-12-04T09:56:25Z",
+  "successful_scan_count": 42,
+  "total_feeds": 208,
   "channels_by_id": {
     "yr-1975": {
       "id": "yr-1975",
@@ -1286,184 +1286,177 @@
       "callsign": "WCW-POWERHOUR",
       "category": "shows"
     },
-    "wcw-prime": {
-      "id": "wcw-prime",
-      "number": 184,
-      "name": "WCW Prime",
-      "callsign": "WCW-PRIME",
-      "category": "shows"
-    },
     "wcw-pw": {
       "id": "wcw-pw",
-      "number": 185,
+      "number": 184,
       "name": "WCW Pro Wrestling",
       "callsign": "WCW-PRO",
       "category": "shows"
     },
     "wcw-sn": {
       "id": "wcw-sn",
-      "number": 186,
+      "number": 185,
       "name": "WCW Saturday Night",
       "callsign": "WCW-SATNIGHT",
       "category": "shows"
     },
     "wcw-starrcade": {
       "id": "wcw-starrcade",
-      "number": 187,
+      "number": 186,
       "name": "WCW Starrcade in Tokyo Dome",
       "callsign": "WCW-STARRCADE",
       "category": "shows"
     },
     "wcw-superbrawl": {
       "id": "wcw-superbrawl",
-      "number": 188,
+      "number": 187,
       "name": "WCW SuperBrawl",
       "callsign": "WCW-SUPERBRAWL",
       "category": "shows"
     },
     "wcw-worldwide": {
       "id": "wcw-worldwide",
-      "number": 189,
+      "number": 188,
       "name": "WCW Worldwide",
       "callsign": "WCW-WORLDWIDE",
       "category": "shows"
     },
     "worldwide-tv": {
       "id": "worldwide-tv",
-      "number": 190,
+      "number": 189,
       "name": "WCW Worldwide",
       "callsign": "WORLDWIDE TV",
       "category": "shows"
     },
     "ve-tv": {
       "id": "ve-tv",
-      "number": 191,
+      "number": 190,
       "name": "World Class TV",
       "callsign": "WCCW TV",
       "category": "promotions"
     },
     "world-of-sport": {
       "id": "world-of-sport",
-      "number": 192,
+      "number": 191,
       "name": "World of Sport",
       "callsign": "WOS",
       "category": "promotions"
     },
     "w1-tv": {
       "id": "w1-tv",
-      "number": 193,
+      "number": 192,
       "name": "Wrestle 1",
       "callsign": "W1-TV",
       "category": "promotions"
     },
     "wsx": {
       "id": "wsx",
-      "number": 194,
+      "number": 193,
       "name": "Wrestling Society X",
       "callsign": "WSX",
       "category": "promotions"
     },
     "wwe": {
       "id": "wwe",
-      "number": 195,
+      "number": 194,
       "name": "WWE",
       "callsign": "WWE",
       "category": "promotions"
     },
     "wwe-velocity": {
       "id": "wwe-velocity",
-      "number": 196,
+      "number": 195,
       "name": "WWE Velocity",
       "callsign": "WWE-VELOCITY",
       "category": "shows"
     },
     "wwf": {
       "id": "wwf",
-      "number": 197,
+      "number": 196,
       "name": "World Wrestling Federation",
       "callsign": "WWF",
       "category": "promotions"
     },
     "wwf-events": {
       "id": "wwf-events",
-      "number": 198,
+      "number": 197,
       "name": "WWF PPVs & Events",
       "callsign": "WWF-PPV",
       "category": "shows"
     },
     "wwf-90-00": {
       "id": "wwf-90-00",
-      "number": 199,
+      "number": 198,
       "name": "WWF 1990-2000",
       "callsign": "WWF-RAW",
       "category": "shows"
     },
     "wwf-wrestling": {
       "id": "wwf-wrestling",
-      "number": 200,
+      "number": 199,
       "name": "WWF All American Wrestling",
       "callsign": "WWF-WRESTLING",
       "category": "shows"
     },
     "wwf-metal": {
       "id": "wwf-metal",
-      "number": 201,
+      "number": 200,
       "name": "WWF Metal",
       "callsign": "WWF-METAL",
       "category": "shows"
     },
     "wwf-ptw": {
       "id": "wwf-ptw",
-      "number": 202,
+      "number": 201,
       "name": "WWF Prime Time Wrestling",
       "callsign": "WWF-PRIMETIME",
       "category": "shows"
     },
     "wwf-heat": {
       "id": "wwf-heat",
-      "number": 203,
+      "number": 202,
       "name": "WWF Sunday Night Heat",
       "callsign": "WWF-HEAT",
       "category": "shows"
     },
     "wwf-sow": {
       "id": "wwf-sow",
-      "number": 204,
+      "number": 203,
       "name": "WWF Superstars of Wrestling",
       "callsign": "WWF-SUPERSTARS",
       "category": "shows"
     },
     "wwf-mania": {
       "id": "wwf-mania",
-      "number": 205,
+      "number": 204,
       "name": "WWF WrestleMania",
       "callsign": "WWF-MANIA",
       "category": "shows"
     },
     "wwf-challenge": {
       "id": "wwf-challenge",
-      "number": 206,
+      "number": 205,
       "name": "WWF Wrestling Challenge",
       "callsign": "WWF-CHALLENGE",
       "category": "shows"
     },
     "wwf-wrestling-spotlight": {
       "id": "wwf-wrestling-spotlight",
-      "number": 207,
+      "number": 206,
       "name": "WWF Wrestling Spotlight",
       "callsign": "WRESTLING-SP",
       "category": "shows"
     },
     "wxw": {
       "id": "wxw",
-      "number": 208,
+      "number": 207,
       "name": "wXw Westside Xtreme Wrestling",
       "callsign": "WXW",
       "category": "shows"
     },
     "xwf": {
       "id": "xwf",
-      "number": 209,
+      "number": 208,
       "name": "XPW",
       "callsign": "XPW",
       "category": "promotions"
@@ -1653,32 +1646,31 @@
     "181": "wcw-mainevent",
     "182": "wcw-mn",
     "183": "wcw-powerhour",
-    "184": "wcw-prime",
-    "185": "wcw-pw",
-    "186": "wcw-sn",
-    "187": "wcw-starrcade",
-    "188": "wcw-superbrawl",
-    "189": "wcw-worldwide",
-    "190": "worldwide-tv",
-    "191": "ve-tv",
-    "192": "world-of-sport",
-    "193": "w1-tv",
-    "194": "wsx",
-    "195": "wwe",
-    "196": "wwe-velocity",
-    "197": "wwf",
-    "198": "wwf-events",
-    "199": "wwf-90-00",
-    "200": "wwf-wrestling",
-    "201": "wwf-metal",
-    "202": "wwf-ptw",
-    "203": "wwf-heat",
-    "204": "wwf-sow",
-    "205": "wwf-mania",
-    "206": "wwf-challenge",
-    "207": "wwf-wrestling-spotlight",
-    "208": "wxw",
-    "209": "xwf"
+    "184": "wcw-pw",
+    "185": "wcw-sn",
+    "186": "wcw-starrcade",
+    "187": "wcw-superbrawl",
+    "188": "wcw-worldwide",
+    "189": "worldwide-tv",
+    "190": "ve-tv",
+    "191": "world-of-sport",
+    "192": "w1-tv",
+    "193": "wsx",
+    "194": "wwe",
+    "195": "wwe-velocity",
+    "196": "wwf",
+    "197": "wwf-events",
+    "198": "wwf-90-00",
+    "199": "wwf-wrestling",
+    "200": "wwf-metal",
+    "201": "wwf-ptw",
+    "202": "wwf-heat",
+    "203": "wwf-sow",
+    "204": "wwf-mania",
+    "205": "wwf-challenge",
+    "206": "wwf-wrestling-spotlight",
+    "207": "wxw",
+    "208": "xwf"
   },
   "checks_by_local_hour": {
     "2:1": 1,
@@ -1718,7 +1710,8 @@
     "0:22": 1,
     "1:16": 1,
     "2:12": 1,
-    "3:14": 1
+    "3:14": 1,
+    "4:4": 1
   },
   "checks_by_local_day": {
     "2026-11-18": 4,
@@ -1736,7 +1729,8 @@
     "2026-11-30": 2,
     "2026-12-01": 1,
     "2026-12-02": 1,
-    "2026-12-03": 1
+    "2026-12-03": 1,
+    "2026-12-04": 1
   },
-  "last_scan_change_count": 370
+  "last_scan_change_count": 52
 }
