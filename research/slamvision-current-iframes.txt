@@ -272,9 +272,6 @@ WCW Monday Nitro (wcw-mn)
 WCW Power Hour (wcw-powerhour)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wcw-powerhour" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-WCW Prime (wcw-prime)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wcw-prime" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
 WCW Pro Wrestling (wcw-pw)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wcw-pw" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
