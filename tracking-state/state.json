@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "first_successful_scan_utc": "2026-11-17T17:40:53.687Z",
-  "last_successful_scan_utc": "2026-12-28T09:46:56Z",
-  "successful_scan_count": 117,
+  "last_successful_scan_utc": "2026-12-28T20:49:11Z",
+  "successful_scan_count": 118,
   "total_feeds": 208,
   "channels_by_id": {
     "yr-1975": {
@@ -1691,7 +1691,7 @@
     "6:14": 1,
     "6:19": 2,
     "0:3": 2,
-    "0:15": 1,
+    "0:15": 2,
     "0:23": 1,
     "1:10": 1,
     "1:19": 1,
@@ -1802,7 +1802,7 @@
     "2026-12-25": 4,
     "2026-12-26": 5,
     "2026-12-27": 4,
-    "2026-12-28": 1
+    "2026-12-28": 2
   },
   "last_scan_change_count": 0
 }
