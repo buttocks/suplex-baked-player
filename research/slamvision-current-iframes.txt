@@ -174,9 +174,6 @@ The Hulk Hogan Network (hhn)
 WWE (wwe)
 <iframe src="https://buttocks.github.io/suplex-baked-player/wwe-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
-WWE Velocity (wwe-velocity)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwe-velocity" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
 World Wrestling Federation (wwf)
 <iframe src="https://buttocks.github.io/suplex-baked-player/wwf-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
@@ -185,9 +182,6 @@ WWF PPVs & Events (wwf-events)
 
 WWF 1990-2000 (wwf-90-00)
 <iframe src="https://buttocks.github.io/suplex-baked-player/wwf-90-00-slamvision.html" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-WWF All American Wrestling (wwf-wrestling)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-wrestling" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 WWF Metal (wwf-metal)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-metal" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
@@ -206,9 +200,6 @@ WWF WrestleMania (wwf-mania)
 
 WWF Wrestling Challenge (wwf-challenge)
 <iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-challenge" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
-WWF Wrestling Spotlight (wwf-wrestling-spotlight)
-<iframe src="https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-wrestling-spotlight" width="1280" height="720" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 
 === WCW Tube ===

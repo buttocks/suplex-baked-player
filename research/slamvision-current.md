@@ -1,8 +1,8 @@
 # SlamVision channel embeds by Baked.live tube
 
-Last catalog update: 2026-12-04T21:08:13.869361+00:00
+Last catalog update: 2027-01-01T20:22:52.892237+00:00
 
-Active: 208 · Tracked: 264
+Active: 205 · Tracked: 264
 
 Provider dials change; iframe URLs use stable feed IDs.
 
@@ -69,7 +69,7 @@ Provider dials change; iframe URLs use stable feed IDs.
 | TJPW PPVs & Events (tjpw-events) | 166 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=tjpw-events) |
 | Io Shirai (io) | 50 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=io) |
 
-## WWF / WWE Tube (29 active)
+## WWF / WWE Tube (26 active)
 
 | Feed · Stable ID | Upstream # | Availability | Player |
 |---|---:|---|---|
@@ -90,18 +90,15 @@ Provider dials change; iframe URLs use stable feed IDs.
 | Roddy Piper (piper) | 150 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=piper) |
 | The Hulk Hogan Network (hhn) | 163 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hhn) |
 | WWE (wwe) | 194 | available | [Open](https://buttocks.github.io/suplex-baked-player/wwe-slamvision.html) |
-| WWE Velocity (wwe-velocity) | 195 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwe-velocity) |
-| World Wrestling Federation (wwf) | 196 | available | [Open](https://buttocks.github.io/suplex-baked-player/wwf-slamvision.html) |
-| WWF PPVs & Events (wwf-events) | 197 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-events) |
-| WWF 1990-2000 (wwf-90-00) | 198 | available | [Open](https://buttocks.github.io/suplex-baked-player/wwf-90-00-slamvision.html) |
-| WWF All American Wrestling (wwf-wrestling) | 199 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-wrestling) |
-| WWF Metal (wwf-metal) | 200 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-metal) |
-| WWF Prime Time Wrestling (wwf-ptw) | 201 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-ptw) |
-| WWF Sunday Night Heat (wwf-heat) | 202 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-heat) |
-| WWF Superstars of Wrestling (wwf-sow) | 203 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-sow) |
-| WWF WrestleMania (wwf-mania) | 204 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-mania) |
-| WWF Wrestling Challenge (wwf-challenge) | 205 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-challenge) |
-| WWF Wrestling Spotlight (wwf-wrestling-spotlight) | 206 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-wrestling-spotlight) |
+| World Wrestling Federation (wwf) | 195 | available | [Open](https://buttocks.github.io/suplex-baked-player/wwf-slamvision.html) |
+| WWF PPVs & Events (wwf-events) | 196 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-events) |
+| WWF 1990-2000 (wwf-90-00) | 197 | available | [Open](https://buttocks.github.io/suplex-baked-player/wwf-90-00-slamvision.html) |
+| WWF Metal (wwf-metal) | 198 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-metal) |
+| WWF Prime Time Wrestling (wwf-ptw) | 199 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-ptw) |
+| WWF Sunday Night Heat (wwf-heat) | 200 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-heat) |
+| WWF Superstars of Wrestling (wwf-sow) | 201 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-sow) |
+| WWF WrestleMania (wwf-mania) | 202 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-mania) |
+| WWF Wrestling Challenge (wwf-challenge) | 203 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-challenge) |
 | Andre The Giant (atg) | 31 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=atg) |
 | Attitude PPV (appv) | 34 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=appv) |
 | 1999 SmackDown (sd-1999) | 50 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=sd-1999) |
@@ -136,6 +133,9 @@ Provider dials change; iframe URLs use stable feed IDs.
 | The Hart Family (hart) | 97 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hart) |
 | WWWF (wwwf) | 122 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/wwwf-slamvision.html) |
 | WrestleMania (wm) | 191 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wm) |
+| WWE Velocity (wwe-velocity) | 195 | temporarily_missing | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwe-velocity) |
+| WWF All American Wrestling (wwf-wrestling) | 199 | temporarily_missing | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-wrestling) |
+| WWF Wrestling Spotlight (wwf-wrestling-spotlight) | 206 | temporarily_missing | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-wrestling-spotlight) |
 
 ## WCW Tube (26 active)
 
@@ -265,7 +265,7 @@ Provider dials change; iframe URLs use stable feed IDs.
 | WCPW PPVs & Events (wcpw-events) | 173 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wcpw-events) |
 | What Culture Pro Wrestling (wcpw) | 174 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wcpw) |
 | Wrestling Society X (wsx) | 193 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wsx) |
-| XPW (xwf) | 208 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=xwf) |
+| XPW (xwf) | 205 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=xwf) |
 | Maple leaf pro (mlp) | 59 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=mlp) |
 | Deathmatch (death) | 105 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/deathmatch-slamvision.html) |
 | EuroMat (euromat) | 116 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=euromat) |
@@ -351,7 +351,7 @@ Provider dials change; iframe URLs use stable feed IDs.
 | Tri-State Wrestling Alliance (twa-tv) | 169 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=twa-tv) |
 | WAR (Tenryu) (war-tenryu) | 172 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=war-tenryu) |
 | World of Sport (world-of-sport) | 191 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=world-of-sport) |
-| wXw Westside Xtreme Wrestling (wxw) | 207 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wxw) |
+| wXw Westside Xtreme Wrestling (wxw) | 204 | available | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wxw) |
 
 ## Puro Tube (3 active)
 
