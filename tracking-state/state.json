@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "first_successful_scan_utc": "2026-11-17T17:40:53.687Z",
-  "last_successful_scan_utc": "2027-01-01T07:39:28Z",
-  "successful_scan_count": 130,
-  "total_feeds": 208,
+  "last_successful_scan_utc": "2027-01-01T16:06:57Z",
+  "successful_scan_count": 131,
+  "total_feeds": 205,
   "channels_by_id": {
     "yr-1975": {
       "id": "yr-1975",
@@ -1363,100 +1363,79 @@
       "callsign": "WWE",
       "category": "promotions"
     },
-    "wwe-velocity": {
-      "id": "wwe-velocity",
-      "number": 195,
-      "name": "WWE Velocity",
-      "callsign": "WWE-VELOCITY",
-      "category": "shows"
-    },
     "wwf": {
       "id": "wwf",
-      "number": 196,
+      "number": 195,
       "name": "World Wrestling Federation",
       "callsign": "WWF",
       "category": "promotions"
     },
     "wwf-events": {
       "id": "wwf-events",
-      "number": 197,
+      "number": 196,
       "name": "WWF PPVs & Events",
       "callsign": "WWF-PPV",
       "category": "shows"
     },
     "wwf-90-00": {
       "id": "wwf-90-00",
-      "number": 198,
+      "number": 197,
       "name": "WWF 1990-2000",
       "callsign": "WWF-RAW",
       "category": "shows"
     },
-    "wwf-wrestling": {
-      "id": "wwf-wrestling",
-      "number": 199,
-      "name": "WWF All American Wrestling",
-      "callsign": "WWF-WRESTLING",
-      "category": "shows"
-    },
     "wwf-metal": {
       "id": "wwf-metal",
-      "number": 200,
+      "number": 198,
       "name": "WWF Metal",
       "callsign": "WWF-METAL",
       "category": "shows"
     },
     "wwf-ptw": {
       "id": "wwf-ptw",
-      "number": 201,
+      "number": 199,
       "name": "WWF Prime Time Wrestling",
       "callsign": "WWF-PRIMETIME",
       "category": "shows"
     },
     "wwf-heat": {
       "id": "wwf-heat",
-      "number": 202,
+      "number": 200,
       "name": "WWF Sunday Night Heat",
       "callsign": "WWF-HEAT",
       "category": "shows"
     },
     "wwf-sow": {
       "id": "wwf-sow",
-      "number": 203,
+      "number": 201,
       "name": "WWF Superstars of Wrestling",
       "callsign": "WWF-SUPERSTARS",
       "category": "shows"
     },
     "wwf-mania": {
       "id": "wwf-mania",
-      "number": 204,
+      "number": 202,
       "name": "WWF WrestleMania",
       "callsign": "WWF-MANIA",
       "category": "shows"
     },
     "wwf-challenge": {
       "id": "wwf-challenge",
-      "number": 205,
+      "number": 203,
       "name": "WWF Wrestling Challenge",
       "callsign": "WWF-CHALLENGE",
       "category": "shows"
     },
-    "wwf-wrestling-spotlight": {
-      "id": "wwf-wrestling-spotlight",
-      "number": 206,
-      "name": "WWF Wrestling Spotlight",
-      "callsign": "WRESTLING-SP",
-      "category": "shows"
-    },
     "wxw": {
       "id": "wxw",
-      "number": 207,
+      "number": 204,
       "name": "wXw Westside Xtreme Wrestling",
       "callsign": "WXW",
       "category": "shows"
     },
     "xwf": {
       "id": "xwf",
-      "number": 208,
+      "number": 205,
       "name": "XPW",
       "callsign": "XPW",
       "category": "promotions"
@@ -1657,20 +1636,17 @@
     "192": "w1-tv",
     "193": "wsx",
     "194": "wwe",
-    "195": "wwe-velocity",
-    "196": "wwf",
-    "197": "wwf-events",
-    "198": "wwf-90-00",
-    "199": "wwf-wrestling",
-    "200": "wwf-metal",
-    "201": "wwf-ptw",
-    "202": "wwf-heat",
-    "203": "wwf-sow",
-    "204": "wwf-mania",
-    "205": "wwf-challenge",
-    "206": "wwf-wrestling-spotlight",
-    "207": "wxw",
-    "208": "xwf"
+    "195": "wwf",
+    "196": "wwf-events",
+    "197": "wwf-90-00",
+    "198": "wwf-metal",
+    "199": "wwf-ptw",
+    "200": "wwf-heat",
+    "201": "wwf-sow",
+    "202": "wwf-mania",
+    "203": "wwf-challenge",
+    "204": "wxw",
+    "205": "xwf"
   },
   "checks_by_local_hour": {
     "2:1": 1,
@@ -1754,7 +1730,7 @@
     "3:11": 1,
     "3:20": 1,
     "4:3": 1,
-    "4:11": 1,
+    "4:11": 2,
     "4:16": 1,
     "5:3": 1,
     "6:5": 1,
@@ -1814,7 +1790,7 @@
     "2026-12-29": 3,
     "2026-12-30": 4,
     "2026-12-31": 3,
-    "2027-01-01": 1
+    "2027-01-01": 2
   },
-  "last_scan_change_count": 0
+  "last_scan_change_count": 28
 }
