@@ -1,6 +1,26 @@
 {
   "events": [
     {
+      "at": "2027-01-02T06:58:59.271095+00:00",
+      "changes": {
+        "added": [],
+        "missing": [],
+        "removed": [
+          "wwe-velocity",
+          "wwf-wrestling",
+          "wwf-wrestling-spotlight"
+        ],
+        "restored": [],
+        "renamed": [],
+        "renumbered": [],
+        "details_changed": [],
+        "recategorized": [],
+        "review": []
+      },
+      "active": 205,
+      "tracked": 264
+    },
+    {
       "at": "2027-01-01T20:22:52.892237+00:00",
       "changes": {
         "added": [],

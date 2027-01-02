@@ -1,6 +1,6 @@
 # SlamVision channel embeds by Baked.live tube
 
-Last catalog update: 2027-01-01T20:22:52.892237+00:00
+Last catalog update: 2027-01-02T06:58:59.271095+00:00
 
 Active: 205 · Tracked: 264
 
@@ -133,9 +133,9 @@ Provider dials change; iframe URLs use stable feed IDs.
 | The Hart Family (hart) | 97 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=hart) |
 | WWWF (wwwf) | 122 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/wwwf-slamvision.html) |
 | WrestleMania (wm) | 191 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wm) |
-| WWE Velocity (wwe-velocity) | 195 | temporarily_missing | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwe-velocity) |
-| WWF All American Wrestling (wwf-wrestling) | 199 | temporarily_missing | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-wrestling) |
-| WWF Wrestling Spotlight (wwf-wrestling-spotlight) | 206 | temporarily_missing | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-wrestling-spotlight) |
+| WWE Velocity (wwe-velocity) | 195 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwe-velocity) |
+| WWF All American Wrestling (wwf-wrestling) | 199 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-wrestling) |
+| WWF Wrestling Spotlight (wwf-wrestling-spotlight) | 206 | unavailable | [Open](https://buttocks.github.io/suplex-baked-player/slamvision-feed.html?id=wwf-wrestling-spotlight) |
 
 ## WCW Tube (26 active)
 
