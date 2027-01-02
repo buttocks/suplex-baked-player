@@ -50,7 +50,9 @@ export class Broadcast {
         data = await this.json(SNAPSHOT_BASE + 'lineup.json'); this.source = 'snapshot';
       }
       if (!Array.isArray(data.channels)) throw new Error('The broadcast lineup is invalid');
-      if (data.engine > MAX_ENGINE) throw new Error('Spelunkr updated its schedule engine. The adapter needs an engine update.');
+      // The lineup engine announces the newest platform capability, not the
+      // engine of every channel. Older manifests remain independently usable.
+      // Enforce compatibility when loading each channel's actual manifest.
       this.lineupData = { ...data, channels: data.channels.filter(c => c.dial != null && !c.debugOnly && !c.comingSoon).sort((a, b) => a.dial - b.dial) };
       this.lineupAt = this.now();
       return this.lineupData;
@@ -68,7 +70,9 @@ export class Broadcast {
     const snapshot = this.source === 'snapshot';
     const promise = Promise.all(channel.versions.map(async pointer => {
       const manifest = await this.asset(pointer.manifest, snapshot);
-      if (manifest.engine > MAX_ENGINE) throw new Error('Unsupported schedule engine');
+      if (!Number.isInteger(manifest.engine) || manifest.engine < 1 || manifest.engine > MAX_ENGINE) {
+        throw new Error(`Unsupported schedule engine ${manifest.engine ?? 'unknown'} for ${id}; adapter supports engines 1–${MAX_ENGINE}.`);
+      }
       const platform = manifest.platform ? await this.asset(manifest.platform, snapshot) : null;
       return hydrateVersion(manifest, platform, pointer);
     })).then(versions => ({ ...channel, playlist: buildPlaylist(id, versions) })).catch(error => {
